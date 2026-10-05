@@ -1,0 +1,138 @@
+{
+  "captured_at": "2026-09-25T12:30:30.908589+00:00",
+  "region": "us-east-1",
+  "data": {
+    "AutoScalingGroups": [
+      {
+        "AutoScalingGroupName": "happy-a1-spring",
+        "AutoScalingGroupARN": "arn:aws:autoscaling:us-east-1:178371640161:autoScalingGroup:830aab1c-d9fb-49a6-ab92-fb3f157c01e9:autoScalingGroupName/happy-a1-spring",
+        "LaunchTemplate": {
+          "LaunchTemplateId": "lt-077c99ce698f5524a",
+          "LaunchTemplateName": "happy-a1-spring",
+          "Version": "2"
+        },
+        "MinSize": 2,
+        "MaxSize": 4,
+        "DesiredCapacity": 3,
+        "DefaultCooldown": 300,
+        "AvailabilityZones": [
+          "us-east-1a",
+          "us-east-1b"
+        ],
+        "AvailabilityZoneIds": [
+          "use1-az1",
+          "use1-az2"
+        ],
+        "LoadBalancerNames": [],
+        "TargetGroupARNs": [
+          "arn:aws:elasticloadbalancing:us-east-1:178371640161:targetgroup/happy-a1-spring/d4cc1e801cc60487"
+        ],
+        "HealthCheckType": "ELB",
+        "HealthCheckGracePeriod": 1200,
+        "Instances": [
+          {
+            "InstanceId": "i-04fa6eb16d231befd",
+            "InstanceType": "t3.small",
+            "AvailabilityZone": "us-east-1b",
+            "AvailabilityZoneId": "use1-az2",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-077c99ce698f5524a",
+              "LaunchTemplateName": "happy-a1-spring",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          },
+          {
+            "InstanceId": "i-092cdc480972869f1",
+            "InstanceType": "t3.small",
+            "AvailabilityZone": "us-east-1a",
+            "AvailabilityZoneId": "use1-az1",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-077c99ce698f5524a",
+              "LaunchTemplateName": "happy-a1-spring",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          },
+          {
+            "InstanceId": "i-0ca2cff46f5ad0f25",
+            "InstanceType": "t3.small",
+            "AvailabilityZone": "us-east-1b",
+            "AvailabilityZoneId": "use1-az2",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-077c99ce698f5524a",
+              "LaunchTemplateName": "happy-a1-spring",
+              "Version": "2"
+            },
+            "ProtectedFromScaleIn": false
+          }
+        ],
+        "CreatedTime": "2026-09-25T12:21:59.062000+00:00",
+        "SuspendedProcesses": [
+          {
+            "ProcessName": "AZRebalance",
+            "SuspensionReason": "User suspended at 2026-09-25T12:25:59Z"
+          },
+          {
+            "ProcessName": "ReplaceUnhealthy",
+            "SuspensionReason": "User suspended at 2026-09-25T12:25:59Z"
+          }
+        ],
+        "VPCZoneIdentifier": "subnet-0c87b2e58e9dd64ab,subnet-008daf4b0c6d0a541",
+        "EnabledMetrics": [],
+        "Tags": [
+          {
+            "ResourceId": "happy-a1-spring",
+            "ResourceType": "auto-scaling-group",
+            "Key": "Assignment",
+            "Value": "1",
+            "PropagateAtLaunch": true
+          },
+          {
+            "ResourceId": "happy-a1-spring",
+            "ResourceType": "auto-scaling-group",
+            "Key": "Name",
+            "Value": "happy-a1-spring",
+            "PropagateAtLaunch": true
+          },
+          {
+            "ResourceId": "happy-a1-spring",
+            "ResourceType": "auto-scaling-group",
+            "Key": "Project",
+            "Value": "AWS35-Happyrana567-20260925",
+            "PropagateAtLaunch": true
+          }
+        ],
+        "TerminationPolicies": [
+          "Default"
+        ],
+        "NewInstancesProtectedFromScaleIn": false,
+        "ServiceLinkedRoleARN": "arn:aws:iam::178371640161:role/aws-service-role/autoscaling.amazonaws.com/AWSServiceRoleForAutoScaling",
+        "DefaultInstanceWarmup": 120,
+        "TrafficSources": [
+          {
+            "Identifier": "arn:aws:elasticloadbalancing:us-east-1:178371640161:targetgroup/happy-a1-spring/d4cc1e801cc60487",
+            "Type": "elbv2"
+          }
+        ],
+        "AvailabilityZoneDistribution": {
+          "CapacityDistributionStrategy": "balanced-best-effort"
+        },
+        "CapacityReservationSpecification": {
+          "CapacityReservationPreference": "default"
+        },
+        "InstanceLifecyclePolicy": {
+          "RetentionTriggers": {
+            "TerminateHookAbandon": "terminate"
+          }
+        }
+      }
+    ]
+  }
+}

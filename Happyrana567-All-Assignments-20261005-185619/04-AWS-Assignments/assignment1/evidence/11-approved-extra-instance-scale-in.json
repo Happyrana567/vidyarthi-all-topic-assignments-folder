@@ -1,0 +1,16 @@
+{
+  "captured_at": "2026-09-25T12:30:35.270591+00:00",
+  "region": "us-east-1",
+  "data": {
+    "Activity": {
+      "ActivityId": "21e68362-2f26-7d6b-50e7-f551289b4006",
+      "AutoScalingGroupName": "happy-a1-spring",
+      "Description": "Terminating EC2 instance: i-0ca2cff46f5ad0f25",
+      "Cause": "At 2026-09-25T12:30:34Z instance i-0ca2cff46f5ad0f25 was taken out of service in response to a user request, shrinking the capacity from 3 to 2.",
+      "StartTime": "2026-09-25T12:30:34.911000+00:00",
+      "StatusCode": "InProgress",
+      "Progress": 0,
+      "Details": "{\"Availability Zone ID\":\"use1-az2\",\"Subnet ID\":\"subnet-0c87b2e58e9dd64ab\",\"Availability Zone\":\"us-east-1b\"}"
+    }
+  }
+}

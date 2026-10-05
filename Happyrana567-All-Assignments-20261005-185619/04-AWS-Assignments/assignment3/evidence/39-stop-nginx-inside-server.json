@@ -1,0 +1,50 @@
+{
+  "captured_at": "2026-09-25T13:54:53.651543+00:00",
+  "region": "us-east-1",
+  "data": {
+    "Command": {
+      "CommandId": "adba5c9f-c547-46cb-b6f4-4845f0ab549d",
+      "DocumentName": "AWS-RunShellScript",
+      "DocumentVersion": "$DEFAULT",
+      "Comment": "",
+      "ExpiresAfter": "2026-09-25T21:24:53.209000+05:30",
+      "Parameters": {
+        "commands": [
+          "systemctl stop nginx; systemctl is-active nginx || true; date -u"
+        ]
+      },
+      "InstanceIds": [
+        "i-0de71f86fdd063225"
+      ],
+      "Targets": [],
+      "RequestedDateTime": "2026-09-25T19:24:53.209000+05:30",
+      "Status": "Pending",
+      "StatusDetails": "Pending",
+      "OutputS3Region": "us-east-1",
+      "OutputS3BucketName": "",
+      "OutputS3KeyPrefix": "",
+      "MaxConcurrency": "50",
+      "MaxErrors": "0",
+      "TargetCount": 1,
+      "CompletedCount": 0,
+      "ErrorCount": 0,
+      "DeliveryTimedOutCount": 0,
+      "ServiceRole": "",
+      "NotificationConfig": {
+        "NotificationArn": "",
+        "NotificationEvents": [],
+        "NotificationType": ""
+      },
+      "CloudWatchOutputConfig": {
+        "CloudWatchLogGroupName": "",
+        "CloudWatchOutputEnabled": false
+      },
+      "TimeoutSeconds": 3600,
+      "AlarmConfiguration": {
+        "IgnorePollAlarmFailure": false,
+        "Alarms": []
+      },
+      "TriggeredAlarms": []
+    }
+  }
+}

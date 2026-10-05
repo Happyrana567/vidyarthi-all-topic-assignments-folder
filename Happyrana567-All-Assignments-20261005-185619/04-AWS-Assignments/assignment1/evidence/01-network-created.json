@@ -1,0 +1,24 @@
+{
+  "captured_at": "2026-09-25T12:19:53.821257+00:00",
+  "region": "us-east-1",
+  "data": {
+    "vpc": "vpc-0ce2807adb0605578",
+    "igw": "igw-085f5e2c54b0139b8",
+    "igw_attached": true,
+    "public_a": "subnet-0271b33b2c5d6e573",
+    "public_b": "subnet-084523cc10707102b",
+    "private_a": "subnet-008daf4b0c6d0a541",
+    "private_b": "subnet-0c87b2e58e9dd64ab",
+    "public_rt": "rtb-0e71e11f453c1e108",
+    "public_a_rt_assoc": "rtbassoc-0a2a9bb85b27067d6",
+    "public_b_rt_assoc": "rtbassoc-01fe1a9002038a6e1",
+    "private_rt": "rtb-032580585e0c03aae",
+    "private_a_rt_assoc": "rtbassoc-0b7797533ad6574b1",
+    "private_b_rt_assoc": "rtbassoc-01a3f08de3e6e364a",
+    "public_default_route": {
+      "Return": true
+    },
+    "eip": "eipalloc-0544d1eed1635a847",
+    "nat": "nat-06a38c5eb6f331a2e"
+  }
+}

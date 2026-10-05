@@ -1,0 +1,55 @@
+{
+  "captured_at": "2026-09-25T13:27:21.574041+00:00",
+  "region": "us-east-1",
+  "data": {
+    "listener": {
+      "Listeners": [
+        {
+          "ListenerArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:listener/app/happy-a23-nginx/bf45328003339ac4/d865024e8a70aaab",
+          "LoadBalancerArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:loadbalancer/app/happy-a23-nginx/bf45328003339ac4",
+          "Port": 80,
+          "Protocol": "HTTP",
+          "DefaultActions": [
+            {
+              "Type": "forward",
+              "TargetGroupArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:targetgroup/happy-a23-green/23f83ea6e699f149",
+              "ForwardConfig": {
+                "TargetGroups": [
+                  {
+                    "TargetGroupArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:targetgroup/happy-a23-green/23f83ea6e699f149",
+                    "Weight": 1
+                  }
+                ],
+                "TargetGroupStickinessConfig": {
+                  "Enabled": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "http_samples": [
+      {
+        "exit_code": 0,
+        "version": "V2"
+      },
+      {
+        "exit_code": 0,
+        "version": "V1"
+      },
+      {
+        "exit_code": 0,
+        "version": "V1"
+      },
+      {
+        "exit_code": 0,
+        "version": "V1"
+      },
+      {
+        "exit_code": 0,
+        "version": "V1"
+      }
+    ]
+  }
+}

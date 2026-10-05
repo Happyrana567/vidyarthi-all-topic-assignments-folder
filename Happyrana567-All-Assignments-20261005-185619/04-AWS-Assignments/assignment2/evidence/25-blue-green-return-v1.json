@@ -1,0 +1,71 @@
+{
+  "captured_at": "2026-09-25T13:27:43.891021+00:00",
+  "region": "us-east-1",
+  "data": {
+    "listener": {
+      "Listeners": [
+        {
+          "ListenerArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:listener/app/happy-a23-nginx/bf45328003339ac4/d865024e8a70aaab",
+          "LoadBalancerArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:loadbalancer/app/happy-a23-nginx/bf45328003339ac4",
+          "Port": 80,
+          "Protocol": "HTTP",
+          "DefaultActions": [
+            {
+              "Type": "forward",
+              "TargetGroupArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:targetgroup/happy-a23-nginx/89f287b21f74ba12",
+              "ForwardConfig": {
+                "TargetGroups": [
+                  {
+                    "TargetGroupArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:targetgroup/happy-a23-nginx/89f287b21f74ba12",
+                    "Weight": 1
+                  }
+                ],
+                "TargetGroupStickinessConfig": {
+                  "Enabled": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "targets": {
+      "TargetHealthDescriptions": [
+        {
+          "Target": {
+            "Id": "i-0cc377b7c96f0ac6b",
+            "Port": 80
+          },
+          "HealthCheckPort": "80",
+          "TargetHealth": {
+            "State": "initial",
+            "Reason": "Elb.RegistrationInProgress",
+            "Description": "Target registration is in progress"
+          },
+          "AdministrativeOverride": {
+            "State": "no_override",
+            "Reason": "AdministrativeOverride.NoOverride",
+            "Description": "No override is currently active on target"
+          }
+        },
+        {
+          "Target": {
+            "Id": "i-02de4f41cd92328ce",
+            "Port": 80
+          },
+          "HealthCheckPort": "80",
+          "TargetHealth": {
+            "State": "initial",
+            "Reason": "Elb.RegistrationInProgress",
+            "Description": "Target registration is in progress"
+          },
+          "AdministrativeOverride": {
+            "State": "no_override",
+            "Reason": "AdministrativeOverride.NoOverride",
+            "Description": "No override is currently active on target"
+          }
+        }
+      ]
+    }
+  }
+}

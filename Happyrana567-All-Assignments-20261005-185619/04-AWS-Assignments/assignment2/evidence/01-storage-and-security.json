@@ -1,0 +1,35 @@
+{
+  "captured_at": "2026-09-25T12:28:48.797114+00:00",
+  "region": "us-east-1",
+  "data": {
+    "bucket": "happy-aws35-178371640161-assets-20260925",
+    "versioning": true,
+    "public_access_block": true,
+    "role_policy": {
+      "Version": "2012-10-17",
+      "Statement": [
+        {
+          "Effect": "Allow",
+          "Action": [
+            "s3:ListBucket"
+          ],
+          "Resource": [
+            "arn:aws:s3:::happy-aws35-178371640161-assets-20260925"
+          ]
+        },
+        {
+          "Effect": "Allow",
+          "Action": [
+            "s3:GetObject",
+            "s3:PutObject"
+          ],
+          "Resource": [
+            "arn:aws:s3:::happy-aws35-178371640161-assets-20260925/*"
+          ]
+        }
+      ]
+    },
+    "app_sg": "sg-00727a9f9e2a357ec",
+    "alb_sg": "sg-0a23479886605200f"
+  }
+}

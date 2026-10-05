@@ -1,0 +1,9 @@
+{
+ "Version":"2012-10-17",
+ "Statement":[
+  {"Sid":"ListNonprodOnly","Effect":"Allow","Action":"s3:ListBucket","Resource":"arn:aws:s3:::happy-aws35-178371640161-env-20260925","Condition":{"StringLike":{"s3:prefix":["nonprod","nonprod/*"]}}},
+  {"Sid":"ReadWriteNonprod","Effect":"Allow","Action":["s3:GetObject","s3:PutObject"],"Resource":"arn:aws:s3:::happy-aws35-178371640161-env-20260925/nonprod/*"},
+  {"Sid":"DenyProdObjects","Effect":"Deny","Action":"s3:*","Resource":"arn:aws:s3:::happy-aws35-178371640161-env-20260925/prod/*"},
+  {"Sid":"DenyOtherListing","Effect":"Deny","Action":"s3:ListBucket","Resource":"arn:aws:s3:::happy-aws35-178371640161-env-20260925","Condition":{"StringNotLike":{"s3:prefix":["nonprod","nonprod/*"]}}}
+ ]
+}

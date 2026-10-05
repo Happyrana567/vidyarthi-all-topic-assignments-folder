@@ -1,0 +1,49 @@
+pwd
+
+mkdir linux
+mkdir linux/Assignment-01
+
+mkdir /tmp/dir1
+mkdir -p /tmp/dir1/dir2/dir3
+
+rmdir /tmp/dir1/dir2/dir3
+
+touch /tmp/Happy
+
+echo "This is my first line" > /tmp/Happy
+echo "This is a additional content" >> /tmp/Happy
+
+echo "Rana is my last name" > /tmp/Rana
+
+echo "this is line at the beginning" > /tmp/temp
+cat /tmp/Rana >> /tmp/temp
+mv /tmp/temp /tmp/Rana
+
+echo "Line 2" >> /tmp/Rana
+echo "Line 3" >> /tmp/Rana
+echo "Line 4" >> /tmp/Rana
+echo "Line 5" >> /tmp/Rana
+echo "Line 6" >> /tmp/Rana
+echo "Line 7" >> /tmp/Rana
+echo "Line 8" >> /tmp/Rana
+echo "Line 9" >> /tmp/Rana
+echo "Line 10" >> /tmp/Rana
+
+head -5 /tmp/Rana
+tail -2 /tmp/Rana
+head -6 /tmp/Rana | tail -1
+head -8 /tmp/Rana | tail -6
+
+ls -la /tmp
+ls -p /tmp | grep -v /
+ls -p /tmp | grep /
+
+cp /tmp/Rana /tmp/dir1/dir2/
+cp /tmp/Rana /tmp/dir1/dir2/Rana.copy
+
+mv /tmp/Happy /tmp/Happy_New
+mv /tmp/Rana /tmp/dir1/
+
+> /tmp/dir1/dir2/Rana.copy
+
+rm /tmp/dir1/dir2/Rana.copy

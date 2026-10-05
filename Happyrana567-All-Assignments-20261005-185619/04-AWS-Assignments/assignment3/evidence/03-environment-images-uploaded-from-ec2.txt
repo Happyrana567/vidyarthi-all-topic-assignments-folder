@@ -1,0 +1,10 @@
+CommandId f50e0ecb-9500-4bc6-bd6f-b0c35e07de87
+Completed 54.2 KiB/54.2 KiB (498.1 KiB/s) with 1 file(s) remainingupload: ../../../../opt/aws35/source/beginner-html-site-styled/images/firefox-icon.png to s3://happy-aws35-178371640161-env-20260925/nonprod/image1.png
+Completed 1.7 KiB/1.7 KiB (18.7 KiB/s) with 1 file(s) remainingupload: ../../../../opt/aws35/source/explore/topics/nginx/nginx.png to s3://happy-aws35-178371640161-env-20260925/prod/image2.png
+{
+    "UserId": "AROASTB6HHNQWKILDUX6O:i-03e333e30dffcc0ae",
+    "Account": "178371640161",
+    "Arn": "arn:aws:sts::178371640161:assumed-role/happy-aws35-ec2/i-03e333e30dffcc0ae"
+}
+
+

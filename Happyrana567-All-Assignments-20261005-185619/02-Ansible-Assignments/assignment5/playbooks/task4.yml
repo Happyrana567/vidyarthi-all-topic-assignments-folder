@@ -1,0 +1,18 @@
+---
+- name: Verify Redis configuration template
+  hosts: all_linux
+  become: true
+  gather_facts: false
+
+  tasks:
+    - name: Load Redis role defaults
+      ansible.builtin.include_vars:
+        file: ../roles/redis/defaults/main.yml
+
+    - name: Deploy Redis configuration template
+      ansible.builtin.template:
+        src: ../roles/redis/templates/redis.conf.j2
+        dest: /etc/redis.conf
+        owner: root
+        group: root
+        mode: '0644'

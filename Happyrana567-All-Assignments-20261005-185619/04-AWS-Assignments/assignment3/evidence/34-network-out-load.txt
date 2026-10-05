@@ -1,0 +1,15 @@
+{
+  "mode": "out",
+  "workers": [
+    {
+      "200": 60,
+      "404": 1
+    },
+    {
+      "200": 61,
+      "404": 7
+    }
+  ],
+  "configured_max_duration_seconds": 480,
+  "note": "Stopped early after three targets became healthy. Test payload existed on original two servers; new third server returned 404 for that test-only file."
+}

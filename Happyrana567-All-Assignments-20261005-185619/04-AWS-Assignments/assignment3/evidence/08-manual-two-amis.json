@@ -1,0 +1,132 @@
+{
+  "captured_at": "2026-09-25T13:22:24.966720+00:00",
+  "region": "us-east-1",
+  "data": {
+    "Images": [
+      {
+        "PlatformDetails": "Linux/UNIX",
+        "UsageOperation": "RunInstances",
+        "BlockDeviceMappings": [
+          {
+            "Ebs": {
+              "DeleteOnTermination": true,
+              "Iops": 3000,
+              "SnapshotId": "snap-0ab06aa0ac55b390b",
+              "VolumeSize": 10,
+              "VolumeType": "gp3",
+              "Throughput": 125,
+              "Encrypted": true
+            },
+            "DeviceName": "/dev/sda1"
+          },
+          {
+            "DeviceName": "/dev/sdb",
+            "VirtualName": "ephemeral0"
+          },
+          {
+            "DeviceName": "/dev/sdc",
+            "VirtualName": "ephemeral1"
+          }
+        ],
+        "Description": "Manually installed Nginx reverse proxy V1 and S3 role-based assets",
+        "EnaSupport": true,
+        "Hypervisor": "xen",
+        "Name": "happy-aws35-nginx-v1-20260925",
+        "RootDeviceName": "/dev/sda1",
+        "RootDeviceType": "ebs",
+        "SriovNetSupport": "simple",
+        "Tags": [
+          {
+            "Key": "Name",
+            "Value": "happy-aws35-nginx-v1"
+          },
+          {
+            "Key": "Assignment",
+            "Value": "2-3"
+          },
+          {
+            "Key": "Project",
+            "Value": "AWS35-Happyrana567-20260925"
+          }
+        ],
+        "VirtualizationType": "hvm",
+        "BootMode": "uefi-preferred",
+        "SourceInstanceId": "i-03e333e30dffcc0ae",
+        "DeregistrationProtection": "disabled",
+        "SourceImageId": "ami-05a3e9423ae4d7a19",
+        "SourceImageRegion": "us-east-1",
+        "FreeTierEligible": true,
+        "ImageId": "ami-0656c1cb0726d3f57",
+        "ImageLocation": "178371640161/happy-aws35-nginx-v1-20260925",
+        "State": "available",
+        "OwnerId": "178371640161",
+        "CreationDate": "2026-09-25T12:34:20.000Z",
+        "Public": false,
+        "Architecture": "x86_64",
+        "ImageType": "machine"
+      },
+      {
+        "PlatformDetails": "Linux/UNIX",
+        "UsageOperation": "RunInstances",
+        "BlockDeviceMappings": [
+          {
+            "Ebs": {
+              "DeleteOnTermination": true,
+              "Iops": 3000,
+              "SnapshotId": "snap-0ed4cfeacbe7377b2",
+              "VolumeSize": 10,
+              "VolumeType": "gp3",
+              "Throughput": 125,
+              "Encrypted": true
+            },
+            "DeviceName": "/dev/sda1"
+          },
+          {
+            "DeviceName": "/dev/sdb",
+            "VirtualName": "ephemeral0"
+          },
+          {
+            "DeviceName": "/dev/sdc",
+            "VirtualName": "ephemeral1"
+          }
+        ],
+        "Description": "Manually updated V1 clone to V2; NGINX reverse proxy and S3 images",
+        "EnaSupport": true,
+        "Hypervisor": "xen",
+        "Name": "happy-aws35-nginx-v2-20260925",
+        "RootDeviceName": "/dev/sda1",
+        "RootDeviceType": "ebs",
+        "SriovNetSupport": "simple",
+        "Tags": [
+          {
+            "Key": "Assignment",
+            "Value": "2-3"
+          },
+          {
+            "Key": "Name",
+            "Value": "happy-nginx-v2"
+          },
+          {
+            "Key": "Project",
+            "Value": "AWS35-Happyrana567-20260925"
+          }
+        ],
+        "VirtualizationType": "hvm",
+        "BootMode": "uefi-preferred",
+        "SourceInstanceId": "i-0e24b56da5363f641",
+        "DeregistrationProtection": "disabled",
+        "SourceImageId": "ami-0656c1cb0726d3f57",
+        "SourceImageRegion": "us-east-1",
+        "FreeTierEligible": true,
+        "ImageId": "ami-0099135aa6631360b",
+        "ImageLocation": "178371640161/happy-aws35-nginx-v2-20260925",
+        "State": "available",
+        "OwnerId": "178371640161",
+        "CreationDate": "2026-09-25T13:18:11.000Z",
+        "Public": false,
+        "Architecture": "x86_64",
+        "ImageType": "machine"
+      }
+    ]
+  }
+}

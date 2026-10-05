@@ -1,0 +1,6 @@
+---
+- name: Install Redis using Redis role
+  hosts: all_linux
+  become: true
+  roles:
+    - redis

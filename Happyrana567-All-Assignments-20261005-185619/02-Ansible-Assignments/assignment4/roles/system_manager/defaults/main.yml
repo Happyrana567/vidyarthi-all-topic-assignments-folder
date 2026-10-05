@@ -1,0 +1,28 @@
+---
+# Packages managed by the system_manager role
+system_manager_packages:
+  - git
+  - curl
+  - vim
+  - unzip
+
+# Users managed by the system_manager role
+system_manager_users:
+  - name: ansibleuser
+    shell: /bin/bash
+    create_home: true
+
+# Git repositories managed by the system_manager role
+system_manager_git_repositories:
+  - repo: https://github.com/ansible/ansible-examples.git
+    dest: /opt/ansible-examples
+    version: master
+
+# Directory structures managed by the system_manager role
+system_manager_directories:
+  - /opt/system_manager
+  - /opt/system_manager/bin
+  - /opt/system_manager/config
+  - /opt/system_manager/data
+  - /opt/system_manager/logs
+  - /opt/system_manager/tmp

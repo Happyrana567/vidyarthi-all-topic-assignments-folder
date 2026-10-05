@@ -1,0 +1,18 @@
+{
+  "captured_at": "2026-09-25T13:58:22.428258+00:00",
+  "region": "us-east-1",
+  "data": {
+    "ninja1": {
+      "status": 200,
+      "server_header": "ip-10-0-3-186",
+      "page_server": "ip-10-0-3-186",
+      "image_object": "image1.png"
+    },
+    "ninja2": {
+      "status": 200,
+      "server_header": "ip-10-0-4-160",
+      "page_server": "ip-10-0-4-160",
+      "image_object": "image2.png"
+    }
+  }
+}

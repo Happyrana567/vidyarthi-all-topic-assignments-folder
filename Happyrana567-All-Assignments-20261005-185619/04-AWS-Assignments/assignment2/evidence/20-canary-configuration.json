@@ -1,0 +1,257 @@
+{
+  "captured_at": "2026-09-25T13:24:55.650371+00:00",
+  "region": "us-east-1",
+  "data": {
+    "listener": {
+      "Listeners": [
+        {
+          "ListenerArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:listener/app/happy-a23-nginx/bf45328003339ac4/d865024e8a70aaab",
+          "LoadBalancerArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:loadbalancer/app/happy-a23-nginx/bf45328003339ac4",
+          "Port": 80,
+          "Protocol": "HTTP",
+          "DefaultActions": [
+            {
+              "Type": "forward",
+              "ForwardConfig": {
+                "TargetGroups": [
+                  {
+                    "TargetGroupArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:targetgroup/happy-a23-green/23f83ea6e699f149",
+                    "Weight": 10
+                  },
+                  {
+                    "TargetGroupArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:targetgroup/happy-a23-nginx/89f287b21f74ba12",
+                    "Weight": 90
+                  }
+                ],
+                "TargetGroupStickinessConfig": {
+                  "Enabled": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "asg": {
+      "AutoScalingGroups": [
+        {
+          "AutoScalingGroupName": "happy-a23-nginx",
+          "AutoScalingGroupARN": "arn:aws:autoscaling:us-east-1:178371640161:autoScalingGroup:5e07098d-c987-4f3f-b2e3-b74a85179d0a:autoScalingGroupName/happy-a23-nginx",
+          "LaunchTemplate": {
+            "LaunchTemplateId": "lt-0041678653345ff19",
+            "LaunchTemplateName": "happy-a23-nginx",
+            "Version": "1"
+          },
+          "MinSize": 2,
+          "MaxSize": 3,
+          "DesiredCapacity": 3,
+          "DefaultCooldown": 300,
+          "AvailabilityZones": [
+            "us-east-1a",
+            "us-east-1b"
+          ],
+          "AvailabilityZoneIds": [
+            "use1-az1",
+            "use1-az2"
+          ],
+          "LoadBalancerNames": [],
+          "TargetGroupARNs": [
+            "arn:aws:elasticloadbalancing:us-east-1:178371640161:targetgroup/happy-a23-nginx/89f287b21f74ba12"
+          ],
+          "HealthCheckType": "ELB",
+          "HealthCheckGracePeriod": 120,
+          "Instances": [
+            {
+              "InstanceId": "i-02de4f41cd92328ce",
+              "InstanceType": "t3.micro",
+              "AvailabilityZone": "us-east-1b",
+              "AvailabilityZoneId": "use1-az2",
+              "LifecycleState": "InService",
+              "HealthStatus": "Healthy",
+              "LaunchTemplate": {
+                "LaunchTemplateId": "lt-0041678653345ff19",
+                "LaunchTemplateName": "happy-a23-nginx",
+                "Version": "1"
+              },
+              "ProtectedFromScaleIn": false
+            },
+            {
+              "InstanceId": "i-0b4e6fd5f42591889",
+              "InstanceType": "t3.micro",
+              "AvailabilityZone": "us-east-1a",
+              "AvailabilityZoneId": "use1-az1",
+              "LifecycleState": "InService",
+              "HealthStatus": "Healthy",
+              "ProtectedFromScaleIn": false
+            },
+            {
+              "InstanceId": "i-0cc377b7c96f0ac6b",
+              "InstanceType": "t3.micro",
+              "AvailabilityZone": "us-east-1a",
+              "AvailabilityZoneId": "use1-az1",
+              "LifecycleState": "InService",
+              "HealthStatus": "Healthy",
+              "LaunchTemplate": {
+                "LaunchTemplateId": "lt-0041678653345ff19",
+                "LaunchTemplateName": "happy-a23-nginx",
+                "Version": "1"
+              },
+              "ProtectedFromScaleIn": false
+            }
+          ],
+          "CreatedTime": "2026-09-25T13:23:54.801000+00:00",
+          "SuspendedProcesses": [],
+          "VPCZoneIdentifier": "subnet-0c87b2e58e9dd64ab,subnet-008daf4b0c6d0a541",
+          "EnabledMetrics": [
+            {
+              "Metric": "WarmPoolPendingCapacity",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "GroupTerminatingInstances",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "WarmPoolDesiredCapacity",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "GroupMaxSize",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "GroupTotalCapacity",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "GroupTerminatingRetainedInstances",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "GroupInServiceInstances",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "GroupTerminatingCapacity",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "GroupPendingCapacity",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "GroupAndWarmPoolDesiredCapacity",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "GroupStandbyCapacity",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "WarmPoolTotalCapacity",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "GroupTotalInstances",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "WarmPoolPendingRetainedCapacity",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "GroupDesiredCapacity",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "WarmPoolTerminatingRetainedCapacity",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "GroupMinSize",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "GroupInServiceCapacity",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "GroupAndWarmPoolTotalCapacity",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "GroupTerminatingRetainedCapacity",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "GroupPendingInstances",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "GroupStandbyInstances",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "WarmPoolTerminatingCapacity",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "WarmPoolMinSize",
+              "Granularity": "1Minute"
+            },
+            {
+              "Metric": "WarmPoolWarmedCapacity",
+              "Granularity": "1Minute"
+            }
+          ],
+          "Tags": [
+            {
+              "ResourceId": "happy-a23-nginx",
+              "ResourceType": "auto-scaling-group",
+              "Key": "Assignment",
+              "Value": "2-3",
+              "PropagateAtLaunch": true
+            },
+            {
+              "ResourceId": "happy-a23-nginx",
+              "ResourceType": "auto-scaling-group",
+              "Key": "Name",
+              "Value": "happy-a23-asg",
+              "PropagateAtLaunch": true
+            },
+            {
+              "ResourceId": "happy-a23-nginx",
+              "ResourceType": "auto-scaling-group",
+              "Key": "Project",
+              "Value": "AWS35-Happyrana567-20260925",
+              "PropagateAtLaunch": true
+            }
+          ],
+          "TerminationPolicies": [
+            "Default"
+          ],
+          "NewInstancesProtectedFromScaleIn": false,
+          "ServiceLinkedRoleARN": "arn:aws:iam::178371640161:role/aws-service-role/autoscaling.amazonaws.com/AWSServiceRoleForAutoScaling",
+          "DefaultInstanceWarmup": 60,
+          "TrafficSources": [
+            {
+              "Identifier": "arn:aws:elasticloadbalancing:us-east-1:178371640161:targetgroup/happy-a23-nginx/89f287b21f74ba12",
+              "Type": "elbv2"
+            }
+          ],
+          "AvailabilityZoneDistribution": {
+            "CapacityDistributionStrategy": "balanced-best-effort"
+          },
+          "CapacityReservationSpecification": {
+            "CapacityReservationPreference": "default"
+          },
+          "InstanceLifecyclePolicy": {
+            "RetentionTriggers": {
+              "TerminateHookAbandon": "terminate"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

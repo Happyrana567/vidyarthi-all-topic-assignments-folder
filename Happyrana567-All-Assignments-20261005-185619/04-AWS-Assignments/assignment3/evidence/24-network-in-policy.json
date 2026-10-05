@@ -1,0 +1,13 @@
+{
+  "captured_at": "2026-09-25T13:42:52.088681+00:00",
+  "region": "us-east-1",
+  "data": {
+    "PolicyARN": "arn:aws:autoscaling:us-east-1:178371640161:scalingPolicy:095a97de-2897-4e86-869e-c660575c5267:autoScalingGroupName/happy-a23-nginx:policyName/happy-test-network-in",
+    "Alarms": [
+      {
+        "AlarmName": "TargetTracking-happy-a23-nginx-AlarmHigh-27cdcaa5-daca-4c62-b0ad-00a3b84980c6",
+        "AlarmARN": "arn:aws:cloudwatch:us-east-1:178371640161:alarm:TargetTracking-happy-a23-nginx-AlarmHigh-27cdcaa5-daca-4c62-b0ad-00a3b84980c6"
+      }
+    ]
+  }
+}

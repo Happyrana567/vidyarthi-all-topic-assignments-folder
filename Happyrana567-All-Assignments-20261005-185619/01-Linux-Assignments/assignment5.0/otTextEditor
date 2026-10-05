@@ -1,0 +1,65 @@
+#!/bin/bash
+
+operation="$1"
+file="$2"
+
+case "$operation" in
+
+addLineTop)
+    line="$3"
+    sed -i "1i $line" "$file"
+    ;;
+
+addLineBottom)
+    line="$3"
+    echo "$line" >> "$file"
+    ;;
+
+addLineAt)
+    lineNumber="$3"
+    line="$4"
+    sed -i "${lineNumber}i $line" "$file"
+    ;;
+
+updateFirstWord)
+    oldWord="$3"
+    newWord="$4"
+    sed -i "0,/$oldWord/s//$newWord/" "$file"
+    ;;
+
+updateAllWords)
+    oldWord="$3"
+    newWord="$4"
+    sed -i "s/$oldWord/$newWord/g" "$file"
+    ;;
+
+insertWord)
+    word1="$3"
+    word2="$4"
+    insertWord="$5"
+    sed -i "s/\<$word1\>[[:space:]]\+\<$word2\>/$word1 $insertWord $word2/g" "$file"
+    ;;
+
+deleteLine)
+    lineNumber="$3"
+    sed -i "${lineNumber}d" "$file"
+    ;;
+
+deleteLineContainingWord)
+    word="$3"
+    sed -i "/$word/d" "$file"
+    ;;
+
+*)
+    echo "Invalid command."
+    echo "Available Commands:"
+    echo "addLineTop"
+    echo "addLineBottom"
+    echo "addLineAt"
+    echo "updateFirstWord"
+    echo "updateAllWords"
+    echo "insertWord"
+    echo "deleteLine"
+    echo "deleteLineContainingWord"
+    ;;
+esac

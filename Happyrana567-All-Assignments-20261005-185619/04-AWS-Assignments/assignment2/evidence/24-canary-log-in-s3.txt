@@ -1,0 +1,4 @@
+CommandId d3aa28b1-9a8d-4b67-8ea4-18bade1cbd71
+Completed 419 Bytes/419 Bytes (3.5 KiB/s) with 1 file(s) remainingupload: ../../../../opt/aws35/artifacts/canary-observations.json to s3://happy-aws35-178371640161-assets-20260925/logs/canary/observations.json
+
+

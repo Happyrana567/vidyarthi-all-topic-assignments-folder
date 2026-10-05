@@ -1,0 +1,1162 @@
+{
+  "captured_at": "2026-09-25T13:54:10.957430+00:00",
+  "region": "us-east-1",
+  "data": {
+    "started_at": "2026-09-25T13:49:10.354443+00:00",
+    "snapshots": [
+      {
+        "at": "2026-09-25T13:49:14.570826+00:00",
+        "desired": 2,
+        "instances": [
+          {
+            "InstanceId": "i-071f971a31f4d6c81",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1b",
+            "AvailabilityZoneId": "use1-az2",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          },
+          {
+            "InstanceId": "i-0b1e6bbf6fa07c74b",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1b",
+            "AvailabilityZoneId": "use1-az2",
+            "LifecycleState": "Terminating",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          },
+          {
+            "InstanceId": "i-0b3dc974b1b215dbb",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1a",
+            "AvailabilityZoneId": "use1-az1",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          }
+        ],
+        "targets": {
+          "TargetHealthDescriptions": [
+            {
+              "Target": {
+                "Id": "i-071f971a31f4d6c81",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            },
+            {
+              "Target": {
+                "Id": "i-0b3dc974b1b215dbb",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            },
+            {
+              "Target": {
+                "Id": "i-0b1e6bbf6fa07c74b",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "draining",
+                "Reason": "Target.DeregistrationInProgress",
+                "Description": "Target deregistration is in progress"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "at": "2026-09-25T13:49:38.866689+00:00",
+        "desired": 2,
+        "instances": [
+          {
+            "InstanceId": "i-071f971a31f4d6c81",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1b",
+            "AvailabilityZoneId": "use1-az2",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          },
+          {
+            "InstanceId": "i-0b1e6bbf6fa07c74b",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1b",
+            "AvailabilityZoneId": "use1-az2",
+            "LifecycleState": "Terminating",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          },
+          {
+            "InstanceId": "i-0b3dc974b1b215dbb",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1a",
+            "AvailabilityZoneId": "use1-az1",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          }
+        ],
+        "targets": {
+          "TargetHealthDescriptions": [
+            {
+              "Target": {
+                "Id": "i-071f971a31f4d6c81",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            },
+            {
+              "Target": {
+                "Id": "i-0b3dc974b1b215dbb",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "at": "2026-09-25T13:50:03.309450+00:00",
+        "desired": 2,
+        "instances": [
+          {
+            "InstanceId": "i-071f971a31f4d6c81",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1b",
+            "AvailabilityZoneId": "use1-az2",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          },
+          {
+            "InstanceId": "i-0b3dc974b1b215dbb",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1a",
+            "AvailabilityZoneId": "use1-az1",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          }
+        ],
+        "targets": {
+          "TargetHealthDescriptions": [
+            {
+              "Target": {
+                "Id": "i-071f971a31f4d6c81",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            },
+            {
+              "Target": {
+                "Id": "i-0b3dc974b1b215dbb",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "at": "2026-09-25T13:50:27.787789+00:00",
+        "desired": 2,
+        "instances": [
+          {
+            "InstanceId": "i-071f971a31f4d6c81",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1b",
+            "AvailabilityZoneId": "use1-az2",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          },
+          {
+            "InstanceId": "i-0b3dc974b1b215dbb",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1a",
+            "AvailabilityZoneId": "use1-az1",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          }
+        ],
+        "targets": {
+          "TargetHealthDescriptions": [
+            {
+              "Target": {
+                "Id": "i-071f971a31f4d6c81",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            },
+            {
+              "Target": {
+                "Id": "i-0b3dc974b1b215dbb",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "at": "2026-09-25T13:50:52.300125+00:00",
+        "desired": 2,
+        "instances": [
+          {
+            "InstanceId": "i-071f971a31f4d6c81",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1b",
+            "AvailabilityZoneId": "use1-az2",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          },
+          {
+            "InstanceId": "i-0b3dc974b1b215dbb",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1a",
+            "AvailabilityZoneId": "use1-az1",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          }
+        ],
+        "targets": {
+          "TargetHealthDescriptions": [
+            {
+              "Target": {
+                "Id": "i-071f971a31f4d6c81",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            },
+            {
+              "Target": {
+                "Id": "i-0b3dc974b1b215dbb",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "at": "2026-09-25T13:51:17.188591+00:00",
+        "desired": 2,
+        "instances": [
+          {
+            "InstanceId": "i-071f971a31f4d6c81",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1b",
+            "AvailabilityZoneId": "use1-az2",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          },
+          {
+            "InstanceId": "i-0b3dc974b1b215dbb",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1a",
+            "AvailabilityZoneId": "use1-az1",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          }
+        ],
+        "targets": {
+          "TargetHealthDescriptions": [
+            {
+              "Target": {
+                "Id": "i-071f971a31f4d6c81",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            },
+            {
+              "Target": {
+                "Id": "i-0b3dc974b1b215dbb",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "at": "2026-09-25T13:51:41.595750+00:00",
+        "desired": 2,
+        "instances": [
+          {
+            "InstanceId": "i-071f971a31f4d6c81",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1b",
+            "AvailabilityZoneId": "use1-az2",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          },
+          {
+            "InstanceId": "i-0b3dc974b1b215dbb",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1a",
+            "AvailabilityZoneId": "use1-az1",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          }
+        ],
+        "targets": {
+          "TargetHealthDescriptions": [
+            {
+              "Target": {
+                "Id": "i-071f971a31f4d6c81",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            },
+            {
+              "Target": {
+                "Id": "i-0b3dc974b1b215dbb",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "at": "2026-09-25T13:52:06.007639+00:00",
+        "desired": 2,
+        "instances": [
+          {
+            "InstanceId": "i-071f971a31f4d6c81",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1b",
+            "AvailabilityZoneId": "use1-az2",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          },
+          {
+            "InstanceId": "i-0b3dc974b1b215dbb",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1a",
+            "AvailabilityZoneId": "use1-az1",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          }
+        ],
+        "targets": {
+          "TargetHealthDescriptions": [
+            {
+              "Target": {
+                "Id": "i-071f971a31f4d6c81",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            },
+            {
+              "Target": {
+                "Id": "i-0b3dc974b1b215dbb",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "at": "2026-09-25T13:52:30.225878+00:00",
+        "desired": 2,
+        "instances": [
+          {
+            "InstanceId": "i-071f971a31f4d6c81",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1b",
+            "AvailabilityZoneId": "use1-az2",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          },
+          {
+            "InstanceId": "i-0b3dc974b1b215dbb",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1a",
+            "AvailabilityZoneId": "use1-az1",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          }
+        ],
+        "targets": {
+          "TargetHealthDescriptions": [
+            {
+              "Target": {
+                "Id": "i-071f971a31f4d6c81",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            },
+            {
+              "Target": {
+                "Id": "i-0b3dc974b1b215dbb",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "at": "2026-09-25T13:52:54.494136+00:00",
+        "desired": 2,
+        "instances": [
+          {
+            "InstanceId": "i-071f971a31f4d6c81",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1b",
+            "AvailabilityZoneId": "use1-az2",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          },
+          {
+            "InstanceId": "i-0b3dc974b1b215dbb",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1a",
+            "AvailabilityZoneId": "use1-az1",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          }
+        ],
+        "targets": {
+          "TargetHealthDescriptions": [
+            {
+              "Target": {
+                "Id": "i-071f971a31f4d6c81",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            },
+            {
+              "Target": {
+                "Id": "i-0b3dc974b1b215dbb",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "at": "2026-09-25T13:53:18.550672+00:00",
+        "desired": 3,
+        "instances": [
+          {
+            "InstanceId": "i-071f971a31f4d6c81",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1b",
+            "AvailabilityZoneId": "use1-az2",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          },
+          {
+            "InstanceId": "i-0b3dc974b1b215dbb",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1a",
+            "AvailabilityZoneId": "use1-az1",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          },
+          {
+            "InstanceId": "i-0de71f86fdd063225",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1b",
+            "AvailabilityZoneId": "use1-az2",
+            "LifecycleState": "Pending",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          }
+        ],
+        "targets": {
+          "TargetHealthDescriptions": [
+            {
+              "Target": {
+                "Id": "i-071f971a31f4d6c81",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            },
+            {
+              "Target": {
+                "Id": "i-0b3dc974b1b215dbb",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "at": "2026-09-25T13:53:42.827757+00:00",
+        "desired": 3,
+        "instances": [
+          {
+            "InstanceId": "i-071f971a31f4d6c81",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1b",
+            "AvailabilityZoneId": "use1-az2",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          },
+          {
+            "InstanceId": "i-0b3dc974b1b215dbb",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1a",
+            "AvailabilityZoneId": "use1-az1",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          },
+          {
+            "InstanceId": "i-0de71f86fdd063225",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1b",
+            "AvailabilityZoneId": "use1-az2",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          }
+        ],
+        "targets": {
+          "TargetHealthDescriptions": [
+            {
+              "Target": {
+                "Id": "i-071f971a31f4d6c81",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            },
+            {
+              "Target": {
+                "Id": "i-0b3dc974b1b215dbb",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            },
+            {
+              "Target": {
+                "Id": "i-0de71f86fdd063225",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "unhealthy",
+                "Reason": "Target.FailedHealthChecks",
+                "Description": "Health checks failed"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "at": "2026-09-25T13:54:06.830546+00:00",
+        "desired": 3,
+        "instances": [
+          {
+            "InstanceId": "i-071f971a31f4d6c81",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1b",
+            "AvailabilityZoneId": "use1-az2",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          },
+          {
+            "InstanceId": "i-0b3dc974b1b215dbb",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1a",
+            "AvailabilityZoneId": "use1-az1",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          },
+          {
+            "InstanceId": "i-0de71f86fdd063225",
+            "InstanceType": "t3.micro",
+            "AvailabilityZone": "us-east-1b",
+            "AvailabilityZoneId": "use1-az2",
+            "LifecycleState": "InService",
+            "HealthStatus": "Healthy",
+            "LaunchTemplate": {
+              "LaunchTemplateId": "lt-0041678653345ff19",
+              "LaunchTemplateName": "happy-a23-nginx",
+              "Version": "1"
+            },
+            "ProtectedFromScaleIn": false
+          }
+        ],
+        "targets": {
+          "TargetHealthDescriptions": [
+            {
+              "Target": {
+                "Id": "i-071f971a31f4d6c81",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            },
+            {
+              "Target": {
+                "Id": "i-0b3dc974b1b215dbb",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            },
+            {
+              "Target": {
+                "Id": "i-0de71f86fdd063225",
+                "Port": 80
+              },
+              "HealthCheckPort": "80",
+              "TargetHealth": {
+                "State": "healthy"
+              },
+              "AdministrativeOverride": {
+                "State": "no_override",
+                "Reason": "AdministrativeOverride.NoOverride",
+                "Description": "No override is currently active on target"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "activities": {
+      "Activities": [
+        {
+          "ActivityId": "18468363-5de3-3aab-407b-d84fb8db0ec4",
+          "AutoScalingGroupName": "happy-a23-nginx",
+          "Description": "Launching a new EC2 instance: i-0de71f86fdd063225",
+          "Cause": "At 2026-09-25T13:53:07Z a monitor alarm TargetTracking-happy-a23-nginx-AlarmHigh-12a07dab-2d7c-4dcc-a07a-a17f992c4d60 in state ALARM triggered policy happy-test-network-out changing the desired capacity from 2 to 3.  At 2026-09-25T13:53:12Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 2 to 3.",
+          "StartTime": "2026-09-25T13:53:14.958000+00:00",
+          "StatusCode": "WaitingForInstanceWarmup",
+          "Progress": 90,
+          "Details": "{\"Availability Zone ID\":\"use1-az2\",\"Subnet ID\":\"subnet-0c87b2e58e9dd64ab\",\"Availability Zone\":\"us-east-1b\",\"InvokingAlarms\":[{\"AlarmArn\":\"arn:aws:cloudwatch:us-east-1:178371640161:alarm:TargetTracking-happy-a23-nginx-AlarmHigh-12a07dab-2d7c-4dcc-a07a-a17f992c4d60\",\"Trigger\":{\"MetricName\":\"NetworkOut\",\"EvaluateLowSampleCountPercentile\":\"\",\"ComparisonOperator\":\"GreaterThanThreshold\",\"TreatMissingData\":\"\",\"Statistic\":\"AVERAGE\",\"StatisticType\":\"Statistic\",\"Period\":60,\"EvaluationPeriods\":3,\"Unit\":\"Bytes\",\"Namespace\":\"AWS/EC2\",\"Threshold\":5000000},\"AlarmName\":\"TargetTracking-happy-a23-nginx-AlarmHigh-12a07dab-2d7c-4dcc-a07a-a17f992c4d60\",\"AlarmDescription\":\"DO NOT EDIT OR DELETE. For TargetTrackingScaling policy arn:aws:autoscaling:us-east-1:178371640161:scalingPolicy:1261d3dc-a1d5-48eb-ad00-cfbedde4d98a:autoScalingGroupName/happy-a23-nginx:policyName/happy-test-network-out.\",\"AWSAccountId\":\"178371640161\",\"OldStateValue\":\"OK\",\"Region\":\"US East (N. Virginia)\",\"NewStateValue\":\"ALARM\",\"AlarmConfigurationUpdatedTimestamp\":1790344144155,\"StateChangeTime\":1790344386971}]}",
+          "AutoScalingGroupARN": "arn:aws:autoscaling:us-east-1:178371640161:autoScalingGroup:5e07098d-c987-4f3f-b2e3-b74a85179d0a:autoScalingGroupName/happy-a23-nginx"
+        },
+        {
+          "ActivityId": "82b68363-4e72-c0cd-0f99-f0606ad35b21",
+          "AutoScalingGroupName": "happy-a23-nginx",
+          "Description": "Terminating EC2 instance: i-0b1e6bbf6fa07c74b",
+          "Cause": "At 2026-09-25T13:49:02Z instance i-0b1e6bbf6fa07c74b was taken out of service in response to a user request, shrinking the capacity from 3 to 2.",
+          "StartTime": "2026-09-25T13:49:02+00:00",
+          "EndTime": "2026-09-25T13:49:39+00:00",
+          "StatusCode": "Successful",
+          "Progress": 100,
+          "Details": "{\"Availability Zone ID\":\"use1-az2\",\"Subnet ID\":\"subnet-0c87b2e58e9dd64ab\",\"Availability Zone\":\"us-east-1b\"}",
+          "AutoScalingGroupARN": "arn:aws:autoscaling:us-east-1:178371640161:autoScalingGroup:5e07098d-c987-4f3f-b2e3-b74a85179d0a:autoScalingGroupName/happy-a23-nginx"
+        },
+        {
+          "ActivityId": "8c468363-4867-f90b-a38d-adf0ac93d561",
+          "AutoScalingGroupName": "happy-a23-nginx",
+          "Description": "Launching a new EC2 instance: i-0b1e6bbf6fa07c74b",
+          "Cause": "At 2026-09-25T13:47:06Z a monitor alarm TargetTracking-happy-a23-nginx-AlarmHigh-27cdcaa5-daca-4c62-b0ad-00a3b84980c6 in state ALARM triggered policy happy-test-network-in changing the desired capacity from 2 to 3.  At 2026-09-25T13:47:21Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 2 to 3.",
+          "StartTime": "2026-09-25T13:47:23.006000+00:00",
+          "EndTime": "2026-09-25T13:48:27+00:00",
+          "StatusCode": "Successful",
+          "Progress": 100,
+          "Details": "{\"Availability Zone ID\":\"use1-az2\",\"Subnet ID\":\"subnet-0c87b2e58e9dd64ab\",\"Availability Zone\":\"us-east-1b\",\"InvokingAlarms\":[{\"AlarmArn\":\"arn:aws:cloudwatch:us-east-1:178371640161:alarm:TargetTracking-happy-a23-nginx-AlarmHigh-27cdcaa5-daca-4c62-b0ad-00a3b84980c6\",\"Trigger\":{\"MetricName\":\"NetworkIn\",\"EvaluateLowSampleCountPercentile\":\"\",\"ComparisonOperator\":\"GreaterThanThreshold\",\"TreatMissingData\":\"\",\"Statistic\":\"AVERAGE\",\"StatisticType\":\"Statistic\",\"Period\":60,\"EvaluationPeriods\":3,\"Unit\":\"Bytes\",\"Namespace\":\"AWS/EC2\",\"Threshold\":2000000},\"AlarmName\":\"TargetTracking-happy-a23-nginx-AlarmHigh-27cdcaa5-daca-4c62-b0ad-00a3b84980c6\",\"AlarmDescription\":\"DO NOT EDIT OR DELETE. For TargetTrackingScaling policy arn:aws:autoscaling:us-east-1:178371640161:scalingPolicy:095a97de-2897-4e86-869e-c660575c5267:autoScalingGroupName/happy-a23-nginx:policyName/happy-test-network-in.\",\"AWSAccountId\":\"178371640161\",\"OldStateValue\":\"OK\",\"Region\":\"US East (N. Virginia)\",\"NewStateValue\":\"ALARM\",\"AlarmConfigurationUpdatedTimestamp\":1790343771653,\"StateChangeTime\":1790344026474}]}",
+          "AutoScalingGroupARN": "arn:aws:autoscaling:us-east-1:178371640161:autoScalingGroup:5e07098d-c987-4f3f-b2e3-b74a85179d0a:autoScalingGroupName/happy-a23-nginx"
+        },
+        {
+          "ActivityId": "64768363-37b3-ec13-0850-fd480b21c090",
+          "AutoScalingGroupName": "happy-a23-nginx",
+          "Description": "Terminating EC2 instance: i-0bcee5ed046bd260b",
+          "Cause": "At 2026-09-25T13:42:49Z instance i-0bcee5ed046bd260b was taken out of service in response to a user request, shrinking the capacity from 3 to 2.",
+          "StartTime": "2026-09-25T13:42:49.339000+00:00",
+          "EndTime": "2026-09-25T13:43:47+00:00",
+          "StatusCode": "Successful",
+          "Progress": 100,
+          "Details": "{\"Availability Zone ID\":\"use1-az1\",\"Subnet ID\":\"subnet-008daf4b0c6d0a541\",\"Availability Zone\":\"us-east-1a\"}",
+          "AutoScalingGroupARN": "arn:aws:autoscaling:us-east-1:178371640161:autoScalingGroup:5e07098d-c987-4f3f-b2e3-b74a85179d0a:autoScalingGroupName/happy-a23-nginx"
+        },
+        {
+          "ActivityId": "05868363-306e-fa35-c574-90a222687a92",
+          "AutoScalingGroupName": "happy-a23-nginx",
+          "Description": "Launching a new EC2 instance: i-0bcee5ed046bd260b",
+          "Cause": "At 2026-09-25T13:40:36Z a monitor alarm TargetTracking-happy-a23-nginx-AlarmHigh-d4b40095-93d0-42c8-8ee0-e2f502d86962 in state ALARM triggered policy happy-test-cpu changing the desired capacity from 2 to 3.  At 2026-09-25T13:40:48Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 2 to 3.",
+          "StartTime": "2026-09-25T13:40:50.238000+00:00",
+          "EndTime": "2026-09-25T13:41:57+00:00",
+          "StatusCode": "Successful",
+          "Progress": 100,
+          "Details": "{\"Availability Zone ID\":\"use1-az1\",\"Subnet ID\":\"subnet-008daf4b0c6d0a541\",\"Availability Zone\":\"us-east-1a\",\"InvokingAlarms\":[{\"AlarmArn\":\"arn:aws:cloudwatch:us-east-1:178371640161:alarm:TargetTracking-happy-a23-nginx-AlarmHigh-d4b40095-93d0-42c8-8ee0-e2f502d86962\",\"Trigger\":{\"MetricName\":\"CPUUtilization\",\"EvaluateLowSampleCountPercentile\":\"\",\"ComparisonOperator\":\"GreaterThanThreshold\",\"TreatMissingData\":\"\",\"Statistic\":\"AVERAGE\",\"StatisticType\":\"Statistic\",\"Period\":60,\"EvaluationPeriods\":3,\"Unit\":null,\"Namespace\":\"AWS/EC2\",\"Threshold\":30},\"AlarmName\":\"TargetTracking-happy-a23-nginx-AlarmHigh-d4b40095-93d0-42c8-8ee0-e2f502d86962\",\"AlarmDescription\":\"DO NOT EDIT OR DELETE. For TargetTrackingScaling policy arn:aws:autoscaling:us-east-1:178371640161:scalingPolicy:82884127-87d2-4f4e-b674-d13bfa8c28f4:autoScalingGroupName/happy-a23-nginx:policyName/happy-test-cpu.\",\"AWSAccountId\":\"178371640161\",\"OldStateValue\":\"OK\",\"Region\":\"US East (N. Virginia)\",\"NewStateValue\":\"ALARM\",\"AlarmConfigurationUpdatedTimestamp\":1790343384339,\"StateChangeTime\":1790343635985}]}",
+          "AutoScalingGroupARN": "arn:aws:autoscaling:us-east-1:178371640161:autoScalingGroup:5e07098d-c987-4f3f-b2e3-b74a85179d0a:autoScalingGroupName/happy-a23-nginx"
+        },
+        {
+          "ActivityId": "65668363-17cb-5055-7ecc-a29e0061a51b",
+          "AutoScalingGroupName": "happy-a23-nginx",
+          "Description": "Launching a new EC2 instance: i-0b3dc974b1b215dbb",
+          "Cause": "At 2026-09-25T13:34:04Z an instance was launched in response to an instance refresh.",
+          "StartTime": "2026-09-25T13:34:06.548000+00:00",
+          "EndTime": "2026-09-25T13:35:13+00:00",
+          "StatusCode": "Successful",
+          "Progress": 100,
+          "Details": "{\"Availability Zone ID\":\"use1-az1\",\"Subnet ID\":\"subnet-008daf4b0c6d0a541\",\"Availability Zone\":\"us-east-1a\"}",
+          "AutoScalingGroupARN": "arn:aws:autoscaling:us-east-1:178371640161:autoScalingGroup:5e07098d-c987-4f3f-b2e3-b74a85179d0a:autoScalingGroupName/happy-a23-nginx"
+        },
+        {
+          "ActivityId": "90468363-17a9-e531-a209-6ade4d6f2ed5",
+          "AutoScalingGroupName": "happy-a23-nginx",
+          "Description": "Terminating EC2 instance: i-0b20a34ee9ef71b3d",
+          "Cause": "At 2026-09-25T13:34:04Z an instance was taken out of service in response to an instance refresh.",
+          "StartTime": "2026-09-25T13:34:04.409000+00:00",
+          "EndTime": "2026-09-25T13:35:01+00:00",
+          "StatusCode": "Successful",
+          "Progress": 100,
+          "Details": "{\"Availability Zone ID\":\"use1-az1\",\"Subnet ID\":\"subnet-008daf4b0c6d0a541\",\"Availability Zone\":\"us-east-1a\"}",
+          "AutoScalingGroupARN": "arn:aws:autoscaling:us-east-1:178371640161:autoScalingGroup:5e07098d-c987-4f3f-b2e3-b74a85179d0a:autoScalingGroupName/happy-a23-nginx"
+        },
+        {
+          "ActivityId": "7aa68363-134a-75b1-41d8-3550a171800f",
+          "AutoScalingGroupName": "happy-a23-nginx",
+          "Description": "Launching a new EC2 instance: i-071f971a31f4d6c81",
+          "Cause": "At 2026-09-25T13:32:50Z an instance was launched in response to an instance refresh.",
+          "StartTime": "2026-09-25T13:32:52.765000+00:00",
+          "EndTime": "2026-09-25T13:33:57+00:00",
+          "StatusCode": "Successful",
+          "Progress": 100,
+          "Details": "{\"Availability Zone ID\":\"use1-az2\",\"Subnet ID\":\"subnet-0c87b2e58e9dd64ab\",\"Availability Zone\":\"us-east-1b\"}",
+          "AutoScalingGroupARN": "arn:aws:autoscaling:us-east-1:178371640161:autoScalingGroup:5e07098d-c987-4f3f-b2e3-b74a85179d0a:autoScalingGroupName/happy-a23-nginx"
+        },
+        {
+          "ActivityId": "8b668363-132b-1c47-fbd4-85f2efffc9c5",
+          "AutoScalingGroupName": "happy-a23-nginx",
+          "Description": "Terminating EC2 instance: i-064b70ffe06614d8c",
+          "Cause": "At 2026-09-25T13:32:50Z an instance was taken out of service in response to an instance refresh.",
+          "StartTime": "2026-09-25T13:32:50.759000+00:00",
+          "EndTime": "2026-09-25T13:33:28+00:00",
+          "StatusCode": "Successful",
+          "Progress": 100,
+          "Details": "{\"Availability Zone ID\":\"use1-az2\",\"Subnet ID\":\"subnet-0c87b2e58e9dd64ab\",\"Availability Zone\":\"us-east-1b\"}",
+          "AutoScalingGroupARN": "arn:aws:autoscaling:us-east-1:178371640161:autoScalingGroup:5e07098d-c987-4f3f-b2e3-b74a85179d0a:autoScalingGroupName/happy-a23-nginx"
+        },
+        {
+          "ActivityId": "2be68363-0916-14eb-74ec-064317d31582",
+          "AutoScalingGroupName": "happy-a23-nginx",
+          "Description": "Launching a new EC2 instance: i-0b20a34ee9ef71b3d",
+          "Cause": "At 2026-09-25T13:30:03Z an instance was launched in response to an instance refresh.",
+          "StartTime": "2026-09-25T13:30:05.573000+00:00",
+          "EndTime": "2026-09-25T13:31:10+00:00",
+          "StatusCode": "Successful",
+          "Progress": 100,
+          "Details": "{\"Availability Zone ID\":\"use1-az1\",\"Subnet ID\":\"subnet-008daf4b0c6d0a541\",\"Availability Zone\":\"us-east-1a\"}",
+          "AutoScalingGroupARN": "arn:aws:autoscaling:us-east-1:178371640161:autoScalingGroup:5e07098d-c987-4f3f-b2e3-b74a85179d0a:autoScalingGroupName/happy-a23-nginx"
+        }
+      ],
+      "NextToken": "58768363-08f7-b783-4c2d-30b8e06edcae"
+    },
+    "policies": {
+      "ScalingPolicies": [
+        {
+          "AutoScalingGroupName": "happy-a23-nginx",
+          "PolicyName": "happy-test-network-out",
+          "PolicyARN": "arn:aws:autoscaling:us-east-1:178371640161:scalingPolicy:1261d3dc-a1d5-48eb-ad00-cfbedde4d98a:autoScalingGroupName/happy-a23-nginx:policyName/happy-test-network-out",
+          "PolicyType": "TargetTrackingScaling",
+          "StepAdjustments": [],
+          "EstimatedInstanceWarmup": 60,
+          "Alarms": [
+            {
+              "AlarmName": "TargetTracking-happy-a23-nginx-AlarmHigh-12a07dab-2d7c-4dcc-a07a-a17f992c4d60",
+              "AlarmARN": "arn:aws:cloudwatch:us-east-1:178371640161:alarm:TargetTracking-happy-a23-nginx-AlarmHigh-12a07dab-2d7c-4dcc-a07a-a17f992c4d60"
+            }
+          ],
+          "TargetTrackingConfiguration": {
+            "PredefinedMetricSpecification": {
+              "PredefinedMetricType": "ASGAverageNetworkOut"
+            },
+            "TargetValue": 5000000.0,
+            "DisableScaleIn": true
+          },
+          "Enabled": true
+        }
+      ]
+    }
+  }
+}

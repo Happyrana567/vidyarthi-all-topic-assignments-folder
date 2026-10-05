@@ -1,0 +1,8 @@
+{
+  "captured_at": "2026-09-25T13:48:25.326250+00:00",
+  "region": "us-east-1",
+  "data": {
+    "ninja1": "arn:aws:elasticloadbalancing:us-east-1:178371640161:targetgroup/happy-a3-ninja1/f8c87057ac9d3323",
+    "ninja2": "arn:aws:elasticloadbalancing:us-east-1:178371640161:targetgroup/happy-a3-ninja2/59883d393acd2f1e"
+  }
+}

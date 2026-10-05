@@ -1,0 +1,26 @@
+{
+  "captured_at": "2026-09-25T13:55:04.214289+00:00",
+  "region": "us-east-1",
+  "data": {
+    "CommandId": "adba5c9f-c547-46cb-b6f4-4845f0ab549d",
+    "InstanceId": "i-0de71f86fdd063225",
+    "Comment": "",
+    "DocumentName": "AWS-RunShellScript",
+    "DocumentVersion": "$DEFAULT",
+    "PluginName": "aws:runShellScript",
+    "ResponseCode": 0,
+    "ExecutionStartDateTime": "2026-09-25T13:54:54.051Z",
+    "ExecutionElapsedTime": "PT0.041S",
+    "ExecutionEndDateTime": "2026-09-25T13:54:54.051Z",
+    "Status": "Success",
+    "StatusDetails": "Success",
+    "StandardOutputContent": "inactive\nFri Sep 25 13:54:54 UTC 2026\n",
+    "StandardOutputUrl": "",
+    "StandardErrorContent": "",
+    "StandardErrorUrl": "",
+    "CloudWatchOutputConfig": {
+      "CloudWatchLogGroupName": "",
+      "CloudWatchOutputEnabled": false
+    }
+  }
+}

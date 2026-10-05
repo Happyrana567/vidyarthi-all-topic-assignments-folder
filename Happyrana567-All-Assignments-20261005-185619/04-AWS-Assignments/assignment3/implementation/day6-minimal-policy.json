@@ -1,0 +1,8 @@
+{
+ "Version":"2012-10-17",
+ "Statement":[
+  {"Sid":"CloudFrontCreationAndRead","Effect":"Allow","Action":["cloudfront:CreateDistribution","cloudfront:GetDistribution","cloudfront:GetDistributionConfig","cloudfront:ListDistributions","cloudfront:CreateOriginAccessControl","cloudfront:GetOriginAccessControl","cloudfront:ListOriginAccessControls"],"Resource":"*"},
+  {"Sid":"SpecificOriginBucketConfiguration","Effect":"Allow","Action":["s3:GetBucketPolicy","s3:PutBucketPolicy","s3:GetBucketLocation","s3:ListBucket"],"Resource":"arn:aws:s3:::happy-aws35-178371640161-assets-20260925"},
+  {"Sid":"ReadImageOrigin","Effect":"Allow","Action":"s3:GetObject","Resource":"arn:aws:s3:::happy-aws35-178371640161-assets-20260925/assets/*"}
+ ]
+}

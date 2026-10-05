@@ -1,0 +1,45 @@
+{
+  "captured_at": "2026-09-25T14:04:55.475309+00:00",
+  "region": "us-east-1",
+  "data": {
+    "MetricAlarms": [
+      {
+        "AlarmName": "TargetTracking-happy-a23-nginx-AlarmHigh-9a4f906e-f0a8-463a-a097-48412fef2388",
+        "AlarmArn": "arn:aws:cloudwatch:us-east-1:178371640161:alarm:TargetTracking-happy-a23-nginx-AlarmHigh-9a4f906e-f0a8-463a-a097-48412fef2388",
+        "AlarmDescription": "DO NOT EDIT OR DELETE. For TargetTrackingScaling policy arn:aws:autoscaling:us-east-1:178371640161:scalingPolicy:524aa6cf-53a6-45b1-8e62-a3ed8276b732:autoScalingGroupName/happy-a23-nginx:policyName/happy-test-requests.",
+        "AlarmConfigurationUpdatedTimestamp": "2026-09-25T19:29:02.489000+05:30",
+        "ActionsEnabled": true,
+        "OKActions": [],
+        "AlarmActions": [
+          "arn:aws:autoscaling:us-east-1:178371640161:scalingPolicy:524aa6cf-53a6-45b1-8e62-a3ed8276b732:autoScalingGroupName/happy-a23-nginx:policyName/happy-test-requests"
+        ],
+        "InsufficientDataActions": [],
+        "StateValue": "ALARM",
+        "StateReason": "Threshold Crossed: 3 datapoints [79.0 (25/09/26 14:01:00), 81.5 (25/09/26 14:00:00), 59.5 (25/09/26 13:59:00)] were greater than the threshold (30.0).",
+        "StateReasonData": "{\"version\":\"1.0\",\"queryDate\":\"2026-09-25T14:04:46.984+0000\",\"startDate\":\"2026-09-25T13:59:00.000+0000\",\"unit\":\"None\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[59.5,81.5,79.0],\"threshold\":30.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-09-25T14:01:00.000+0000\",\"sampleCount\":158.0,\"value\":79.0},{\"timestamp\":\"2026-09-25T14:00:00.000+0000\",\"sampleCount\":167.0,\"value\":81.5},{\"timestamp\":\"2026-09-25T13:59:00.000+0000\",\"sampleCount\":119.0,\"value\":59.5}]}",
+        "StateUpdatedTimestamp": "2026-09-25T19:34:46.985000+05:30",
+        "MetricName": "RequestCountPerTarget",
+        "Namespace": "AWS/ApplicationELB",
+        "Statistic": "Sum",
+        "Dimensions": [
+          {
+            "Name": "LoadBalancer",
+            "Value": "app/happy-a23-nginx/bf45328003339ac4"
+          },
+          {
+            "Name": "TargetGroup",
+            "Value": "targetgroup/happy-a23-nginx/89f287b21f74ba12"
+          }
+        ],
+        "Period": 60,
+        "Unit": "None",
+        "EvaluationPeriods": 3,
+        "Threshold": 30.0,
+        "ComparisonOperator": "GreaterThanThreshold",
+        "StateTransitionedTimestamp": "2026-09-25T19:34:46.985000+05:30"
+      }
+    ],
+    "CompositeAlarms": [],
+    "LogAlarms": []
+  }
+}

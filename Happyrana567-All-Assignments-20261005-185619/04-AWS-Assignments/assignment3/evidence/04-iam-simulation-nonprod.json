@@ -1,0 +1,49 @@
+{
+  "captured_at": "2026-09-25T12:43:23.957830+00:00",
+  "region": "us-east-1",
+  "data": {
+    "EvaluationResults": [
+      {
+        "EvalActionName": "s3:GetObject",
+        "EvalResourceName": "arn:aws:s3:::happy-aws35-178371640161-env-20260925/nonprod/image1.png",
+        "EvalDecision": "allowed",
+        "MatchedStatements": [
+          {
+            "SourcePolicyId": "user_happy-aws35-nonprod_NonprodOnly",
+            "SourcePolicyType": "IAM Policy",
+            "StartPosition": {
+              "Line": 4,
+              "Column": 199
+            },
+            "EndPosition": {
+              "Line": 5,
+              "Column": 161
+            }
+          }
+        ],
+        "MissingContextValues": [],
+        "EvalDecisionDetails": {},
+        "ResourceSpecificResults": [
+          {
+            "EvalResourceName": "arn:aws:s3:::happy-aws35-178371640161-env-20260925/nonprod/image1.png",
+            "EvalResourceDecision": "allowed",
+            "MatchedStatements": [
+              {
+                "SourcePolicyId": "user_happy-aws35-nonprod_NonprodOnly",
+                "SourcePolicyType": "IAM Policy",
+                "StartPosition": {
+                  "Line": 4,
+                  "Column": 199
+                },
+                "EndPosition": {
+                  "Line": 5,
+                  "Column": 161
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

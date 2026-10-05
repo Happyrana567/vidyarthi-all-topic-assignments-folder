@@ -1,0 +1,54 @@
+{
+  "captured_at": "2026-09-25T12:38:07.411983+00:00",
+  "region": "us-east-1",
+  "data": {
+    "Contents": [
+      {
+        "Key": "artifacts/v1/nginx.conf",
+        "LastModified": "2026-09-25T12:33:44+00:00",
+        "ETag": "\"5ccd879dd760a2911cca10cf90c0f46d\"",
+        "ChecksumAlgorithm": [
+          "CRC64NVME"
+        ],
+        "ChecksumType": "FULL_OBJECT",
+        "Size": 151,
+        "StorageClass": "STANDARD"
+      },
+      {
+        "Key": "artifacts/v1/render.py",
+        "LastModified": "2026-09-25T12:33:45+00:00",
+        "ETag": "\"d5a2cf255a901fa84a43c72287bd6d3a\"",
+        "ChecksumAlgorithm": [
+          "CRC64NVME"
+        ],
+        "ChecksumType": "FULL_OBJECT",
+        "Size": 1090,
+        "StorageClass": "STANDARD"
+      },
+      {
+        "Key": "assets/image1.png",
+        "LastModified": "2026-09-25T12:33:21+00:00",
+        "ETag": "\"59c780f5f8a38f40c42d0120a64a85d5\"",
+        "ChecksumAlgorithm": [
+          "CRC64NVME"
+        ],
+        "ChecksumType": "FULL_OBJECT",
+        "Size": 55480,
+        "StorageClass": "STANDARD"
+      },
+      {
+        "Key": "assets/image2.png",
+        "LastModified": "2026-09-25T12:33:22+00:00",
+        "ETag": "\"82379e420e90ebaa5c2b75af991a7112\"",
+        "ChecksumAlgorithm": [
+          "CRC64NVME"
+        ],
+        "ChecksumType": "FULL_OBJECT",
+        "Size": 1770,
+        "StorageClass": "STANDARD"
+      }
+    ],
+    "RequestCharged": null,
+    "Prefix": ""
+  }
+}

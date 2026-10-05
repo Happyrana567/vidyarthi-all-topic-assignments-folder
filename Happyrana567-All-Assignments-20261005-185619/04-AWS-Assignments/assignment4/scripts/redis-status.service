@@ -1,0 +1,15 @@
+[Unit]
+Description=Read-only Redis HTTP status for ALB
+After=redis-server.service network-online.target
+Wants=redis-server.service
+[Service]
+User=redis
+Group=redis
+ExecStart=/usr/bin/python3 /opt/redis-status/redis_status.py
+Restart=on-failure
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+[Install]
+WantedBy=multi-user.target

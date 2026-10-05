@@ -1,0 +1,28 @@
+CommandId 185e489f-91e0-46d5-ac47-90f0efa7f4b1
+{
+    "UserId": "AROASTB6HHNQ4FAY6LG2O:i-03e333e30dffcc0ae",
+    "Account": "178371640161",
+    "Arn": "arn:aws:sts::178371640161:assumed-role/happy-aws35-nginx-s3/i-03e333e30dffcc0ae"
+}
+{
+    "AcceptRanges": "bytes",
+    "LastModified": "Fri, 25 Sep 2026 12:43:54 GMT",
+    "ContentLength": 1770,
+    "ETag": "\"82379e420e90ebaa5c2b75af991a7112\"",
+    "ContentType": "image/png",
+    "ServerSideEncryption": "AES256",
+    "Metadata": {}
+}
+{
+    "AcceptRanges": "bytes",
+    "LastModified": "Fri, 25 Sep 2026 12:43:54 GMT",
+    "ContentLength": 55480,
+    "ETag": "\"59c780f5f8a38f40c42d0120a64a85d5\"",
+    "ContentType": "image/png",
+    "ServerSideEncryption": "AES256",
+    "Metadata": {}
+}
+7f3f5d99c0f49466ae283e719d45d784c2b867d249c3d0ebf58417f3293e1d35  /tmp/aws35-prod.png
+50f5b3a802d9318bfc8cf896585f3958b52f67bde94c08d6381befe546976be4  /tmp/aws35-nonprod.png
+
+

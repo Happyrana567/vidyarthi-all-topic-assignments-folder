@@ -1,0 +1,9 @@
+---
+galaxy_info:
+  author: Happy Rana
+  description: Install and configure Redis with OS-specific package versions
+  company: Gurukulam Powered by Opstree
+  license: MIT
+  min_ansible_version: "2.17"
+
+dependencies: []

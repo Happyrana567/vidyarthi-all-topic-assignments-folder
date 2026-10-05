@@ -1,0 +1,160 @@
+#!/bin/bash
+
+COMMAND="$1"
+
+case "$COMMAND" in
+
+topProcess)
+    COUNT="$2"
+    TYPE="$3"
+
+    if [[ -z "$COUNT" || -z "$TYPE" ]]; then
+        echo "Usage: ./otProcessManager topProcess <N> <memory|cpu>"
+        exit 1
+    fi
+
+    if [[ "$TYPE" == "memory" ]]; then
+        ps -eo pid,user,%mem,comm --sort=-%mem | head -n $((COUNT+1))
+    elif [[ "$TYPE" == "cpu" ]]; then
+        ps -eo pid,user,%cpu,comm --sort=-%cpu | head -n $((COUNT+1))
+    else
+        echo "Invalid type. Use memory or cpu."
+    fi
+    ;;
+
+killLeastPriorityProcess)
+
+    PID=$(ps -eo pid,user,ni,comm --sort=-ni | \
+    awk -v user="$USER" '
+    $2==user && $3>=0 {
+        print $1
+        exit
+    }')
+
+    if [[ -z "$PID" ]]; then
+        echo "No suitable process found."
+        exit 1
+    fi
+
+    if kill -9 "$PID" 2>/dev/null
+    then
+        echo "Successfully killed process PID: $PID"
+    else
+        echo "Failed to kill process PID: $PID"
+    fi
+    ;;
+
+RunningDurationProcess)
+
+    TARGET="$2"
+
+    if [[ -z "$TARGET" ]]; then
+        echo "Usage: ./otProcessManager RunningDurationProcess <processName|PID>"
+        exit 1
+    fi
+
+    if [[ "$TARGET" =~ ^[0-9]+$ ]]; then
+
+        ps -p "$TARGET" -o pid,comm,etime
+
+    else
+
+        OUTPUT=$(ps -C "$TARGET" -o pid,comm,etime)
+
+        if [[ $(echo "$OUTPUT" | wc -l) -gt 25 ]]; then
+            echo "$OUTPUT" | head -25
+            echo "..."
+            echo "Output limited to first 25 lines."
+        else
+            echo "$OUTPUT"
+        fi
+
+    fi
+    ;;
+
+listOrphanProcess)
+
+    OUTPUT=$(ps -eo pid,ppid,comm | awk '$2==1')
+
+    if [[ -z "$OUTPUT" ]]; then
+        echo "No orphan process found."
+    else
+        echo "$OUTPUT" | head -25
+    fi
+    ;;
+
+listZoombieProcess)
+
+    OUTPUT=$(ps -eo pid,ppid,state,comm | awk '$3~/Z/')
+
+    if [[ -z "$OUTPUT" ]]; then
+        echo "No zombie process found."
+    else
+        echo "$OUTPUT" | head -25
+    fi
+    ;;
+
+killProcess)
+
+    TARGET="$2"
+
+    if [[ -z "$TARGET" ]]; then
+        echo "Usage: ./otProcessManager killProcess <processName|PID>"
+        exit 1
+    fi
+
+    if [[ "$TARGET" =~ ^[0-9]+$ ]]; then
+
+        if kill -9 "$TARGET" 2>/dev/null
+        then
+            echo "Killed PID $TARGET"
+        else
+            echo "Failed to kill PID $TARGET"
+        fi
+
+    else
+
+        if pkill "$TARGET"
+        then
+            echo "Killed process $TARGET"
+        else
+            echo "Process not found."
+        fi
+
+    fi
+    ;;
+
+ListWaitingProcess)
+
+    OUTPUT=$(ps -eo pid,state,comm | awk '$2=="D"')
+
+    if [[ -z "$OUTPUT" ]]; then
+        echo "No waiting process found."
+    else
+        echo "$OUTPUT" | head -25
+    fi
+    ;;
+
+*)
+
+echo "Usage:
+
+./otProcessManager topProcess <N> memory
+
+./otProcessManager topProcess <N> cpu
+
+./otProcessManager killLeastPriorityProcess
+
+./otProcessManager RunningDurationProcess <processName|PID>
+
+./otProcessManager listOrphanProcess
+
+./otProcessManager listZoombieProcess
+
+./otProcessManager killProcess <processName|PID>
+
+./otProcessManager ListWaitingProcess
+"
+;;
+
+esac

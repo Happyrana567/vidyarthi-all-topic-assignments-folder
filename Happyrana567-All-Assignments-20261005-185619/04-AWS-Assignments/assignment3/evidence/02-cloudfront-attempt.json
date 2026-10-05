@@ -1,0 +1,8 @@
+{
+  "captured_at": "2026-09-25T12:41:44.398384+00:00",
+  "region": "us-east-1",
+  "data": {
+    "status": "BLOCKED",
+    "error": "cloudfront create-distribution: \naws: [ERROR]: An error occurred (AccessDenied) when calling the CreateDistribution operation: Your account must be verified before you can add new CloudFront resources. To verify your account, please contact AWS Support (https://console.aws.amazon.com/support/home#/) and include this error message.\n"
+  }
+}

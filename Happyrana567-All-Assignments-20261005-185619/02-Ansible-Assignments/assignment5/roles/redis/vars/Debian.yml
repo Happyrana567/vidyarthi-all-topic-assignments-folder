@@ -1,0 +1,4 @@
+---
+redis_package: redis-server
+redis_service: redis-server
+redis_version_package: "5:8.0.5-1"

@@ -1,0 +1,153 @@
+{
+  "captured_at": "2026-09-25T13:31:23.863843+00:00",
+  "region": "us-east-1",
+  "data": {
+    "targets": {
+      "TargetHealthDescriptions": [
+        {
+          "Target": {
+            "Id": "i-064b70ffe06614d8c",
+            "Port": 80
+          },
+          "HealthCheckPort": "80",
+          "TargetHealth": {
+            "State": "healthy"
+          },
+          "AdministrativeOverride": {
+            "State": "no_override",
+            "Reason": "AdministrativeOverride.NoOverride",
+            "Description": "No override is currently active on target"
+          }
+        },
+        {
+          "Target": {
+            "Id": "i-0b20a34ee9ef71b3d",
+            "Port": 80
+          },
+          "HealthCheckPort": "80",
+          "TargetHealth": {
+            "State": "healthy"
+          },
+          "AdministrativeOverride": {
+            "State": "no_override",
+            "Reason": "AdministrativeOverride.NoOverride",
+            "Description": "No override is currently active on target"
+          }
+        }
+      ]
+    },
+    "activities": {
+      "Activities": [
+        {
+          "ActivityId": "2be68363-0916-14eb-74ec-064317d31582",
+          "AutoScalingGroupName": "happy-a23-nginx",
+          "Description": "Launching a new EC2 instance: i-0b20a34ee9ef71b3d",
+          "Cause": "At 2026-09-25T13:30:03Z an instance was launched in response to an instance refresh.",
+          "StartTime": "2026-09-25T13:30:05.573000+00:00",
+          "EndTime": "2026-09-25T13:31:10+00:00",
+          "StatusCode": "Successful",
+          "Progress": 100,
+          "Details": "{\"Availability Zone ID\":\"use1-az1\",\"Subnet ID\":\"subnet-008daf4b0c6d0a541\",\"Availability Zone\":\"us-east-1a\"}",
+          "AutoScalingGroupARN": "arn:aws:autoscaling:us-east-1:178371640161:autoScalingGroup:5e07098d-c987-4f3f-b2e3-b74a85179d0a:autoScalingGroupName/happy-a23-nginx"
+        },
+        {
+          "ActivityId": "58768363-08f7-b783-4c2d-30b8e06edcae",
+          "AutoScalingGroupName": "happy-a23-nginx",
+          "Description": "Terminating EC2 instance: i-0cc377b7c96f0ac6b",
+          "Cause": "At 2026-09-25T13:30:03Z an instance was taken out of service in response to an instance refresh.",
+          "StartTime": "2026-09-25T13:30:03.629000+00:00",
+          "EndTime": "2026-09-25T13:31:00+00:00",
+          "StatusCode": "Successful",
+          "Progress": 100,
+          "Details": "{\"Availability Zone ID\":\"use1-az1\",\"Subnet ID\":\"subnet-008daf4b0c6d0a541\",\"Availability Zone\":\"us-east-1a\"}",
+          "AutoScalingGroupARN": "arn:aws:autoscaling:us-east-1:178371640161:autoScalingGroup:5e07098d-c987-4f3f-b2e3-b74a85179d0a:autoScalingGroupName/happy-a23-nginx"
+        },
+        {
+          "ActivityId": "00068363-04a1-dc03-a3d5-7f402c7f91d2",
+          "AutoScalingGroupName": "happy-a23-nginx",
+          "Description": "Launching a new EC2 instance: i-064b70ffe06614d8c",
+          "Cause": "At 2026-09-25T13:28:50Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 1 to 2.",
+          "StartTime": "2026-09-25T13:28:52.599000+00:00",
+          "EndTime": "2026-09-25T13:29:57+00:00",
+          "StatusCode": "Successful",
+          "Progress": 100,
+          "Details": "{\"Availability Zone ID\":\"use1-az2\",\"Subnet ID\":\"subnet-0c87b2e58e9dd64ab\",\"Availability Zone\":\"us-east-1b\"}",
+          "AutoScalingGroupARN": "arn:aws:autoscaling:us-east-1:178371640161:autoScalingGroup:5e07098d-c987-4f3f-b2e3-b74a85179d0a:autoScalingGroupName/happy-a23-nginx"
+        },
+        {
+          "ActivityId": "dbf68363-00c0-17c3-c3f7-9764b18cc864",
+          "AutoScalingGroupName": "happy-a23-nginx",
+          "Description": "Launching a new EC2 instance.  Status Reason: You have requested more vCPU capacity than your current vCPU limit of 8 allows for the instance bucket that the specified instance type belongs to. Please visit http://aws.amazon.com/contact-us/ec2-request to request an adjustment to this limit. Launching EC2 instance failed.",
+          "Cause": "At 2026-09-25T13:27:47Z an instance was launched in response to an instance refresh.",
+          "StartTime": "2026-09-25T13:27:48.997000+00:00",
+          "EndTime": "2026-09-25T13:27:48+00:00",
+          "StatusCode": "Failed",
+          "StatusMessage": "You have requested more vCPU capacity than your current vCPU limit of 8 allows for the instance bucket that the specified instance type belongs to. Please visit http://aws.amazon.com/contact-us/ec2-request to request an adjustment to this limit. Launching EC2 instance failed.",
+          "Progress": 100,
+          "Details": "{\"Availability Zone ID\":\"use1-az2\",\"Subnet ID\":\"subnet-0c87b2e58e9dd64ab\",\"Availability Zone\":\"us-east-1b\"}",
+          "AutoScalingGroupARN": "arn:aws:autoscaling:us-east-1:178371640161:autoScalingGroup:5e07098d-c987-4f3f-b2e3-b74a85179d0a:autoScalingGroupName/happy-a23-nginx"
+        },
+        {
+          "ActivityId": "a5768363-00a9-8036-db94-6c027a8b296d",
+          "AutoScalingGroupName": "happy-a23-nginx",
+          "Description": "Terminating EC2 instance: i-02de4f41cd92328ce",
+          "Cause": "At 2026-09-25T13:27:47Z an instance was taken out of service in response to an instance refresh.",
+          "StartTime": "2026-09-25T13:27:47.552000+00:00",
+          "EndTime": "2026-09-25T13:28:45+00:00",
+          "StatusCode": "Successful",
+          "Progress": 100,
+          "Details": "{\"Availability Zone ID\":\"use1-az2\",\"Subnet ID\":\"subnet-0c87b2e58e9dd64ab\",\"Availability Zone\":\"us-east-1b\"}",
+          "AutoScalingGroupARN": "arn:aws:autoscaling:us-east-1:178371640161:autoScalingGroup:5e07098d-c987-4f3f-b2e3-b74a85179d0a:autoScalingGroupName/happy-a23-nginx"
+        },
+        {
+          "ActivityId": "e7b68362-fff7-4994-34d1-07541b0ffa82",
+          "AutoScalingGroupName": "happy-a23-nginx",
+          "Description": "Detaching EC2 instance: i-0b4e6fd5f42591889",
+          "Cause": "At 2026-09-25T13:27:36Z instance i-0b4e6fd5f42591889 was detached in response to a user request, shrinking the capacity from 3 to 2.",
+          "StartTime": "2026-09-25T13:27:36.146000+00:00",
+          "EndTime": "2026-09-25T13:27:52+00:00",
+          "StatusCode": "Successful",
+          "Progress": 100,
+          "Details": "{\"Availability Zone ID\":\"use1-az1\",\"Subnet ID\":\"subnet-008daf4b0c6d0a541\",\"Availability Zone\":\"us-east-1a\"}",
+          "AutoScalingGroupARN": "arn:aws:autoscaling:us-east-1:178371640161:autoScalingGroup:5e07098d-c987-4f3f-b2e3-b74a85179d0a:autoScalingGroupName/happy-a23-nginx"
+        },
+        {
+          "ActivityId": "02968362-f597-2c55-c5c4-2b545077b336",
+          "AutoScalingGroupName": "happy-a23-nginx",
+          "Description": "Attaching an existing EC2 instance: i-0b4e6fd5f42591889",
+          "Cause": "At 2026-09-25T13:24:46Z an instance was added in response to user request. Keeping the capacity at the new 1.",
+          "StartTime": "2026-09-25T13:24:46.155000+00:00",
+          "EndTime": "2026-09-25T13:25:51+00:00",
+          "StatusCode": "Successful",
+          "Progress": 100,
+          "Details": "{\"Availability Zone ID\":\"use1-az1\",\"Availability Zone\":\"us-east-1a\"}",
+          "AutoScalingGroupARN": "arn:aws:autoscaling:us-east-1:178371640161:autoScalingGroup:5e07098d-c987-4f3f-b2e3-b74a85179d0a:autoScalingGroupName/happy-a23-nginx"
+        },
+        {
+          "ActivityId": "feb68362-f2d3-5bf4-7482-db0841762780",
+          "AutoScalingGroupName": "happy-a23-nginx",
+          "Description": "Launching a new EC2 instance: i-0cc377b7c96f0ac6b",
+          "Cause": "At 2026-09-25T13:23:54Z a user request created an AutoScalingGroup changing the desired capacity from 0 to 2.  At 2026-09-25T13:23:58Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 0 to 2.",
+          "StartTime": "2026-09-25T13:24:00.854000+00:00",
+          "EndTime": "2026-09-25T13:25:05+00:00",
+          "StatusCode": "Successful",
+          "Progress": 100,
+          "Details": "{\"Availability Zone ID\":\"use1-az1\",\"Subnet ID\":\"subnet-008daf4b0c6d0a541\",\"Availability Zone\":\"us-east-1a\"}",
+          "AutoScalingGroupARN": "arn:aws:autoscaling:us-east-1:178371640161:autoScalingGroup:5e07098d-c987-4f3f-b2e3-b74a85179d0a:autoScalingGroupName/happy-a23-nginx"
+        },
+        {
+          "ActivityId": "b8d68362-f2d1-3f3f-b2cc-23dbb8e0faf4",
+          "AutoScalingGroupName": "happy-a23-nginx",
+          "Description": "Launching a new EC2 instance: i-02de4f41cd92328ce",
+          "Cause": "At 2026-09-25T13:23:54Z a user request created an AutoScalingGroup changing the desired capacity from 0 to 2.  At 2026-09-25T13:23:58Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 0 to 2.",
+          "StartTime": "2026-09-25T13:24:00.719000+00:00",
+          "EndTime": "2026-09-25T13:25:05+00:00",
+          "StatusCode": "Successful",
+          "Progress": 100,
+          "Details": "{\"Availability Zone ID\":\"use1-az2\",\"Subnet ID\":\"subnet-0c87b2e58e9dd64ab\",\"Availability Zone\":\"us-east-1b\"}",
+          "AutoScalingGroupARN": "arn:aws:autoscaling:us-east-1:178371640161:autoScalingGroup:5e07098d-c987-4f3f-b2e3-b74a85179d0a:autoScalingGroupName/happy-a23-nginx"
+        }
+      ]
+    }
+  }
+}

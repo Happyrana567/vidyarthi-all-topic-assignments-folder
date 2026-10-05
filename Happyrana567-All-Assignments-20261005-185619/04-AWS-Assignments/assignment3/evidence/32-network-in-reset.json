@@ -1,0 +1,16 @@
+{
+  "captured_at": "2026-09-25T13:49:02.334419+00:00",
+  "region": "us-east-1",
+  "data": {
+    "Activity": {
+      "ActivityId": "82b68363-4e72-c0cd-0f99-f0606ad35b21",
+      "AutoScalingGroupName": "happy-a23-nginx",
+      "Description": "Terminating EC2 instance: i-0b1e6bbf6fa07c74b",
+      "Cause": "At 2026-09-25T13:49:02Z instance i-0b1e6bbf6fa07c74b was taken out of service in response to a user request, shrinking the capacity from 3 to 2.",
+      "StartTime": "2026-09-25T13:49:02+00:00",
+      "StatusCode": "InProgress",
+      "Progress": 0,
+      "Details": "{\"Availability Zone ID\":\"use1-az2\",\"Subnet ID\":\"subnet-0c87b2e58e9dd64ab\",\"Availability Zone\":\"us-east-1b\"}"
+    }
+  }
+}

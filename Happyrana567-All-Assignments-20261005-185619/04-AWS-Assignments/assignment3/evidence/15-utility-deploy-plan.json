@@ -1,0 +1,28 @@
+{
+  "apply": false,
+  "at": "2026-09-25T13:37:52.303715+00:00",
+  "action": "deploy",
+  "account": "178371640161",
+  "previous_configuration": {
+    "LaunchTemplateId": "lt-0041678653345ff19",
+    "LaunchTemplateName": "happy-a23-nginx",
+    "Version": "1"
+  },
+  "request": {
+    "AutoScalingGroupName": "happy-a23-nginx",
+    "Strategy": "Rolling",
+    "DesiredConfiguration": {
+      "LaunchTemplate": {
+        "LaunchTemplateId": "lt-0041678653345ff19",
+        "Version": "2"
+      }
+    },
+    "Preferences": {
+      "MinHealthyPercentage": 50,
+      "MaxHealthyPercentage": 100,
+      "InstanceWarmup": 60,
+      "SkipMatching": true,
+      "AutoRollback": true
+    }
+  }
+}

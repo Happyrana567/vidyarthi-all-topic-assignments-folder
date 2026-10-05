@@ -1,0 +1,46 @@
+{
+  "apply": true,
+  "at": "2026-09-25T13:50:48.815933+00:00",
+  "action": "rollback",
+  "account": "178371640161",
+  "previous_configuration": {
+    "LaunchTemplateId": "lt-0041678653345ff19",
+    "LaunchTemplateName": "happy-a23-nginx",
+    "Version": "1"
+  },
+  "request": {
+    "AutoScalingGroupName": "happy-a23-nginx",
+    "Strategy": "Rolling",
+    "DesiredConfiguration": {
+      "LaunchTemplate": {
+        "LaunchTemplateId": "lt-0041678653345ff19",
+        "Version": "1"
+      }
+    },
+    "Preferences": {
+      "MinHealthyPercentage": 50,
+      "MaxHealthyPercentage": 100,
+      "InstanceWarmup": 60,
+      "SkipMatching": true,
+      "AutoRollback": true
+    }
+  }
+}
+{
+  "refresh_id": "73b09039-694e-4e96-9ed7-718c06b7bf1b",
+  "status": "Pending",
+  "percent": null
+}
+{
+  "refresh_id": "73b09039-694e-4e96-9ed7-718c06b7bf1b",
+  "status": "Successful",
+  "percent": 100
+}
+{
+  "verified": true,
+  "version": "1",
+  "healthy_instances": [
+    "i-071f971a31f4d6c81",
+    "i-0b3dc974b1b215dbb"
+  ]
+}

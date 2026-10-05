@@ -1,0 +1,23 @@
+{
+  "captured_at": "2026-09-25T13:23:51.212673+00:00",
+  "region": "us-east-1",
+  "data": {
+    "TargetHealthDescriptions": [
+      {
+        "Target": {
+          "Id": "i-0b4e6fd5f42591889",
+          "Port": 80
+        },
+        "HealthCheckPort": "80",
+        "TargetHealth": {
+          "State": "healthy"
+        },
+        "AdministrativeOverride": {
+          "State": "no_override",
+          "Reason": "AdministrativeOverride.NoOverride",
+          "Description": "No override is currently active on target"
+        }
+      }
+    ]
+  }
+}

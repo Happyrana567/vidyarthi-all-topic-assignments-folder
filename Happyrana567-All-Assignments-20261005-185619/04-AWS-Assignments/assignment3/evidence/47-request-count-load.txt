@@ -1,0 +1,13 @@
+{
+  "mode": "requests",
+  "configured_max_duration_seconds": 480,
+  "actual_duration_seconds": 461.65,
+  "workers": [
+    {
+      "200": 606
+    },
+    {
+      "200": 610
+    }
+  ]
+}

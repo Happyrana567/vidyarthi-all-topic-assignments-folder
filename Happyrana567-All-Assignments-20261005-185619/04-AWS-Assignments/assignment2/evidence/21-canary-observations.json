@@ -1,0 +1,19 @@
+{
+  "captured_at": "2026-09-25T13:26:32.451152+00:00",
+  "region": "us-east-1",
+  "data": {
+    "samples": 100,
+    "versions": {
+      "V1": 86,
+      "V2": 14
+    },
+    "errors": [],
+    "latency_seconds_mean": 0.6062767304500266,
+    "latency_seconds_max": 1.5968694390003293,
+    "configured_weights": {
+      "V1": 90,
+      "V2": 10
+    },
+    "note": "Synthetic training requests, not real-user feedback."
+  }
+}

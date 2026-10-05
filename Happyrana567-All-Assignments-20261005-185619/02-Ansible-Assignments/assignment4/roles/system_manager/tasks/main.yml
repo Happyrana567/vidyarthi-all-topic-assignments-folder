@@ -1,0 +1,38 @@
+---
+- name: Install and manage required software packages
+  ansible.builtin.apt:
+    name: "{{ system_manager_packages }}"
+    state: present
+    update_cache: true
+    cache_valid_time: 3600
+
+- name: Manage system users
+  ansible.builtin.user:
+    name: "{{ item.name }}"
+    shell: "{{ item.shell }}"
+    create_home: "{{ item.create_home }}"
+    state: present
+  loop: "{{ system_manager_users }}"
+  tags:
+    - users
+
+- name: Manage Git repositories
+  ansible.builtin.git:
+    repo: "{{ item.repo }}"
+    dest: "{{ item.dest }}"
+    version: "{{ item.version }}"
+    update: true
+  loop: "{{ system_manager_git_repositories }}"
+  tags:
+    - git
+
+- name: Manage required system directory structure
+  ansible.builtin.file:
+    path: "{{ item }}"
+    state: directory
+    owner: root
+    group: root
+    mode: '0755'
+  loop: "{{ system_manager_directories }}"
+  tags:
+    - directories

@@ -1,0 +1,53 @@
+{
+  "captured_at": "2026-09-25T12:30:28.619631+00:00",
+  "region": "us-east-1",
+  "data": {
+    "TargetHealthDescriptions": [
+      {
+        "Target": {
+          "Id": "i-092cdc480972869f1",
+          "Port": 8080
+        },
+        "HealthCheckPort": "8080",
+        "TargetHealth": {
+          "State": "healthy"
+        },
+        "AdministrativeOverride": {
+          "State": "no_override",
+          "Reason": "AdministrativeOverride.NoOverride",
+          "Description": "No override is currently active on target"
+        }
+      },
+      {
+        "Target": {
+          "Id": "i-0ca2cff46f5ad0f25",
+          "Port": 8080
+        },
+        "HealthCheckPort": "8080",
+        "TargetHealth": {
+          "State": "healthy"
+        },
+        "AdministrativeOverride": {
+          "State": "no_override",
+          "Reason": "AdministrativeOverride.NoOverride",
+          "Description": "No override is currently active on target"
+        }
+      },
+      {
+        "Target": {
+          "Id": "i-04fa6eb16d231befd",
+          "Port": 8080
+        },
+        "HealthCheckPort": "8080",
+        "TargetHealth": {
+          "State": "healthy"
+        },
+        "AdministrativeOverride": {
+          "State": "no_override",
+          "Reason": "AdministrativeOverride.NoOverride",
+          "Description": "No override is currently active on target"
+        }
+      }
+    ]
+  }
+}

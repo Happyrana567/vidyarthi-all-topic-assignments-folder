@@ -1,0 +1,75 @@
+{
+  "captured_at": "2026-09-25T13:20:58.949817+00:00",
+  "region": "us-east-1",
+  "data": {
+    "LaunchTemplateVersions": [
+      {
+        "LaunchTemplateId": "lt-0041678653345ff19",
+        "LaunchTemplateName": "happy-a23-nginx",
+        "VersionNumber": 1,
+        "VersionDescription": "V1 manually created AMI",
+        "CreateTime": "2026-09-25T13:20:56+00:00",
+        "CreatedBy": "arn:aws:iam::178371640161:user/ansible-assignment3",
+        "DefaultVersion": true,
+        "LaunchTemplateData": {
+          "IamInstanceProfile": {
+            "Name": "happy-aws35-ec2"
+          },
+          "ImageId": "ami-0656c1cb0726d3f57",
+          "InstanceType": "t3.micro",
+          "KeyName": "happy-aws35-20260925",
+          "Monitoring": {
+            "Enabled": true
+          },
+          "UserData": "IyEvYmluL2Jhc2gKc2V0IC1ldQpzZWQgLWkgJ3MvPGhlYWQ+PHRpdGxlPi88aGVhZD48bWV0YSBjaGFyc2V0PSJVVEYtOCI+PHRpdGxlPi8nIC9vcHQvYXdzMzUvcmVuZGVyLnB5CnN5c3RlbWN0bCByZXN0YXJ0IGF3czM1LWJhY2tlbmQKZm9yIGF0dGVtcHQgaW4gJChzZXEgMSAzMCk7IGRvCiAgaWYgcHl0aG9uMyAvb3B0L2F3czM1L3JlbmRlci5weTsgdGhlbiBicmVhazsgZmkKICBzbGVlcCA1CmRvbmUKc3lzdGVtY3RsIHJlc3RhcnQgbmdpbngK",
+          "TagSpecifications": [
+            {
+              "ResourceType": "instance",
+              "Tags": [
+                {
+                  "Key": "Name",
+                  "Value": "happy-a23-asg"
+                },
+                {
+                  "Key": "Project",
+                  "Value": "AWS35-Happyrana567-20260925"
+                },
+                {
+                  "Key": "Assignment",
+                  "Value": "2-3"
+                }
+              ]
+            },
+            {
+              "ResourceType": "volume",
+              "Tags": [
+                {
+                  "Key": "Name",
+                  "Value": "happy-a23-asg"
+                },
+                {
+                  "Key": "Project",
+                  "Value": "AWS35-Happyrana567-20260925"
+                },
+                {
+                  "Key": "Assignment",
+                  "Value": "2-3"
+                }
+              ]
+            }
+          ],
+          "SecurityGroupIds": [
+            "sg-00727a9f9e2a357ec"
+          ],
+          "MetadataOptions": {
+            "HttpTokens": "required",
+            "HttpEndpoint": "enabled"
+          }
+        },
+        "Operator": {
+          "Managed": false
+        }
+      }
+    ]
+  }
+}

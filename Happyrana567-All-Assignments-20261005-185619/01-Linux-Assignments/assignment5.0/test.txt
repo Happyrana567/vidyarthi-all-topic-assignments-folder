@@ -1,0 +1,4 @@
+Ubuntu
+Linux
+AWS
+Kubernetes

@@ -1,0 +1,411 @@
+{
+  "captured_at": "2026-09-25T13:49:22.288567+00:00",
+  "region": "us-east-1",
+  "data": {
+    "CPUUtilization": {
+      "Label": "CPUUtilization",
+      "Datapoints": [
+        {
+          "Timestamp": "2026-09-25T19:08:00+05:30",
+          "Average": 82.78076476336679,
+          "Unit": "Percent"
+        },
+        {
+          "Timestamp": "2026-09-25T19:17:00+05:30",
+          "Average": 0.3336443184762157,
+          "Unit": "Percent"
+        },
+        {
+          "Timestamp": "2026-09-25T19:00:00+05:30",
+          "Average": 0.1831593319679637,
+          "Unit": "Percent"
+        },
+        {
+          "Timestamp": "2026-09-25T19:09:00+05:30",
+          "Average": 82.77349487290284,
+          "Unit": "Percent"
+        },
+        {
+          "Timestamp": "2026-09-25T19:18:00+05:30",
+          "Average": 0.2772938634021898,
+          "Unit": "Percent"
+        },
+        {
+          "Timestamp": "2026-09-25T19:10:00+05:30",
+          "Average": 82.61665749283324,
+          "Unit": "Percent"
+        },
+        {
+          "Timestamp": "2026-09-25T19:01:00+05:30",
+          "Average": 4.4668006888718095,
+          "Unit": "Percent"
+        },
+        {
+          "Timestamp": "2026-09-25T19:15:00+05:30",
+          "Average": 0.3208309028182863,
+          "Unit": "Percent"
+        },
+        {
+          "Timestamp": "2026-09-25T19:06:00+05:30",
+          "Average": 0.19987874873990513,
+          "Unit": "Percent"
+        },
+        {
+          "Timestamp": "2026-09-25T19:16:00+05:30",
+          "Average": 0.3205373571859183,
+          "Unit": "Percent"
+        },
+        {
+          "Timestamp": "2026-09-25T19:07:00+05:30",
+          "Average": 54.84379872789862,
+          "Unit": "Percent"
+        },
+        {
+          "Timestamp": "2026-09-25T18:59:00+05:30",
+          "Average": 0.1833333333333333,
+          "Unit": "Percent"
+        },
+        {
+          "Timestamp": "2026-09-25T19:04:00+05:30",
+          "Average": 8.799826834060408,
+          "Unit": "Percent"
+        },
+        {
+          "Timestamp": "2026-09-25T19:13:00+05:30",
+          "Average": 14.348890599010556,
+          "Unit": "Percent"
+        },
+        {
+          "Timestamp": "2026-09-25T19:05:00+05:30",
+          "Average": 0.18351072703613489,
+          "Unit": "Percent"
+        },
+        {
+          "Timestamp": "2026-09-25T19:14:00+05:30",
+          "Average": 0.33364195271937447,
+          "Unit": "Percent"
+        },
+        {
+          "Timestamp": "2026-09-25T19:11:00+05:30",
+          "Average": 83.72190389376229,
+          "Unit": "Percent"
+        },
+        {
+          "Timestamp": "2026-09-25T19:02:00+05:30",
+          "Average": 0.2083333333333333,
+          "Unit": "Percent"
+        },
+        {
+          "Timestamp": "2026-09-25T19:03:00+05:30",
+          "Average": 0.1833302778287028,
+          "Unit": "Percent"
+        },
+        {
+          "Timestamp": "2026-09-25T19:12:00+05:30",
+          "Average": 55.556408133319316,
+          "Unit": "Percent"
+        }
+      ]
+    },
+    "NetworkIn": {
+      "Label": "NetworkIn",
+      "Datapoints": [
+        {
+          "Timestamp": "2026-09-25T19:05:00+05:30",
+          "Sum": 17165.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:13:00+05:30",
+          "Sum": 3226413.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:15:00+05:30",
+          "Sum": 10040971.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:06:00+05:30",
+          "Sum": 26044.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:14:00+05:30",
+          "Sum": 11154249.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:16:00+05:30",
+          "Sum": 11177427.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:07:00+05:30",
+          "Sum": 25559.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:08:00+05:30",
+          "Sum": 21124.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:17:00+05:30",
+          "Sum": 10700545.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T18:59:00+05:30",
+          "Sum": 8428.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:09:00+05:30",
+          "Sum": 13608.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:18:00+05:30",
+          "Sum": 13953845.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:10:00+05:30",
+          "Sum": 13452.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:01:00+05:30",
+          "Sum": 24933.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:11:00+05:30",
+          "Sum": 13452.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:02:00+05:30",
+          "Sum": 61370.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:04:00+05:30",
+          "Sum": 92470.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:03:00+05:30",
+          "Sum": 8026.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:12:00+05:30",
+          "Sum": 20449.0,
+          "Unit": "Bytes"
+        }
+      ]
+    },
+    "NetworkOut": {
+      "Label": "NetworkOut",
+      "Datapoints": [
+        {
+          "Timestamp": "2026-09-25T19:05:00+05:30",
+          "Sum": 15249.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:13:00+05:30",
+          "Sum": 88660.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:15:00+05:30",
+          "Sum": 192162.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:06:00+05:30",
+          "Sum": 28746.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:14:00+05:30",
+          "Sum": 194791.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:16:00+05:30",
+          "Sum": 188492.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:07:00+05:30",
+          "Sum": 23644.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:08:00+05:30",
+          "Sum": 21471.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:17:00+05:30",
+          "Sum": 186125.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T18:59:00+05:30",
+          "Sum": 9323.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:09:00+05:30",
+          "Sum": 16220.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:18:00+05:30",
+          "Sum": 290121.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:10:00+05:30",
+          "Sum": 16064.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:01:00+05:30",
+          "Sum": 24490.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:11:00+05:30",
+          "Sum": 16064.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:02:00+05:30",
+          "Sum": 55063.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:04:00+05:30",
+          "Sum": 71643.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:03:00+05:30",
+          "Sum": 9085.0,
+          "Unit": "Bytes"
+        },
+        {
+          "Timestamp": "2026-09-25T19:12:00+05:30",
+          "Sum": 20854.0,
+          "Unit": "Bytes"
+        }
+      ]
+    },
+    "RequestCountPerTarget": {
+      "Label": "RequestCountPerTarget",
+      "Datapoints": [
+        {
+          "Timestamp": "2026-09-25T19:13:00+05:30",
+          "Sum": 20.0,
+          "Unit": "None"
+        },
+        {
+          "Timestamp": "2026-09-25T19:04:00+05:30",
+          "Sum": 2.5,
+          "Unit": "None"
+        },
+        {
+          "Timestamp": "2026-09-25T19:12:00+05:30",
+          "Sum": 2.5,
+          "Unit": "None"
+        },
+        {
+          "Timestamp": "2026-09-25T19:03:00+05:30",
+          "Sum": 3.0,
+          "Unit": "None"
+        },
+        {
+          "Timestamp": "2026-09-25T19:06:00+05:30",
+          "Sum": 0.5,
+          "Unit": "None"
+        },
+        {
+          "Timestamp": "2026-09-25T19:15:00+05:30",
+          "Sum": 20.5,
+          "Unit": "None"
+        },
+        {
+          "Timestamp": "2026-09-25T19:05:00+05:30",
+          "Sum": 1.5,
+          "Unit": "None"
+        },
+        {
+          "Timestamp": "2026-09-25T19:14:00+05:30",
+          "Sum": 19.5,
+          "Unit": "None"
+        },
+        {
+          "Timestamp": "2026-09-25T19:00:00+05:30",
+          "Sum": 3.0,
+          "Unit": "None"
+        },
+        {
+          "Timestamp": "2026-09-25T19:09:00+05:30",
+          "Sum": 0.0,
+          "Unit": "None"
+        },
+        {
+          "Timestamp": "2026-09-25T19:17:00+05:30",
+          "Sum": 22.5,
+          "Unit": "None"
+        },
+        {
+          "Timestamp": "2026-09-25T18:59:00+05:30",
+          "Sum": 2.5,
+          "Unit": "None"
+        },
+        {
+          "Timestamp": "2026-09-25T19:08:00+05:30",
+          "Sum": 0.0,
+          "Unit": "None"
+        },
+        {
+          "Timestamp": "2026-09-25T19:07:00+05:30",
+          "Sum": 0.0,
+          "Unit": "None"
+        },
+        {
+          "Timestamp": "2026-09-25T19:16:00+05:30",
+          "Sum": 20.5,
+          "Unit": "None"
+        },
+        {
+          "Timestamp": "2026-09-25T19:02:00+05:30",
+          "Sum": 1.0,
+          "Unit": "None"
+        },
+        {
+          "Timestamp": "2026-09-25T19:11:00+05:30",
+          "Sum": 0.0,
+          "Unit": "None"
+        },
+        {
+          "Timestamp": "2026-09-25T19:01:00+05:30",
+          "Sum": 1.5,
+          "Unit": "None"
+        },
+        {
+          "Timestamp": "2026-09-25T19:10:00+05:30",
+          "Sum": 0.0,
+          "Unit": "None"
+        }
+      ]
+    }
+  }
+}

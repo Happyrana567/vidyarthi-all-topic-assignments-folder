@@ -1,0 +1,10 @@
+redis_version_debian: "5:8.0.5-1"
+redis_version_redhat: "5.0.3-5.module+el8.4.0+12927+b9845322"
+
+redis_bind: "127.0.0.1"
+redis_port: 6379
+redis_protected_mode: "yes"
+redis_timeout: 2
+redis_appendonly: "yes"
+
+redis_dir: "/var/lib/redis"

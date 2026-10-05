@@ -1,0 +1,281 @@
+#!/bin/bash
+
+DB_FILE="servers.db"
+DEFAULT_PORT=22
+
+if [[ ! -f "$DB_FILE" ]]; then
+    touch "$DB_FILE"
+fi
+
+usage() {
+    echo "Usage:"
+    echo "  otssh -a -n <name> -h <host> -u <user> [-p port] [-i key]"
+    echo "  otssh ls"
+    echo "  otssh ls -d"
+    echo "  otssh update -n <name> -h <host> -u <user> [-p port] [-i key]"
+    echo "  otssh rm <name>"
+    echo "  otssh <name>"
+}
+
+add_server() {
+
+    local NAME=""
+    local HOST=""
+    local USER=""
+    local PORT="$DEFAULT_PORT"
+    local KEY=""
+
+    shift
+
+    while [[ $# -gt 0 ]]
+    do
+        case "$1" in
+            -n)
+                NAME="$2"
+                shift 2
+                ;;
+            -h)
+                HOST="$2"
+                shift 2
+                ;;
+            -u)
+                USER="$2"
+                shift 2
+                ;;
+            -p)
+                PORT="$2"
+                shift 2
+                ;;
+            -i)
+                KEY="$2"
+                shift 2
+                ;;
+            *)
+                shift
+                ;;
+        esac
+    done
+
+    # Validate required fields
+    if [[ -z "$NAME" || -z "$HOST" || -z "$USER" ]]; then
+        echo "[ERROR]: Name, Host and User are mandatory."
+        return 1
+    fi
+
+    # Check duplicate connection
+    if grep -q "^${NAME}|" "$DB_FILE"; then
+        echo "[ERROR]: Connection '$NAME' already exists."
+        return 1
+    fi
+
+    echo "${NAME}|${HOST}|${USER}|${PORT}|${KEY}" >> "$DB_FILE"
+
+    echo "Connection '$NAME' added successfully."
+}
+
+list_servers() {
+
+    while IFS="|" read -r NAME HOST USER PORT KEY
+    do
+        [[ -n "$NAME" ]] && echo "$NAME"
+    done < "$DB_FILE"
+
+}
+
+list_servers_details() {
+
+    while IFS="|" read -r NAME HOST USER PORT KEY
+    do
+
+        CMD="ssh"
+
+        if [[ -n "$KEY" ]]; then
+            CMD="$CMD -i $KEY"
+        fi
+
+        if [[ "$PORT" != "22" ]]; then
+            CMD="$CMD -p $PORT"
+        fi
+
+        CMD="$CMD $USER@$HOST"
+
+        echo "$NAME: $CMD"
+
+    done < "$DB_FILE"
+
+}
+
+update_server() {
+
+    local NAME=""
+    local HOST=""
+    local USER=""
+    local PORT=""
+    local KEY=""
+
+    shift
+
+    while [[ $# -gt 0 ]]
+    do
+        case "$1" in
+            -n)
+                NAME="$2"
+                shift 2
+                ;;
+            -h)
+                HOST="$2"
+                shift 2
+                ;;
+            -u)
+                USER="$2"
+                shift 2
+                ;;
+            -p)
+                PORT="$2"
+                shift 2
+                ;;
+            -i)
+                KEY="$2"
+                shift 2
+                ;;
+            *)
+                shift
+                ;;
+        esac
+    done
+
+    # Validate name
+    if [[ -z "$NAME" ]]; then
+        echo "[ERROR]: Connection name is required."
+        return 1
+    fi
+
+    # Check if connection exists
+    if ! grep -q "^${NAME}|" "$DB_FILE"; then
+        echo "[ERROR]: Connection '$NAME' not found."
+        return 1
+    fi
+
+    TMP_FILE=$(mktemp)
+
+    while IFS="|" read -r OLD_NAME OLD_HOST OLD_USER OLD_PORT OLD_KEY
+    do
+        if [[ "$OLD_NAME" == "$NAME" ]]; then
+
+            [[ -z "$HOST" ]] && HOST="$OLD_HOST"
+            [[ -z "$USER" ]] && USER="$OLD_USER"
+            [[ -z "$PORT" ]] && PORT="$OLD_PORT"
+            [[ -z "$KEY" ]] && KEY="$OLD_KEY"
+
+            echo "${NAME}|${HOST}|${USER}|${PORT}|${KEY}" >> "$TMP_FILE"
+
+        else
+
+            echo "${OLD_NAME}|${OLD_HOST}|${OLD_USER}|${OLD_PORT}|${OLD_KEY}" >> "$TMP_FILE"
+
+        fi
+
+    done < "$DB_FILE"
+
+    mv "$TMP_FILE" "$DB_FILE"
+
+    echo "Connection '$NAME' updated successfully."
+}
+ 
+
+delete_server() {
+
+    local NAME="$1"
+
+    # Validate input
+    if [[ -z "$NAME" ]]; then
+        echo "[ERROR]: Connection name is required."
+        return 1
+    fi
+
+    # Check if connection exists
+    if ! grep -q "^${NAME}|" "$DB_FILE"; then
+        echo "[ERROR]: Connection '$NAME' not found."
+        return 1
+    fi
+
+    TMP_FILE=$(mktemp)
+
+    while IFS="|" read -r OLD_NAME OLD_HOST OLD_USER OLD_PORT OLD_KEY
+    do
+        if [[ "$OLD_NAME" != "$NAME" ]]; then
+            echo "${OLD_NAME}|${OLD_HOST}|${OLD_USER}|${OLD_PORT}|${OLD_KEY}" >> "$TMP_FILE"
+        fi
+    done < "$DB_FILE"
+
+    mv "$TMP_FILE" "$DB_FILE"
+
+    echo "Connection '$NAME' deleted successfully."
+}
+
+connect_server() {
+
+    local NAME="$1"
+    local HOST=""
+    local USER=""
+    local PORT=""
+    local KEY=""
+    local FOUND=0
+
+    while IFS="|" read -r SERVER_NAME DB_HOST DB_USER DB_PORT DB_KEY
+    do
+        if [[ "$SERVER_NAME" == "$NAME" ]]; then
+            HOST="$DB_HOST"
+            USER="$DB_USER"
+            PORT="$DB_PORT"
+            KEY="$DB_KEY"
+            FOUND=1
+            break
+        fi
+    done < "$DB_FILE"
+
+    if [[ "$FOUND" -eq 0 ]]; then
+        echo "[ERROR]: Server information is not available, please add server first."
+        return 1
+    fi
+
+    echo "Connecting to $NAME on $PORT port as $USER..."
+
+    if [[ -n "$KEY" ]]; then
+        ssh -i "$KEY" -p "$PORT" "$USER@$HOST"
+    else
+        ssh -p "$PORT" "$USER@$HOST"
+    fi
+}
+if [[ $# -eq 0 ]]; then
+    usage
+    exit 1
+fi
+
+case "$1" in
+
+    -a)
+        add_server "$@"
+        ;;
+
+    ls)
+        if [[ "$2" == "-d" ]]; then
+            list_servers_details
+        else
+            list_servers
+        fi
+        ;;
+
+    update)
+        update_server "$@"
+        ;;
+
+    rm)
+        delete_server "$2"
+        ;;
+
+    *)
+        connect_server "$1"
+        ;;
+
+esac

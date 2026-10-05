@@ -1,0 +1,76 @@
+{
+  "captured_at": "2026-09-25T12:22:02.708697+00:00",
+  "region": "us-east-1",
+  "data": {
+    "operator_ip": "47.15.169.157",
+    "vpc": "vpc-0ce2807adb0605578",
+    "igw": "igw-085f5e2c54b0139b8",
+    "igw_attached": true,
+    "public_a": "subnet-0271b33b2c5d6e573",
+    "public_b": "subnet-084523cc10707102b",
+    "private_a": "subnet-008daf4b0c6d0a541",
+    "private_b": "subnet-0c87b2e58e9dd64ab",
+    "public_rt": "rtb-0e71e11f453c1e108",
+    "public_a_rt_assoc": "rtbassoc-0a2a9bb85b27067d6",
+    "public_b_rt_assoc": "rtbassoc-01fe1a9002038a6e1",
+    "private_rt": "rtb-032580585e0c03aae",
+    "private_a_rt_assoc": "rtbassoc-0b7797533ad6574b1",
+    "private_b_rt_assoc": "rtbassoc-01a3f08de3e6e364a",
+    "public_default_route": {
+      "Return": true
+    },
+    "eip": "eipalloc-0544d1eed1635a847",
+    "nat": "nat-06a38c5eb6f331a2e",
+    "private_default_route": {
+      "Return": true
+    },
+    "bastion_sg": "sg-06cc76df937829299",
+    "a1-alb_sg": "sg-0228718da5b20edb7",
+    "a1-app_sg": "sg-0340277ddeee0f34c",
+    "bastion_ssh": true,
+    "a1_http": true,
+    "a1_app_http": true,
+    "a1_app_ssh": true,
+    "ec2_role": "arn:aws:iam::178371640161:role/happy-aws35-ec2",
+    "ssm_policy": true,
+    "profile": "arn:aws:iam::178371640161:instance-profile/happy-aws35-ec2",
+    "profile_role": true,
+    "key_name": "happy-aws35-20260925",
+    "ubuntu_ami": "ami-05a3e9423ae4d7a19",
+    "bastion": "i-0aeeebee1bdcef25a",
+    "a1_tg": "arn:aws:elasticloadbalancing:us-east-1:178371640161:targetgroup/happy-a1-spring/d4cc1e801cc60487",
+    "a1_alb": {
+      "LoadBalancerArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:loadbalancer/app/happy-a1-spring/be6dc757224bf364",
+      "DNSName": "happy-a1-spring-1478211985.us-east-1.elb.amazonaws.com",
+      "CanonicalHostedZoneId": "Z35SXDOTRQ7X7K",
+      "CreatedTime": "2026-09-25T12:21:50.853000+00:00",
+      "LoadBalancerName": "happy-a1-spring",
+      "Scheme": "internet-facing",
+      "VpcId": "vpc-0ce2807adb0605578",
+      "State": {
+        "Code": "provisioning"
+      },
+      "Type": "application",
+      "AvailabilityZones": [
+        {
+          "ZoneName": "us-east-1b",
+          "SubnetId": "subnet-084523cc10707102b",
+          "LoadBalancerAddresses": []
+        },
+        {
+          "ZoneName": "us-east-1a",
+          "SubnetId": "subnet-0271b33b2c5d6e573",
+          "LoadBalancerAddresses": []
+        }
+      ],
+      "SecurityGroups": [
+        "sg-0228718da5b20edb7"
+      ],
+      "IpAddressType": "ipv4"
+    },
+    "a1_listener": "arn:aws:elasticloadbalancing:us-east-1:178371640161:listener/app/happy-a1-spring/be6dc757224bf364/bbd0ce4cdad21296",
+    "a1_lt": "lt-077c99ce698f5524a",
+    "a1_asg": "happy-a1-spring",
+    "a1_cpu_policy": "arn:aws:autoscaling:us-east-1:178371640161:scalingPolicy:1fc64dcd-043a-47f1-b917-2b0caedf080f:autoScalingGroupName/happy-a1-spring:policyName/happy-a1-cpu"
+  }
+}

@@ -1,0 +1,4 @@
+*.pem
+hosts
+inventory
+ansible.cfg

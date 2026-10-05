@@ -1,0 +1,10 @@
+{
+  "captured_at": "2026-09-25T13:21:39.443142+00:00",
+  "region": "us-east-1",
+  "data": {
+    "principal": "ansible-assignment3",
+    "operation": "GetObject prod/image2.png",
+    "exit_code": 254,
+    "error": "\naws: [ERROR]: An error occurred (AccessDenied) when calling the GetObject operation: User: arn:aws:iam::178371640161:user/ansible-assignment3 is not authorized to perform: s3:GetObject on resource: \"arn:aws:s3:::happy-aws35-178371640161-env-20260925/prod/image2.png\" with an explicit deny in a resource-based policy\n"
+  }
+}

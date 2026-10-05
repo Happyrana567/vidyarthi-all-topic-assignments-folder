@@ -1,0 +1,46 @@
+{
+  "apply": false,
+  "operation": "create-image",
+  "request": {
+    "InstanceId": "i-071f971a31f4d6c81",
+    "Name": "happy-nginx-plan-only",
+    "Description": "Assignment versioned NGINX image",
+    "TagSpecifications": [
+      {
+        "ResourceType": "image",
+        "Tags": [
+          {
+            "Key": "Project",
+            "Value": "AWS35-Happyrana567-20260925"
+          },
+          {
+            "Key": "Name",
+            "Value": "happy-nginx-plan-only"
+          },
+          {
+            "Key": "Assignment",
+            "Value": "3"
+          }
+        ]
+      },
+      {
+        "ResourceType": "snapshot",
+        "Tags": [
+          {
+            "Key": "Project",
+            "Value": "AWS35-Happyrana567-20260925"
+          },
+          {
+            "Key": "Name",
+            "Value": "happy-nginx-plan-only"
+          },
+          {
+            "Key": "Assignment",
+            "Value": "3"
+          }
+        ]
+      }
+    ]
+  },
+  "note": "AWS may reboot the source for a consistent image. No extra AMI is created in plan mode."
+}

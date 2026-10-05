@@ -1,0 +1,2031 @@
+{
+  "captured_at": "2026-09-25T14:13:00.639270+00:00",
+  "region": "us-east-1",
+  "data": {
+    "checks": {
+      "no_live_owned_instances": true,
+      "no_owned_volumes": true,
+      "no_owned_amis": true,
+      "no_owned_snapshots": true,
+      "owned_vpc_removed": true,
+      "preexisting_vpcs_preserved": true,
+      "no_active_owned_nat": true,
+      "owned_eip_released": true,
+      "owned_albs_removed": true,
+      "owned_target_groups_removed": true,
+      "owned_asgs_removed": true,
+      "owned_buckets_removed": true
+    },
+    "observations": {
+      "instances": {
+        "Reservations": [
+          {
+            "ReservationId": "r-0086f4943683e5edd",
+            "OwnerId": "178371640161",
+            "RequesterId": "661627717883",
+            "Groups": [],
+            "Instances": [
+              {
+                "Architecture": "x86_64",
+                "BlockDeviceMappings": [],
+                "ClientToken": "aca68362-0fca-063d-9237-f71ce74e7a30",
+                "EbsOptimized": false,
+                "EnaSupport": true,
+                "Hypervisor": "xen",
+                "NetworkInterfaces": [],
+                "RootDeviceName": "/dev/sda1",
+                "RootDeviceType": "ebs",
+                "SecurityGroups": [],
+                "StateReason": {
+                  "Code": "Client.UserInitiatedShutdown",
+                  "Message": "Client.UserInitiatedShutdown: User initiated shutdown"
+                },
+                "Tags": [
+                  {
+                    "Key": "Project",
+                    "Value": "AWS35-Happyrana567-20260925"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:version",
+                    "Value": "1"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:id",
+                    "Value": "lt-077c99ce698f5524a"
+                  },
+                  {
+                    "Key": "aws:autoscaling:groupName",
+                    "Value": "happy-a1-spring"
+                  },
+                  {
+                    "Key": "Assignment",
+                    "Value": "1"
+                  },
+                  {
+                    "Key": "Name",
+                    "Value": "happy-a1-spring"
+                  }
+                ],
+                "VirtualizationType": "hvm",
+                "CpuOptions": {
+                  "CoreCount": 1,
+                  "ThreadsPerCore": 2
+                },
+                "CapacityReservationSpecification": {
+                  "CapacityReservationPreference": "open"
+                },
+                "HibernationOptions": {
+                  "Configured": false
+                },
+                "MetadataOptions": {
+                  "State": "pending",
+                  "HttpTokens": "required",
+                  "HttpPutResponseHopLimit": 1,
+                  "HttpEndpoint": "enabled",
+                  "HttpProtocolIpv6": "disabled",
+                  "InstanceMetadataTags": "disabled"
+                },
+                "EnclaveOptions": {
+                  "Enabled": false
+                },
+                "BootMode": "uefi-preferred",
+                "PlatformDetails": "Linux/UNIX",
+                "UsageOperation": "RunInstances",
+                "UsageOperationUpdateTime": "2026-09-25T12:22:02+00:00",
+                "MaintenanceOptions": {
+                  "AutoRecovery": "default",
+                  "RebootMigration": "default"
+                },
+                "CurrentInstanceBootMode": "uefi",
+                "NetworkPerformanceOptions": {
+                  "BandwidthWeighting": "default"
+                },
+                "Operator": {
+                  "Managed": false,
+                  "HiddenByDefault": false
+                },
+                "SecondaryInterfaces": [],
+                "InstanceId": "i-092cdc480972869f1",
+                "ImageId": "ami-05a3e9423ae4d7a19",
+                "State": {
+                  "Code": 48,
+                  "Name": "terminated"
+                },
+                "PrivateDnsName": "",
+                "PublicDnsName": "",
+                "StateTransitionReason": "User initiated (2026-09-25 12:31:05 GMT)",
+                "KeyName": "happy-aws35-20260925",
+                "AmiLaunchIndex": 0,
+                "ProductCodes": [],
+                "InstanceType": "t3.small",
+                "LaunchTime": "2026-09-25T12:22:02+00:00",
+                "Placement": {
+                  "AvailabilityZoneId": "use1-az1",
+                  "GroupName": "",
+                  "Tenancy": "default",
+                  "AvailabilityZone": "us-east-1a"
+                },
+                "Monitoring": {
+                  "State": "disabled"
+                }
+              }
+            ]
+          },
+          {
+            "ReservationId": "r-0484f9514993b6449",
+            "OwnerId": "178371640161",
+            "Groups": [],
+            "Instances": [
+              {
+                "Architecture": "x86_64",
+                "BlockDeviceMappings": [],
+                "ClientToken": "3ad8f4e9-b66f-45c5-b4d9-90c521d5bd94",
+                "EbsOptimized": false,
+                "EnaSupport": true,
+                "Hypervisor": "xen",
+                "NetworkInterfaces": [],
+                "RootDeviceName": "/dev/sda1",
+                "RootDeviceType": "ebs",
+                "SecurityGroups": [],
+                "StateReason": {
+                  "Code": "Client.UserInitiatedShutdown",
+                  "Message": "Client.UserInitiatedShutdown: User initiated shutdown"
+                },
+                "Tags": [
+                  {
+                    "Key": "Name",
+                    "Value": "happy-a23-asg"
+                  },
+                  {
+                    "Key": "Project",
+                    "Value": "AWS35-Happyrana567-20260925"
+                  },
+                  {
+                    "Key": "Assignment",
+                    "Value": "2-3"
+                  }
+                ],
+                "VirtualizationType": "hvm",
+                "CpuOptions": {
+                  "CoreCount": 1,
+                  "ThreadsPerCore": 2
+                },
+                "CapacityReservationSpecification": {
+                  "CapacityReservationPreference": "open"
+                },
+                "HibernationOptions": {
+                  "Configured": false
+                },
+                "MetadataOptions": {
+                  "State": "pending",
+                  "HttpTokens": "required",
+                  "HttpPutResponseHopLimit": 1,
+                  "HttpEndpoint": "enabled",
+                  "HttpProtocolIpv6": "disabled",
+                  "InstanceMetadataTags": "disabled"
+                },
+                "EnclaveOptions": {
+                  "Enabled": false
+                },
+                "BootMode": "uefi-preferred",
+                "PlatformDetails": "Linux/UNIX",
+                "UsageOperation": "RunInstances",
+                "UsageOperationUpdateTime": "2026-09-25T13:21:42+00:00",
+                "MaintenanceOptions": {
+                  "AutoRecovery": "default",
+                  "RebootMigration": "default"
+                },
+                "CurrentInstanceBootMode": "uefi",
+                "NetworkPerformanceOptions": {
+                  "BandwidthWeighting": "default"
+                },
+                "Operator": {
+                  "Managed": false,
+                  "HiddenByDefault": false
+                },
+                "SecondaryInterfaces": [],
+                "InstanceId": "i-0b4e6fd5f42591889",
+                "ImageId": "ami-0099135aa6631360b",
+                "State": {
+                  "Code": 48,
+                  "Name": "terminated"
+                },
+                "PrivateDnsName": "",
+                "PublicDnsName": "",
+                "StateTransitionReason": "User initiated (2026-09-25 13:27:38 GMT)",
+                "KeyName": "happy-aws35-20260925",
+                "AmiLaunchIndex": 0,
+                "ProductCodes": [],
+                "InstanceType": "t3.micro",
+                "LaunchTime": "2026-09-25T13:21:42+00:00",
+                "Placement": {
+                  "AvailabilityZoneId": "use1-az1",
+                  "GroupName": "",
+                  "Tenancy": "default",
+                  "AvailabilityZone": "us-east-1a"
+                },
+                "Monitoring": {
+                  "State": "disabled"
+                }
+              }
+            ]
+          },
+          {
+            "ReservationId": "r-0496844abcd4600c5",
+            "OwnerId": "178371640161",
+            "RequesterId": "661627717883",
+            "Groups": [],
+            "Instances": [
+              {
+                "Architecture": "x86_64",
+                "BlockDeviceMappings": [],
+                "ClientToken": "a3368363-08f9-4278-45a7-0a2eec36b71f",
+                "EbsOptimized": false,
+                "EnaSupport": true,
+                "Hypervisor": "xen",
+                "NetworkInterfaces": [],
+                "RootDeviceName": "/dev/sda1",
+                "RootDeviceType": "ebs",
+                "SecurityGroups": [],
+                "StateReason": {
+                  "Code": "Client.UserInitiatedShutdown",
+                  "Message": "Client.UserInitiatedShutdown: User initiated shutdown"
+                },
+                "Tags": [
+                  {
+                    "Key": "Name",
+                    "Value": "happy-a23-asg"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:id",
+                    "Value": "lt-0041678653345ff19"
+                  },
+                  {
+                    "Key": "Assignment",
+                    "Value": "2-3"
+                  },
+                  {
+                    "Key": "Project",
+                    "Value": "AWS35-Happyrana567-20260925"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:version",
+                    "Value": "2"
+                  },
+                  {
+                    "Key": "aws:autoscaling:groupName",
+                    "Value": "happy-a23-nginx"
+                  }
+                ],
+                "VirtualizationType": "hvm",
+                "CpuOptions": {
+                  "CoreCount": 1,
+                  "ThreadsPerCore": 2
+                },
+                "CapacityReservationSpecification": {
+                  "CapacityReservationPreference": "open"
+                },
+                "HibernationOptions": {
+                  "Configured": false
+                },
+                "MetadataOptions": {
+                  "State": "pending",
+                  "HttpTokens": "required",
+                  "HttpPutResponseHopLimit": 1,
+                  "HttpEndpoint": "enabled",
+                  "HttpProtocolIpv6": "disabled",
+                  "InstanceMetadataTags": "disabled"
+                },
+                "EnclaveOptions": {
+                  "Enabled": false
+                },
+                "BootMode": "uefi-preferred",
+                "PlatformDetails": "Linux/UNIX",
+                "UsageOperation": "RunInstances",
+                "UsageOperationUpdateTime": "2026-09-25T13:30:05+00:00",
+                "MaintenanceOptions": {
+                  "AutoRecovery": "default",
+                  "RebootMigration": "default"
+                },
+                "CurrentInstanceBootMode": "uefi",
+                "NetworkPerformanceOptions": {
+                  "BandwidthWeighting": "default"
+                },
+                "Operator": {
+                  "Managed": false,
+                  "HiddenByDefault": false
+                },
+                "SecondaryInterfaces": [],
+                "InstanceId": "i-0b20a34ee9ef71b3d",
+                "ImageId": "ami-0099135aa6631360b",
+                "State": {
+                  "Code": 48,
+                  "Name": "terminated"
+                },
+                "PrivateDnsName": "",
+                "PublicDnsName": "",
+                "StateTransitionReason": "User initiated (2026-09-25 13:34:20 GMT)",
+                "KeyName": "happy-aws35-20260925",
+                "AmiLaunchIndex": 0,
+                "ProductCodes": [],
+                "InstanceType": "t3.micro",
+                "LaunchTime": "2026-09-25T13:30:05+00:00",
+                "Placement": {
+                  "AvailabilityZoneId": "use1-az1",
+                  "GroupName": "",
+                  "Tenancy": "default",
+                  "AvailabilityZone": "us-east-1a"
+                },
+                "Monitoring": {
+                  "State": "enabled"
+                }
+              }
+            ]
+          },
+          {
+            "ReservationId": "r-0368c1c8a241938a4",
+            "OwnerId": "178371640161",
+            "RequesterId": "661627717883",
+            "Groups": [],
+            "Instances": [
+              {
+                "Architecture": "x86_64",
+                "BlockDeviceMappings": [],
+                "ClientToken": "0af68362-f2b5-bd9a-aaf0-b54f6c680819",
+                "EbsOptimized": false,
+                "EnaSupport": true,
+                "Hypervisor": "xen",
+                "NetworkInterfaces": [],
+                "RootDeviceName": "/dev/sda1",
+                "RootDeviceType": "ebs",
+                "SecurityGroups": [],
+                "StateReason": {
+                  "Code": "Client.UserInitiatedShutdown",
+                  "Message": "Client.UserInitiatedShutdown: User initiated shutdown"
+                },
+                "Tags": [
+                  {
+                    "Key": "aws:ec2launchtemplate:version",
+                    "Value": "1"
+                  },
+                  {
+                    "Key": "Project",
+                    "Value": "AWS35-Happyrana567-20260925"
+                  },
+                  {
+                    "Key": "Name",
+                    "Value": "happy-a23-asg"
+                  },
+                  {
+                    "Key": "aws:autoscaling:groupName",
+                    "Value": "happy-a23-nginx"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:id",
+                    "Value": "lt-0041678653345ff19"
+                  },
+                  {
+                    "Key": "Assignment",
+                    "Value": "2-3"
+                  }
+                ],
+                "VirtualizationType": "hvm",
+                "CpuOptions": {
+                  "CoreCount": 1,
+                  "ThreadsPerCore": 2
+                },
+                "CapacityReservationSpecification": {
+                  "CapacityReservationPreference": "open"
+                },
+                "HibernationOptions": {
+                  "Configured": false
+                },
+                "MetadataOptions": {
+                  "State": "pending",
+                  "HttpTokens": "required",
+                  "HttpPutResponseHopLimit": 1,
+                  "HttpEndpoint": "enabled",
+                  "HttpProtocolIpv6": "disabled",
+                  "InstanceMetadataTags": "disabled"
+                },
+                "EnclaveOptions": {
+                  "Enabled": false
+                },
+                "BootMode": "uefi-preferred",
+                "PlatformDetails": "Linux/UNIX",
+                "UsageOperation": "RunInstances",
+                "UsageOperationUpdateTime": "2026-09-25T13:24:00+00:00",
+                "MaintenanceOptions": {
+                  "AutoRecovery": "default",
+                  "RebootMigration": "default"
+                },
+                "CurrentInstanceBootMode": "uefi",
+                "NetworkPerformanceOptions": {
+                  "BandwidthWeighting": "default"
+                },
+                "Operator": {
+                  "Managed": false,
+                  "HiddenByDefault": false
+                },
+                "SecondaryInterfaces": [],
+                "InstanceId": "i-0cc377b7c96f0ac6b",
+                "ImageId": "ami-0656c1cb0726d3f57",
+                "State": {
+                  "Code": 48,
+                  "Name": "terminated"
+                },
+                "PrivateDnsName": "",
+                "PublicDnsName": "",
+                "StateTransitionReason": "User initiated (2026-09-25 13:30:19 GMT)",
+                "KeyName": "happy-aws35-20260925",
+                "AmiLaunchIndex": 0,
+                "ProductCodes": [],
+                "InstanceType": "t3.micro",
+                "LaunchTime": "2026-09-25T13:24:00+00:00",
+                "Placement": {
+                  "AvailabilityZoneId": "use1-az1",
+                  "GroupName": "",
+                  "Tenancy": "default",
+                  "AvailabilityZone": "us-east-1a"
+                },
+                "Monitoring": {
+                  "State": "enabled"
+                }
+              }
+            ]
+          },
+          {
+            "ReservationId": "r-04189a1909da718a0",
+            "OwnerId": "178371640161",
+            "RequesterId": "661627717883",
+            "Groups": [],
+            "Instances": [
+              {
+                "Architecture": "x86_64",
+                "BlockDeviceMappings": [],
+                "ClientToken": "ddd68363-5dc4-cb96-d2ac-143b354ad16b",
+                "EbsOptimized": false,
+                "EnaSupport": true,
+                "Hypervisor": "xen",
+                "NetworkInterfaces": [],
+                "RootDeviceName": "/dev/sda1",
+                "RootDeviceType": "ebs",
+                "SecurityGroups": [],
+                "StateReason": {
+                  "Code": "Client.UserInitiatedShutdown",
+                  "Message": "Client.UserInitiatedShutdown: User initiated shutdown"
+                },
+                "Tags": [
+                  {
+                    "Key": "aws:ec2launchtemplate:id",
+                    "Value": "lt-0041678653345ff19"
+                  },
+                  {
+                    "Key": "Name",
+                    "Value": "happy-a23-asg"
+                  },
+                  {
+                    "Key": "Project",
+                    "Value": "AWS35-Happyrana567-20260925"
+                  },
+                  {
+                    "Key": "aws:autoscaling:groupName",
+                    "Value": "happy-a23-nginx"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:version",
+                    "Value": "1"
+                  },
+                  {
+                    "Key": "Assignment",
+                    "Value": "2-3"
+                  }
+                ],
+                "VirtualizationType": "hvm",
+                "CpuOptions": {
+                  "CoreCount": 1,
+                  "ThreadsPerCore": 2
+                },
+                "CapacityReservationSpecification": {
+                  "CapacityReservationPreference": "open"
+                },
+                "HibernationOptions": {
+                  "Configured": false
+                },
+                "MetadataOptions": {
+                  "State": "pending",
+                  "HttpTokens": "required",
+                  "HttpPutResponseHopLimit": 1,
+                  "HttpEndpoint": "enabled",
+                  "HttpProtocolIpv6": "disabled",
+                  "InstanceMetadataTags": "disabled"
+                },
+                "EnclaveOptions": {
+                  "Enabled": false
+                },
+                "BootMode": "uefi-preferred",
+                "PlatformDetails": "Linux/UNIX",
+                "UsageOperation": "RunInstances",
+                "UsageOperationUpdateTime": "2026-09-25T13:53:14+00:00",
+                "MaintenanceOptions": {
+                  "AutoRecovery": "default",
+                  "RebootMigration": "default"
+                },
+                "CurrentInstanceBootMode": "uefi",
+                "NetworkPerformanceOptions": {
+                  "BandwidthWeighting": "default"
+                },
+                "Operator": {
+                  "Managed": false,
+                  "HiddenByDefault": false
+                },
+                "SecondaryInterfaces": [],
+                "InstanceId": "i-0de71f86fdd063225",
+                "ImageId": "ami-0656c1cb0726d3f57",
+                "State": {
+                  "Code": 48,
+                  "Name": "terminated"
+                },
+                "PrivateDnsName": "",
+                "PublicDnsName": "",
+                "StateTransitionReason": "User initiated (2026-09-25 13:56:15 GMT)",
+                "KeyName": "happy-aws35-20260925",
+                "AmiLaunchIndex": 0,
+                "ProductCodes": [],
+                "InstanceType": "t3.micro",
+                "LaunchTime": "2026-09-25T13:53:14+00:00",
+                "Placement": {
+                  "AvailabilityZoneId": "use1-az2",
+                  "GroupName": "",
+                  "Tenancy": "default",
+                  "AvailabilityZone": "us-east-1b"
+                },
+                "Monitoring": {
+                  "State": "enabled"
+                }
+              }
+            ]
+          },
+          {
+            "ReservationId": "r-019d3a80236b6fe98",
+            "OwnerId": "178371640161",
+            "RequesterId": "661627717883",
+            "Groups": [],
+            "Instances": [
+              {
+                "Architecture": "x86_64",
+                "BlockDeviceMappings": [],
+                "ClientToken": "81868363-4849-a21e-451f-9528ff503d39",
+                "EbsOptimized": false,
+                "EnaSupport": true,
+                "Hypervisor": "xen",
+                "NetworkInterfaces": [],
+                "RootDeviceName": "/dev/sda1",
+                "RootDeviceType": "ebs",
+                "SecurityGroups": [],
+                "StateReason": {
+                  "Code": "Client.UserInitiatedShutdown",
+                  "Message": "Client.UserInitiatedShutdown: User initiated shutdown"
+                },
+                "Tags": [
+                  {
+                    "Key": "Name",
+                    "Value": "happy-a23-asg"
+                  },
+                  {
+                    "Key": "aws:autoscaling:groupName",
+                    "Value": "happy-a23-nginx"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:version",
+                    "Value": "1"
+                  },
+                  {
+                    "Key": "Project",
+                    "Value": "AWS35-Happyrana567-20260925"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:id",
+                    "Value": "lt-0041678653345ff19"
+                  },
+                  {
+                    "Key": "Assignment",
+                    "Value": "2-3"
+                  }
+                ],
+                "VirtualizationType": "hvm",
+                "CpuOptions": {
+                  "CoreCount": 1,
+                  "ThreadsPerCore": 2
+                },
+                "CapacityReservationSpecification": {
+                  "CapacityReservationPreference": "open"
+                },
+                "HibernationOptions": {
+                  "Configured": false
+                },
+                "MetadataOptions": {
+                  "State": "pending",
+                  "HttpTokens": "required",
+                  "HttpPutResponseHopLimit": 1,
+                  "HttpEndpoint": "enabled",
+                  "HttpProtocolIpv6": "disabled",
+                  "InstanceMetadataTags": "disabled"
+                },
+                "EnclaveOptions": {
+                  "Enabled": false
+                },
+                "BootMode": "uefi-preferred",
+                "PlatformDetails": "Linux/UNIX",
+                "UsageOperation": "RunInstances",
+                "UsageOperationUpdateTime": "2026-09-25T13:47:22+00:00",
+                "MaintenanceOptions": {
+                  "AutoRecovery": "default",
+                  "RebootMigration": "default"
+                },
+                "CurrentInstanceBootMode": "uefi",
+                "NetworkPerformanceOptions": {
+                  "BandwidthWeighting": "default"
+                },
+                "Operator": {
+                  "Managed": false,
+                  "HiddenByDefault": false
+                },
+                "SecondaryInterfaces": [],
+                "InstanceId": "i-0b1e6bbf6fa07c74b",
+                "ImageId": "ami-0656c1cb0726d3f57",
+                "State": {
+                  "Code": 48,
+                  "Name": "terminated"
+                },
+                "PrivateDnsName": "",
+                "PublicDnsName": "",
+                "StateTransitionReason": "User initiated (2026-09-25 13:49:18 GMT)",
+                "KeyName": "happy-aws35-20260925",
+                "AmiLaunchIndex": 0,
+                "ProductCodes": [],
+                "InstanceType": "t3.micro",
+                "LaunchTime": "2026-09-25T13:47:22+00:00",
+                "Placement": {
+                  "AvailabilityZoneId": "use1-az2",
+                  "GroupName": "",
+                  "Tenancy": "default",
+                  "AvailabilityZone": "us-east-1b"
+                },
+                "Monitoring": {
+                  "State": "enabled"
+                }
+              }
+            ]
+          },
+          {
+            "ReservationId": "r-0502cf6708dd0cfed",
+            "OwnerId": "178371640161",
+            "RequesterId": "661627717883",
+            "Groups": [],
+            "Instances": [
+              {
+                "Architecture": "x86_64",
+                "BlockDeviceMappings": [],
+                "ClientToken": "38468363-0483-c84e-4416-c658c6357c11",
+                "EbsOptimized": false,
+                "EnaSupport": true,
+                "Hypervisor": "xen",
+                "NetworkInterfaces": [],
+                "RootDeviceName": "/dev/sda1",
+                "RootDeviceType": "ebs",
+                "SecurityGroups": [],
+                "StateReason": {
+                  "Code": "Client.UserInitiatedShutdown",
+                  "Message": "Client.UserInitiatedShutdown: User initiated shutdown"
+                },
+                "Tags": [
+                  {
+                    "Key": "Assignment",
+                    "Value": "2-3"
+                  },
+                  {
+                    "Key": "aws:autoscaling:groupName",
+                    "Value": "happy-a23-nginx"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:version",
+                    "Value": "2"
+                  },
+                  {
+                    "Key": "Project",
+                    "Value": "AWS35-Happyrana567-20260925"
+                  },
+                  {
+                    "Key": "Name",
+                    "Value": "happy-a23-asg"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:id",
+                    "Value": "lt-0041678653345ff19"
+                  }
+                ],
+                "VirtualizationType": "hvm",
+                "CpuOptions": {
+                  "CoreCount": 1,
+                  "ThreadsPerCore": 2
+                },
+                "CapacityReservationSpecification": {
+                  "CapacityReservationPreference": "open"
+                },
+                "HibernationOptions": {
+                  "Configured": false
+                },
+                "MetadataOptions": {
+                  "State": "pending",
+                  "HttpTokens": "required",
+                  "HttpPutResponseHopLimit": 1,
+                  "HttpEndpoint": "enabled",
+                  "HttpProtocolIpv6": "disabled",
+                  "InstanceMetadataTags": "disabled"
+                },
+                "EnclaveOptions": {
+                  "Enabled": false
+                },
+                "BootMode": "uefi-preferred",
+                "PlatformDetails": "Linux/UNIX",
+                "UsageOperation": "RunInstances",
+                "UsageOperationUpdateTime": "2026-09-25T13:28:52+00:00",
+                "MaintenanceOptions": {
+                  "AutoRecovery": "default",
+                  "RebootMigration": "default"
+                },
+                "CurrentInstanceBootMode": "uefi",
+                "NetworkPerformanceOptions": {
+                  "BandwidthWeighting": "default"
+                },
+                "Operator": {
+                  "Managed": false,
+                  "HiddenByDefault": false
+                },
+                "SecondaryInterfaces": [],
+                "InstanceId": "i-064b70ffe06614d8c",
+                "ImageId": "ami-0099135aa6631360b",
+                "State": {
+                  "Code": 48,
+                  "Name": "terminated"
+                },
+                "PrivateDnsName": "",
+                "PublicDnsName": "",
+                "StateTransitionReason": "User initiated (2026-09-25 13:33:07 GMT)",
+                "KeyName": "happy-aws35-20260925",
+                "AmiLaunchIndex": 0,
+                "ProductCodes": [],
+                "InstanceType": "t3.micro",
+                "LaunchTime": "2026-09-25T13:28:52+00:00",
+                "Placement": {
+                  "AvailabilityZoneId": "use1-az2",
+                  "GroupName": "",
+                  "Tenancy": "default",
+                  "AvailabilityZone": "us-east-1b"
+                },
+                "Monitoring": {
+                  "State": "enabled"
+                }
+              }
+            ]
+          },
+          {
+            "ReservationId": "r-029f1f527c7d6813d",
+            "OwnerId": "178371640161",
+            "Groups": [],
+            "Instances": [
+              {
+                "Architecture": "x86_64",
+                "BlockDeviceMappings": [],
+                "ClientToken": "d2e9ab1e-ca2f-4727-b85c-cee5477686ad",
+                "EbsOptimized": false,
+                "EnaSupport": true,
+                "Hypervisor": "xen",
+                "NetworkInterfaces": [],
+                "RootDeviceName": "/dev/sda1",
+                "RootDeviceType": "ebs",
+                "SecurityGroups": [],
+                "StateReason": {
+                  "Code": "Client.UserInitiatedShutdown",
+                  "Message": "Client.UserInitiatedShutdown: User initiated shutdown"
+                },
+                "Tags": [
+                  {
+                    "Key": "Name",
+                    "Value": "happy-a23-nginx-builder"
+                  },
+                  {
+                    "Key": "Project",
+                    "Value": "AWS35-Happyrana567-20260925"
+                  },
+                  {
+                    "Key": "Assignment",
+                    "Value": "2-3"
+                  }
+                ],
+                "VirtualizationType": "hvm",
+                "CpuOptions": {
+                  "CoreCount": 1,
+                  "ThreadsPerCore": 2
+                },
+                "CapacityReservationSpecification": {
+                  "CapacityReservationPreference": "open"
+                },
+                "HibernationOptions": {
+                  "Configured": false
+                },
+                "MetadataOptions": {
+                  "State": "pending",
+                  "HttpTokens": "required",
+                  "HttpPutResponseHopLimit": 1,
+                  "HttpEndpoint": "enabled",
+                  "HttpProtocolIpv6": "disabled",
+                  "InstanceMetadataTags": "disabled"
+                },
+                "EnclaveOptions": {
+                  "Enabled": false
+                },
+                "BootMode": "uefi-preferred",
+                "PlatformDetails": "Linux/UNIX",
+                "UsageOperation": "RunInstances",
+                "UsageOperationUpdateTime": "2026-09-25T12:31:18+00:00",
+                "MaintenanceOptions": {
+                  "AutoRecovery": "default",
+                  "RebootMigration": "default"
+                },
+                "CurrentInstanceBootMode": "uefi",
+                "NetworkPerformanceOptions": {
+                  "BandwidthWeighting": "default"
+                },
+                "Operator": {
+                  "Managed": false,
+                  "HiddenByDefault": false
+                },
+                "SecondaryInterfaces": [],
+                "InstanceId": "i-03e333e30dffcc0ae",
+                "ImageId": "ami-05a3e9423ae4d7a19",
+                "State": {
+                  "Code": 48,
+                  "Name": "terminated"
+                },
+                "PrivateDnsName": "",
+                "PublicDnsName": "",
+                "StateTransitionReason": "User initiated (2026-09-25 13:20:27 GMT)",
+                "KeyName": "happy-aws35-20260925",
+                "AmiLaunchIndex": 0,
+                "ProductCodes": [],
+                "InstanceType": "t3.micro",
+                "LaunchTime": "2026-09-25T12:31:18+00:00",
+                "Placement": {
+                  "AvailabilityZoneId": "use1-az1",
+                  "GroupName": "",
+                  "Tenancy": "default",
+                  "AvailabilityZone": "us-east-1a"
+                },
+                "Monitoring": {
+                  "State": "enabled"
+                }
+              }
+            ]
+          },
+          {
+            "ReservationId": "r-078fefe5a87b65423",
+            "OwnerId": "178371640161",
+            "Groups": [],
+            "Instances": [
+              {
+                "Architecture": "x86_64",
+                "BlockDeviceMappings": [],
+                "ClientToken": "c53fb20b-9f40-438c-afd5-012c2cb78c89",
+                "EbsOptimized": false,
+                "EnaSupport": true,
+                "Hypervisor": "xen",
+                "NetworkInterfaces": [],
+                "RootDeviceName": "/dev/sda1",
+                "RootDeviceType": "ebs",
+                "SecurityGroups": [],
+                "StateReason": {
+                  "Code": "Client.UserInitiatedShutdown",
+                  "Message": "Client.UserInitiatedShutdown: User initiated shutdown"
+                },
+                "Tags": [
+                  {
+                    "Key": "Assignment",
+                    "Value": "1"
+                  },
+                  {
+                    "Key": "Name",
+                    "Value": "happy-aws35-bastion"
+                  },
+                  {
+                    "Key": "Project",
+                    "Value": "AWS35-Happyrana567-20260925"
+                  }
+                ],
+                "VirtualizationType": "hvm",
+                "CpuOptions": {
+                  "CoreCount": 1,
+                  "ThreadsPerCore": 2
+                },
+                "CapacityReservationSpecification": {
+                  "CapacityReservationPreference": "open"
+                },
+                "HibernationOptions": {
+                  "Configured": false
+                },
+                "MetadataOptions": {
+                  "State": "pending",
+                  "HttpTokens": "required",
+                  "HttpPutResponseHopLimit": 1,
+                  "HttpEndpoint": "enabled",
+                  "HttpProtocolIpv6": "disabled",
+                  "InstanceMetadataTags": "disabled"
+                },
+                "EnclaveOptions": {
+                  "Enabled": false
+                },
+                "BootMode": "uefi-preferred",
+                "PlatformDetails": "Linux/UNIX",
+                "UsageOperation": "RunInstances",
+                "UsageOperationUpdateTime": "2026-09-25T12:21:45+00:00",
+                "MaintenanceOptions": {
+                  "AutoRecovery": "default",
+                  "RebootMigration": "default"
+                },
+                "CurrentInstanceBootMode": "uefi",
+                "NetworkPerformanceOptions": {
+                  "BandwidthWeighting": "default"
+                },
+                "Operator": {
+                  "Managed": false,
+                  "HiddenByDefault": false
+                },
+                "SecondaryInterfaces": [],
+                "InstanceId": "i-0aeeebee1bdcef25a",
+                "ImageId": "ami-05a3e9423ae4d7a19",
+                "State": {
+                  "Code": 48,
+                  "Name": "terminated"
+                },
+                "PrivateDnsName": "",
+                "PublicDnsName": "",
+                "StateTransitionReason": "User initiated (2026-09-25 14:08:21 GMT)",
+                "KeyName": "happy-aws35-20260925",
+                "AmiLaunchIndex": 0,
+                "ProductCodes": [],
+                "InstanceType": "t3.micro",
+                "LaunchTime": "2026-09-25T12:21:45+00:00",
+                "Placement": {
+                  "AvailabilityZoneId": "use1-az1",
+                  "GroupName": "",
+                  "Tenancy": "default",
+                  "AvailabilityZone": "us-east-1a"
+                },
+                "Monitoring": {
+                  "State": "disabled"
+                }
+              }
+            ]
+          },
+          {
+            "ReservationId": "r-056aafa003b00fd6e",
+            "OwnerId": "178371640161",
+            "RequesterId": "661627717883",
+            "Groups": [],
+            "Instances": [
+              {
+                "Architecture": "x86_64",
+                "BlockDeviceMappings": [],
+                "ClientToken": "ce968363-17ac-3c18-be7b-7a0976d199b4",
+                "EbsOptimized": false,
+                "EnaSupport": true,
+                "Hypervisor": "xen",
+                "NetworkInterfaces": [],
+                "RootDeviceName": "/dev/sda1",
+                "RootDeviceType": "ebs",
+                "SecurityGroups": [],
+                "StateReason": {
+                  "Code": "Client.UserInitiatedShutdown",
+                  "Message": "Client.UserInitiatedShutdown: User initiated shutdown"
+                },
+                "Tags": [
+                  {
+                    "Key": "aws:autoscaling:groupName",
+                    "Value": "happy-a23-nginx"
+                  },
+                  {
+                    "Key": "Name",
+                    "Value": "happy-a23-asg"
+                  },
+                  {
+                    "Key": "Project",
+                    "Value": "AWS35-Happyrana567-20260925"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:version",
+                    "Value": "1"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:id",
+                    "Value": "lt-0041678653345ff19"
+                  },
+                  {
+                    "Key": "Assignment",
+                    "Value": "2-3"
+                  }
+                ],
+                "VirtualizationType": "hvm",
+                "CpuOptions": {
+                  "CoreCount": 1,
+                  "ThreadsPerCore": 2
+                },
+                "CapacityReservationSpecification": {
+                  "CapacityReservationPreference": "open"
+                },
+                "HibernationOptions": {
+                  "Configured": false
+                },
+                "MetadataOptions": {
+                  "State": "pending",
+                  "HttpTokens": "required",
+                  "HttpPutResponseHopLimit": 1,
+                  "HttpEndpoint": "enabled",
+                  "HttpProtocolIpv6": "disabled",
+                  "InstanceMetadataTags": "disabled"
+                },
+                "EnclaveOptions": {
+                  "Enabled": false
+                },
+                "BootMode": "uefi-preferred",
+                "PlatformDetails": "Linux/UNIX",
+                "UsageOperation": "RunInstances",
+                "UsageOperationUpdateTime": "2026-09-25T13:34:06+00:00",
+                "MaintenanceOptions": {
+                  "AutoRecovery": "default",
+                  "RebootMigration": "default"
+                },
+                "CurrentInstanceBootMode": "uefi",
+                "NetworkPerformanceOptions": {
+                  "BandwidthWeighting": "default"
+                },
+                "Operator": {
+                  "Managed": false,
+                  "HiddenByDefault": false
+                },
+                "SecondaryInterfaces": [],
+                "InstanceId": "i-0b3dc974b1b215dbb",
+                "ImageId": "ami-0656c1cb0726d3f57",
+                "State": {
+                  "Code": 48,
+                  "Name": "terminated"
+                },
+                "PrivateDnsName": "",
+                "PublicDnsName": "",
+                "StateTransitionReason": "User initiated (2026-09-25 14:08:21 GMT)",
+                "KeyName": "happy-aws35-20260925",
+                "AmiLaunchIndex": 0,
+                "ProductCodes": [],
+                "InstanceType": "t3.micro",
+                "LaunchTime": "2026-09-25T13:34:06+00:00",
+                "Placement": {
+                  "AvailabilityZoneId": "use1-az1",
+                  "GroupName": "",
+                  "Tenancy": "default",
+                  "AvailabilityZone": "us-east-1a"
+                },
+                "Monitoring": {
+                  "State": "enabled"
+                }
+              }
+            ]
+          },
+          {
+            "ReservationId": "r-00c18ccbcf852e939",
+            "OwnerId": "178371640161",
+            "RequesterId": "661627717883",
+            "Groups": [],
+            "Instances": [
+              {
+                "Architecture": "x86_64",
+                "BlockDeviceMappings": [],
+                "ClientToken": "ebf68363-6bb8-1368-c8f7-a5729fffcc10",
+                "EbsOptimized": false,
+                "EnaSupport": true,
+                "Hypervisor": "xen",
+                "NetworkInterfaces": [],
+                "RootDeviceName": "/dev/sda1",
+                "RootDeviceType": "ebs",
+                "SecurityGroups": [],
+                "StateReason": {
+                  "Code": "Client.UserInitiatedShutdown",
+                  "Message": "Client.UserInitiatedShutdown: User initiated shutdown"
+                },
+                "Tags": [
+                  {
+                    "Key": "Project",
+                    "Value": "AWS35-Happyrana567-20260925"
+                  },
+                  {
+                    "Key": "aws:autoscaling:groupName",
+                    "Value": "happy-a23-nginx"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:id",
+                    "Value": "lt-0041678653345ff19"
+                  },
+                  {
+                    "Key": "Name",
+                    "Value": "happy-a23-asg"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:version",
+                    "Value": "1"
+                  },
+                  {
+                    "Key": "Assignment",
+                    "Value": "2-3"
+                  }
+                ],
+                "VirtualizationType": "hvm",
+                "CpuOptions": {
+                  "CoreCount": 1,
+                  "ThreadsPerCore": 2
+                },
+                "CapacityReservationSpecification": {
+                  "CapacityReservationPreference": "open"
+                },
+                "HibernationOptions": {
+                  "Configured": false
+                },
+                "MetadataOptions": {
+                  "State": "pending",
+                  "HttpTokens": "required",
+                  "HttpPutResponseHopLimit": 1,
+                  "HttpEndpoint": "enabled",
+                  "HttpProtocolIpv6": "disabled",
+                  "InstanceMetadataTags": "disabled"
+                },
+                "EnclaveOptions": {
+                  "Enabled": false
+                },
+                "BootMode": "uefi-preferred",
+                "PlatformDetails": "Linux/UNIX",
+                "UsageOperation": "RunInstances",
+                "UsageOperationUpdateTime": "2026-09-25T13:57:03+00:00",
+                "MaintenanceOptions": {
+                  "AutoRecovery": "default",
+                  "RebootMigration": "default"
+                },
+                "CurrentInstanceBootMode": "uefi",
+                "NetworkPerformanceOptions": {
+                  "BandwidthWeighting": "default"
+                },
+                "Operator": {
+                  "Managed": false,
+                  "HiddenByDefault": false
+                },
+                "SecondaryInterfaces": [],
+                "InstanceId": "i-099432f8421b9f39a",
+                "ImageId": "ami-0656c1cb0726d3f57",
+                "State": {
+                  "Code": 48,
+                  "Name": "terminated"
+                },
+                "PrivateDnsName": "",
+                "PublicDnsName": "",
+                "StateTransitionReason": "User initiated (2026-09-25 13:59:16 GMT)",
+                "KeyName": "happy-aws35-20260925",
+                "AmiLaunchIndex": 0,
+                "ProductCodes": [],
+                "InstanceType": "t3.micro",
+                "LaunchTime": "2026-09-25T13:57:03+00:00",
+                "Placement": {
+                  "AvailabilityZoneId": "use1-az1",
+                  "GroupName": "",
+                  "Tenancy": "default",
+                  "AvailabilityZone": "us-east-1a"
+                },
+                "Monitoring": {
+                  "State": "enabled"
+                }
+              }
+            ]
+          },
+          {
+            "ReservationId": "r-0ec184b812dea6a44",
+            "OwnerId": "178371640161",
+            "RequesterId": "661627717883",
+            "Groups": [],
+            "Instances": [
+              {
+                "Architecture": "x86_64",
+                "BlockDeviceMappings": [],
+                "ClientToken": "0f768363-3053-1920-e97f-cb4cd5eea910",
+                "EbsOptimized": false,
+                "EnaSupport": true,
+                "Hypervisor": "xen",
+                "NetworkInterfaces": [],
+                "RootDeviceName": "/dev/sda1",
+                "RootDeviceType": "ebs",
+                "SecurityGroups": [],
+                "StateReason": {
+                  "Code": "Client.UserInitiatedShutdown",
+                  "Message": "Client.UserInitiatedShutdown: User initiated shutdown"
+                },
+                "Tags": [
+                  {
+                    "Key": "Name",
+                    "Value": "happy-a23-asg"
+                  },
+                  {
+                    "Key": "aws:autoscaling:groupName",
+                    "Value": "happy-a23-nginx"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:version",
+                    "Value": "1"
+                  },
+                  {
+                    "Key": "Assignment",
+                    "Value": "2-3"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:id",
+                    "Value": "lt-0041678653345ff19"
+                  },
+                  {
+                    "Key": "Project",
+                    "Value": "AWS35-Happyrana567-20260925"
+                  }
+                ],
+                "VirtualizationType": "hvm",
+                "CpuOptions": {
+                  "CoreCount": 1,
+                  "ThreadsPerCore": 2
+                },
+                "CapacityReservationSpecification": {
+                  "CapacityReservationPreference": "open"
+                },
+                "HibernationOptions": {
+                  "Configured": false
+                },
+                "MetadataOptions": {
+                  "State": "pending",
+                  "HttpTokens": "required",
+                  "HttpPutResponseHopLimit": 1,
+                  "HttpEndpoint": "enabled",
+                  "HttpProtocolIpv6": "disabled",
+                  "InstanceMetadataTags": "disabled"
+                },
+                "EnclaveOptions": {
+                  "Enabled": false
+                },
+                "BootMode": "uefi-preferred",
+                "PlatformDetails": "Linux/UNIX",
+                "UsageOperation": "RunInstances",
+                "UsageOperationUpdateTime": "2026-09-25T13:40:49+00:00",
+                "MaintenanceOptions": {
+                  "AutoRecovery": "default",
+                  "RebootMigration": "default"
+                },
+                "CurrentInstanceBootMode": "uefi",
+                "NetworkPerformanceOptions": {
+                  "BandwidthWeighting": "default"
+                },
+                "Operator": {
+                  "Managed": false,
+                  "HiddenByDefault": false
+                },
+                "SecondaryInterfaces": [],
+                "InstanceId": "i-0bcee5ed046bd260b",
+                "ImageId": "ami-0656c1cb0726d3f57",
+                "State": {
+                  "Code": 48,
+                  "Name": "terminated"
+                },
+                "PrivateDnsName": "",
+                "PublicDnsName": "",
+                "StateTransitionReason": "User initiated (2026-09-25 13:43:05 GMT)",
+                "KeyName": "happy-aws35-20260925",
+                "AmiLaunchIndex": 0,
+                "ProductCodes": [],
+                "InstanceType": "t3.micro",
+                "LaunchTime": "2026-09-25T13:40:49+00:00",
+                "Placement": {
+                  "AvailabilityZoneId": "use1-az1",
+                  "GroupName": "",
+                  "Tenancy": "default",
+                  "AvailabilityZone": "us-east-1a"
+                },
+                "Monitoring": {
+                  "State": "enabled"
+                }
+              }
+            ]
+          },
+          {
+            "ReservationId": "r-0cf4d5cff9d94f908",
+            "OwnerId": "178371640161",
+            "RequesterId": "661627717883",
+            "Groups": [],
+            "Instances": [
+              {
+                "Architecture": "x86_64",
+                "BlockDeviceMappings": [],
+                "ClientToken": "35f68363-88bd-b57b-fc84-6e03bf770ca8",
+                "EbsOptimized": false,
+                "EnaSupport": true,
+                "Hypervisor": "xen",
+                "NetworkInterfaces": [],
+                "RootDeviceName": "/dev/sda1",
+                "RootDeviceType": "ebs",
+                "SecurityGroups": [],
+                "StateReason": {
+                  "Code": "Client.UserInitiatedShutdown",
+                  "Message": "Client.UserInitiatedShutdown: User initiated shutdown"
+                },
+                "Tags": [
+                  {
+                    "Key": "Assignment",
+                    "Value": "2-3"
+                  },
+                  {
+                    "Key": "Project",
+                    "Value": "AWS35-Happyrana567-20260925"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:version",
+                    "Value": "1"
+                  },
+                  {
+                    "Key": "aws:autoscaling:groupName",
+                    "Value": "happy-a23-nginx"
+                  },
+                  {
+                    "Key": "Name",
+                    "Value": "happy-a23-asg"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:id",
+                    "Value": "lt-0041678653345ff19"
+                  }
+                ],
+                "VirtualizationType": "hvm",
+                "CpuOptions": {
+                  "CoreCount": 1,
+                  "ThreadsPerCore": 2
+                },
+                "CapacityReservationSpecification": {
+                  "CapacityReservationPreference": "open"
+                },
+                "HibernationOptions": {
+                  "Configured": false
+                },
+                "MetadataOptions": {
+                  "State": "pending",
+                  "HttpTokens": "required",
+                  "HttpPutResponseHopLimit": 1,
+                  "HttpEndpoint": "enabled",
+                  "HttpProtocolIpv6": "disabled",
+                  "InstanceMetadataTags": "disabled"
+                },
+                "EnclaveOptions": {
+                  "Enabled": false
+                },
+                "BootMode": "uefi-preferred",
+                "PlatformDetails": "Linux/UNIX",
+                "UsageOperation": "RunInstances",
+                "UsageOperationUpdateTime": "2026-09-25T14:04:58+00:00",
+                "MaintenanceOptions": {
+                  "AutoRecovery": "default",
+                  "RebootMigration": "default"
+                },
+                "CurrentInstanceBootMode": "uefi",
+                "NetworkPerformanceOptions": {
+                  "BandwidthWeighting": "default"
+                },
+                "Operator": {
+                  "Managed": false,
+                  "HiddenByDefault": false
+                },
+                "SecondaryInterfaces": [],
+                "InstanceId": "i-05836c9a344374ed2",
+                "ImageId": "ami-0656c1cb0726d3f57",
+                "State": {
+                  "Code": 48,
+                  "Name": "terminated"
+                },
+                "PrivateDnsName": "",
+                "PublicDnsName": "",
+                "StateTransitionReason": "User initiated (2026-09-25 14:07:16 GMT)",
+                "KeyName": "happy-aws35-20260925",
+                "AmiLaunchIndex": 0,
+                "ProductCodes": [],
+                "InstanceType": "t3.micro",
+                "LaunchTime": "2026-09-25T14:04:58+00:00",
+                "Placement": {
+                  "AvailabilityZoneId": "use1-az1",
+                  "GroupName": "",
+                  "Tenancy": "default",
+                  "AvailabilityZone": "us-east-1a"
+                },
+                "Monitoring": {
+                  "State": "enabled"
+                }
+              }
+            ]
+          },
+          {
+            "ReservationId": "r-037ce6ac21f984520",
+            "OwnerId": "178371640161",
+            "RequesterId": "661627717883",
+            "Groups": [],
+            "Instances": [
+              {
+                "Architecture": "x86_64",
+                "BlockDeviceMappings": [],
+                "ClientToken": "3a368362-0fc8-a6c4-cc4f-6c47167993b2",
+                "EbsOptimized": false,
+                "EnaSupport": true,
+                "Hypervisor": "xen",
+                "NetworkInterfaces": [],
+                "RootDeviceName": "/dev/sda1",
+                "RootDeviceType": "ebs",
+                "SecurityGroups": [],
+                "StateReason": {
+                  "Code": "Client.UserInitiatedShutdown",
+                  "Message": "Client.UserInitiatedShutdown: User initiated shutdown"
+                },
+                "Tags": [
+                  {
+                    "Key": "Project",
+                    "Value": "AWS35-Happyrana567-20260925"
+                  },
+                  {
+                    "Key": "Name",
+                    "Value": "happy-a1-spring"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:version",
+                    "Value": "1"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:id",
+                    "Value": "lt-077c99ce698f5524a"
+                  },
+                  {
+                    "Key": "aws:autoscaling:groupName",
+                    "Value": "happy-a1-spring"
+                  },
+                  {
+                    "Key": "Assignment",
+                    "Value": "1"
+                  }
+                ],
+                "VirtualizationType": "hvm",
+                "CpuOptions": {
+                  "CoreCount": 1,
+                  "ThreadsPerCore": 2
+                },
+                "CapacityReservationSpecification": {
+                  "CapacityReservationPreference": "open"
+                },
+                "HibernationOptions": {
+                  "Configured": false
+                },
+                "MetadataOptions": {
+                  "State": "pending",
+                  "HttpTokens": "required",
+                  "HttpPutResponseHopLimit": 1,
+                  "HttpEndpoint": "enabled",
+                  "HttpProtocolIpv6": "disabled",
+                  "InstanceMetadataTags": "disabled"
+                },
+                "EnclaveOptions": {
+                  "Enabled": false
+                },
+                "BootMode": "uefi-preferred",
+                "PlatformDetails": "Linux/UNIX",
+                "UsageOperation": "RunInstances",
+                "UsageOperationUpdateTime": "2026-09-25T12:22:02+00:00",
+                "MaintenanceOptions": {
+                  "AutoRecovery": "default",
+                  "RebootMigration": "default"
+                },
+                "CurrentInstanceBootMode": "uefi",
+                "NetworkPerformanceOptions": {
+                  "BandwidthWeighting": "default"
+                },
+                "Operator": {
+                  "Managed": false,
+                  "HiddenByDefault": false
+                },
+                "SecondaryInterfaces": [],
+                "InstanceId": "i-04fa6eb16d231befd",
+                "ImageId": "ami-05a3e9423ae4d7a19",
+                "State": {
+                  "Code": 48,
+                  "Name": "terminated"
+                },
+                "PrivateDnsName": "",
+                "PublicDnsName": "",
+                "StateTransitionReason": "User initiated (2026-09-25 12:31:05 GMT)",
+                "KeyName": "happy-aws35-20260925",
+                "AmiLaunchIndex": 0,
+                "ProductCodes": [],
+                "InstanceType": "t3.small",
+                "LaunchTime": "2026-09-25T12:22:02+00:00",
+                "Placement": {
+                  "AvailabilityZoneId": "use1-az2",
+                  "GroupName": "",
+                  "Tenancy": "default",
+                  "AvailabilityZone": "us-east-1b"
+                },
+                "Monitoring": {
+                  "State": "disabled"
+                }
+              }
+            ]
+          },
+          {
+            "ReservationId": "r-01b3c6577f8e2be34",
+            "OwnerId": "178371640161",
+            "RequesterId": "661627717883",
+            "Groups": [],
+            "Instances": [
+              {
+                "Architecture": "x86_64",
+                "BlockDeviceMappings": [],
+                "ClientToken": "17468362-f2b5-5840-b8a7-dbf6f9fa1445",
+                "EbsOptimized": false,
+                "EnaSupport": true,
+                "Hypervisor": "xen",
+                "NetworkInterfaces": [],
+                "RootDeviceName": "/dev/sda1",
+                "RootDeviceType": "ebs",
+                "SecurityGroups": [],
+                "StateReason": {
+                  "Code": "Client.UserInitiatedShutdown",
+                  "Message": "Client.UserInitiatedShutdown: User initiated shutdown"
+                },
+                "Tags": [
+                  {
+                    "Key": "Name",
+                    "Value": "happy-a23-asg"
+                  },
+                  {
+                    "Key": "aws:autoscaling:groupName",
+                    "Value": "happy-a23-nginx"
+                  },
+                  {
+                    "Key": "Assignment",
+                    "Value": "2-3"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:version",
+                    "Value": "1"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:id",
+                    "Value": "lt-0041678653345ff19"
+                  },
+                  {
+                    "Key": "Project",
+                    "Value": "AWS35-Happyrana567-20260925"
+                  }
+                ],
+                "VirtualizationType": "hvm",
+                "CpuOptions": {
+                  "CoreCount": 1,
+                  "ThreadsPerCore": 2
+                },
+                "CapacityReservationSpecification": {
+                  "CapacityReservationPreference": "open"
+                },
+                "HibernationOptions": {
+                  "Configured": false
+                },
+                "MetadataOptions": {
+                  "State": "pending",
+                  "HttpTokens": "required",
+                  "HttpPutResponseHopLimit": 1,
+                  "HttpEndpoint": "enabled",
+                  "HttpProtocolIpv6": "disabled",
+                  "InstanceMetadataTags": "disabled"
+                },
+                "EnclaveOptions": {
+                  "Enabled": false
+                },
+                "BootMode": "uefi-preferred",
+                "PlatformDetails": "Linux/UNIX",
+                "UsageOperation": "RunInstances",
+                "UsageOperationUpdateTime": "2026-09-25T13:24:00+00:00",
+                "MaintenanceOptions": {
+                  "AutoRecovery": "default",
+                  "RebootMigration": "default"
+                },
+                "CurrentInstanceBootMode": "uefi",
+                "NetworkPerformanceOptions": {
+                  "BandwidthWeighting": "default"
+                },
+                "Operator": {
+                  "Managed": false,
+                  "HiddenByDefault": false
+                },
+                "SecondaryInterfaces": [],
+                "InstanceId": "i-02de4f41cd92328ce",
+                "ImageId": "ami-0656c1cb0726d3f57",
+                "State": {
+                  "Code": 48,
+                  "Name": "terminated"
+                },
+                "PrivateDnsName": "",
+                "PublicDnsName": "",
+                "StateTransitionReason": "User initiated (2026-09-25 13:28:04 GMT)",
+                "KeyName": "happy-aws35-20260925",
+                "AmiLaunchIndex": 0,
+                "ProductCodes": [],
+                "InstanceType": "t3.micro",
+                "LaunchTime": "2026-09-25T13:24:00+00:00",
+                "Placement": {
+                  "AvailabilityZoneId": "use1-az2",
+                  "GroupName": "",
+                  "Tenancy": "default",
+                  "AvailabilityZone": "us-east-1b"
+                },
+                "Monitoring": {
+                  "State": "enabled"
+                }
+              }
+            ]
+          },
+          {
+            "ReservationId": "r-069a06e13e3d489c6",
+            "OwnerId": "178371640161",
+            "RequesterId": "661627717883",
+            "Groups": [],
+            "Instances": [
+              {
+                "Architecture": "x86_64",
+                "BlockDeviceMappings": [],
+                "ClientToken": "42868363-132c-da66-f4e2-0f21bd0799b8",
+                "EbsOptimized": false,
+                "EnaSupport": true,
+                "Hypervisor": "xen",
+                "NetworkInterfaces": [],
+                "RootDeviceName": "/dev/sda1",
+                "RootDeviceType": "ebs",
+                "SecurityGroups": [],
+                "StateReason": {
+                  "Code": "Client.UserInitiatedShutdown",
+                  "Message": "Client.UserInitiatedShutdown: User initiated shutdown"
+                },
+                "Tags": [
+                  {
+                    "Key": "Assignment",
+                    "Value": "2-3"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:version",
+                    "Value": "1"
+                  },
+                  {
+                    "Key": "aws:autoscaling:groupName",
+                    "Value": "happy-a23-nginx"
+                  },
+                  {
+                    "Key": "Project",
+                    "Value": "AWS35-Happyrana567-20260925"
+                  },
+                  {
+                    "Key": "Name",
+                    "Value": "happy-a23-asg"
+                  },
+                  {
+                    "Key": "aws:ec2launchtemplate:id",
+                    "Value": "lt-0041678653345ff19"
+                  }
+                ],
+                "VirtualizationType": "hvm",
+                "CpuOptions": {
+                  "CoreCount": 1,
+                  "ThreadsPerCore": 2
+                },
+                "CapacityReservationSpecification": {
+                  "CapacityReservationPreference": "open"
+                },
+                "HibernationOptions": {
+                  "Configured": false
+                },
+                "MetadataOptions": {
+                  "State": "pending",
+                  "HttpTokens": "required",
+                  "HttpPutResponseHopLimit": 1,
+                  "HttpEndpoint": "enabled",
+                  "HttpProtocolIpv6": "disabled",
+                  "InstanceMetadataTags": "disabled"
+                },
+                "EnclaveOptions": {
+                  "Enabled": false
+                },
+                "BootMode": "uefi-preferred",
+                "PlatformDetails": "Linux/UNIX",
+                "UsageOperation": "RunInstances",
+                "UsageOperationUpdateTime": "2026-09-25T13:32:52+00:00",
+                "MaintenanceOptions": {
+                  "AutoRecovery": "default",
+                  "RebootMigration": "default"
+                },
+                "CurrentInstanceBootMode": "uefi",
+                "NetworkPerformanceOptions": {
+                  "BandwidthWeighting": "default"
+                },
+                "Operator": {
+                  "Managed": false,
+                  "HiddenByDefault": false
+                },
+                "SecondaryInterfaces": [],
+                "InstanceId": "i-071f971a31f4d6c81",
+                "ImageId": "ami-0656c1cb0726d3f57",
+                "State": {
+                  "Code": 48,
+                  "Name": "terminated"
+                },
+                "PrivateDnsName": "",
+                "PublicDnsName": "",
+                "StateTransitionReason": "User initiated (2026-09-25 14:08:21 GMT)",
+                "KeyName": "happy-aws35-20260925",
+                "AmiLaunchIndex": 0,
+                "ProductCodes": [],
+                "InstanceType": "t3.micro",
+                "LaunchTime": "2026-09-25T13:32:52+00:00",
+                "Placement": {
+                  "AvailabilityZoneId": "use1-az2",
+                  "GroupName": "",
+                  "Tenancy": "default",
+                  "AvailabilityZone": "us-east-1b"
+                },
+                "Monitoring": {
+                  "State": "enabled"
+                }
+              }
+            ]
+          },
+          {
+            "ReservationId": "r-084e0e6b6fb709439",
+            "OwnerId": "178371640161",
+            "Groups": [],
+            "Instances": [
+              {
+                "Architecture": "x86_64",
+                "BlockDeviceMappings": [],
+                "ClientToken": "df197a45-300f-4e27-8365-db0c29f1023e",
+                "EbsOptimized": false,
+                "EnaSupport": true,
+                "Hypervisor": "xen",
+                "NetworkInterfaces": [],
+                "RootDeviceName": "/dev/sda1",
+                "RootDeviceType": "ebs",
+                "SecurityGroups": [],
+                "StateReason": {
+                  "Code": "Client.UserInitiatedShutdown",
+                  "Message": "Client.UserInitiatedShutdown: User initiated shutdown"
+                },
+                "Tags": [
+                  {
+                    "Key": "Name",
+                    "Value": "happy-a23-nginx-v1"
+                  },
+                  {
+                    "Key": "Assignment",
+                    "Value": "2-3"
+                  },
+                  {
+                    "Key": "Project",
+                    "Value": "AWS35-Happyrana567-20260925"
+                  }
+                ],
+                "VirtualizationType": "hvm",
+                "CpuOptions": {
+                  "CoreCount": 1,
+                  "ThreadsPerCore": 2
+                },
+                "CapacityReservationSpecification": {
+                  "CapacityReservationPreference": "open"
+                },
+                "HibernationOptions": {
+                  "Configured": false
+                },
+                "MetadataOptions": {
+                  "State": "pending",
+                  "HttpTokens": "required",
+                  "HttpPutResponseHopLimit": 1,
+                  "HttpEndpoint": "enabled",
+                  "HttpProtocolIpv6": "disabled",
+                  "InstanceMetadataTags": "disabled"
+                },
+                "EnclaveOptions": {
+                  "Enabled": false
+                },
+                "BootMode": "uefi-preferred",
+                "PlatformDetails": "Linux/UNIX",
+                "UsageOperation": "RunInstances",
+                "UsageOperationUpdateTime": "2026-09-25T12:46:35+00:00",
+                "MaintenanceOptions": {
+                  "AutoRecovery": "default",
+                  "RebootMigration": "default"
+                },
+                "CurrentInstanceBootMode": "uefi",
+                "NetworkPerformanceOptions": {
+                  "BandwidthWeighting": "default"
+                },
+                "Operator": {
+                  "Managed": false,
+                  "HiddenByDefault": false
+                },
+                "SecondaryInterfaces": [],
+                "InstanceId": "i-0e24b56da5363f641",
+                "ImageId": "ami-0656c1cb0726d3f57",
+                "State": {
+                  "Code": 48,
+                  "Name": "terminated"
+                },
+                "PrivateDnsName": "",
+                "PublicDnsName": "",
+                "StateTransitionReason": "User initiated (2026-09-25 13:20:27 GMT)",
+                "KeyName": "happy-aws35-20260925",
+                "AmiLaunchIndex": 0,
+                "ProductCodes": [],
+                "InstanceType": "t3.micro",
+                "LaunchTime": "2026-09-25T12:46:35+00:00",
+                "Placement": {
+                  "AvailabilityZoneId": "use1-az2",
+                  "GroupName": "",
+                  "Tenancy": "default",
+                  "AvailabilityZone": "us-east-1b"
+                },
+                "Monitoring": {
+                  "State": "enabled"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "volumes": {
+        "Volumes": []
+      },
+      "images": {
+        "Images": []
+      },
+      "snapshots": {
+        "Snapshots": []
+      },
+      "vpcs": {
+        "Vpcs": [
+          {
+            "OwnerId": "178371640161",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+              {
+                "AssociationId": "vpc-cidr-assoc-00b63e96aa842a556",
+                "CidrBlock": "172.31.0.0/16",
+                "CidrBlockState": {
+                  "State": "associated"
+                }
+              }
+            ],
+            "IsDefault": true,
+            "Tags": [
+              {
+                "Key": "Name",
+                "Value": "default-vpc"
+              }
+            ],
+            "BlockPublicAccessStates": {
+              "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-077f9e39029de95d1",
+            "State": "available",
+            "CidrBlock": "172.31.0.0/16",
+            "DhcpOptionsId": "dopt-0b767fadef70f3c99"
+          },
+          {
+            "OwnerId": "178371640161",
+            "InstanceTenancy": "default",
+            "CidrBlockAssociationSet": [
+              {
+                "AssociationId": "vpc-cidr-assoc-0aa6fb709cf55a181",
+                "CidrBlock": "10.20.0.0/16",
+                "CidrBlockState": {
+                  "State": "associated"
+                }
+              }
+            ],
+            "IsDefault": false,
+            "Tags": [
+              {
+                "Key": "Name",
+                "Value": "task2-vpc"
+              },
+              {
+                "Key": "Task",
+                "Value": "task2"
+              }
+            ],
+            "BlockPublicAccessStates": {
+              "InternetGatewayBlockMode": "off"
+            },
+            "VpcId": "vpc-04293bbe9e595f721",
+            "State": "available",
+            "CidrBlock": "10.20.0.0/16",
+            "DhcpOptionsId": "dopt-0b767fadef70f3c99"
+          }
+        ]
+      },
+      "nats": {
+        "NatGateways": [
+          {
+            "CreateTime": "2026-09-25T12:19:53+00:00",
+            "DeleteTime": "2026-09-25T14:08:33+00:00",
+            "NatGatewayAddresses": [
+              {
+                "AllocationId": "eipalloc-0544d1eed1635a847",
+                "NetworkInterfaceId": "eni-0fde6b9960fdfccf6",
+                "PrivateIp": "10.0.1.182",
+                "PublicIp": "54.174.220.97",
+                "AssociationId": "eipassoc-09e904a49606d7862",
+                "IsPrimary": true,
+                "Status": "succeeded"
+              }
+            ],
+            "NatGatewayId": "nat-06a38c5eb6f331a2e",
+            "State": "deleted",
+            "SubnetId": "subnet-0271b33b2c5d6e573",
+            "VpcId": "vpc-0ce2807adb0605578",
+            "Tags": [
+              {
+                "Key": "Assignment",
+                "Value": "shared"
+              },
+              {
+                "Key": "Project",
+                "Value": "AWS35-Happyrana567-20260925"
+              },
+              {
+                "Key": "Name",
+                "Value": "happy-aws35-nat"
+              }
+            ],
+            "ConnectivityType": "public",
+            "AvailabilityMode": "zonal",
+            "AttachedAppliances": []
+          }
+        ]
+      },
+      "eips": {
+        "Addresses": []
+      },
+      "albs": {
+        "LoadBalancers": []
+      },
+      "targets": {
+        "TargetGroups": [
+          {
+            "TargetGroupArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:targetgroup/task4-target-group/494109611b3b0bb9",
+            "TargetGroupName": "task4-target-group",
+            "Protocol": "HTTP",
+            "Port": 80,
+            "VpcId": "vpc-077f9e39029de95d1",
+            "HealthCheckProtocol": "HTTP",
+            "HealthCheckPort": "traffic-port",
+            "HealthCheckEnabled": true,
+            "HealthCheckIntervalSeconds": 30,
+            "HealthCheckTimeoutSeconds": 5,
+            "HealthyThresholdCount": 5,
+            "UnhealthyThresholdCount": 2,
+            "HealthCheckPath": "/",
+            "Matcher": {
+              "HttpCode": "200"
+            },
+            "LoadBalancerArns": [],
+            "TargetType": "instance",
+            "ProtocolVersion": "HTTP1",
+            "IpAddressType": "ipv4"
+          }
+        ]
+      },
+      "asgs": {
+        "AutoScalingGroups": []
+      },
+      "buckets": {
+        "Buckets": [],
+        "Owner": {
+          "ID": "ff1d481da4d7b41acaadd8f699cef32b1f02da27e61952d2412e2580fc059889"
+        },
+        "Prefix": null
+      }
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "captured_at": "2026-09-25T13:36:03.999229+00:00",
+  "region": "us-east-1",
+  "data": {
+    "refresh": {
+      "InstanceRefreshId": "142e1318-2cf1-4056-8543-425927f2ac02",
+      "AutoScalingGroupName": "happy-a23-nginx",
+      "Status": "Successful",
+      "StartTime": "2026-09-25T13:32:51+00:00",
+      "EndTime": "2026-09-25T13:36:00+00:00",
+      "PercentageComplete": 100,
+      "InstancesToUpdate": 0,
+      "Preferences": {
+        "MinHealthyPercentage": 50,
+        "InstanceWarmup": 60,
+        "SkipMatching": true,
+        "AutoRollback": false,
+        "AlarmSpecification": {},
+        "MaxHealthyPercentage": 100
+      },
+      "DesiredConfiguration": {
+        "LaunchTemplate": {
+          "LaunchTemplateId": "lt-0041678653345ff19",
+          "LaunchTemplateName": "happy-a23-nginx",
+          "Version": "1"
+        }
+      },
+      "Strategy": "Rolling"
+    },
+    "samples": [
+      {
+        "at": "2026-09-25T13:32:47.048284+00:00",
+        "status": "Pending",
+        "percent": null,
+        "version": "V2",
+        "http": 200
+      },
+      {
+        "at": "2026-09-25T13:33:04.965548+00:00",
+        "status": "InProgress",
+        "percent": 0,
+        "version": "V2",
+        "http": 200
+      },
+      {
+        "at": "2026-09-25T13:33:22.799625+00:00",
+        "status": "InProgress",
+        "percent": 0,
+        "version": "V2",
+        "http": 200
+      },
+      {
+        "at": "2026-09-25T13:33:40.535280+00:00",
+        "status": "InProgress",
+        "percent": 0,
+        "version": "V2",
+        "http": 200
+      },
+      {
+        "at": "2026-09-25T13:33:58.359849+00:00",
+        "status": "InProgress",
+        "percent": 0,
+        "version": "V1",
+        "http": 200
+      },
+      {
+        "at": "2026-09-25T13:34:16.100937+00:00",
+        "status": "InProgress",
+        "percent": 33,
+        "version": "V1",
+        "http": 200
+      },
+      {
+        "at": "2026-09-25T13:34:33.911699+00:00",
+        "status": "InProgress",
+        "percent": 33,
+        "version": "V1",
+        "http": 200
+      },
+      {
+        "at": "2026-09-25T13:34:51.718818+00:00",
+        "status": "InProgress",
+        "percent": 33,
+        "version": "V1",
+        "http": 200
+      },
+      {
+        "at": "2026-09-25T13:35:09.540191+00:00",
+        "status": "InProgress",
+        "percent": 50,
+        "version": "V1",
+        "http": 200
+      },
+      {
+        "at": "2026-09-25T13:35:27.526492+00:00",
+        "status": "InProgress",
+        "percent": 50,
+        "version": "V1",
+        "http": 200
+      },
+      {
+        "at": "2026-09-25T13:35:45.350823+00:00",
+        "status": "InProgress",
+        "percent": 50,
+        "version": "V1",
+        "http": 200
+      },
+      {
+        "at": "2026-09-25T13:36:03.241508+00:00",
+        "status": "Successful",
+        "percent": 100,
+        "version": "V1",
+        "http": 200
+      }
+    ]
+  }
+}

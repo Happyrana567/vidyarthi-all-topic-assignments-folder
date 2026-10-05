@@ -1,0 +1,174 @@
+def publicationDecision = 'Not requested'
+def artifactPublished = false
+
+pipeline {
+    agent any
+    options {
+        skipDefaultCheckout(true)
+        disableConcurrentBuilds()
+        timestamps()
+        timeout(time: 45, unit: 'MINUTES')
+    }
+    parameters {
+        booleanParam(name: 'RUN_STABILITY', defaultValue: true, description: 'Compile and run JUnit tests')
+        booleanParam(name: 'RUN_QUALITY', defaultValue: true, description: 'Generate Checkstyle code-quality reports')
+        booleanParam(name: 'RUN_COVERAGE', defaultValue: true, description: 'Run tests with JaCoCo coverage analysis')
+        booleanParam(name: 'DEMO_FAILURE', defaultValue: false, description: 'Demonstrate a controlled CI failure; never publishes the JAR')
+    }
+    environment {
+        JAVA_HOME = '/usr/lib/jvm/java-21-openjdk-amd64'
+        PATH = "/usr/lib/jvm/java-21-openjdk-amd64/bin:/opt/maven/bin:${env.PATH}"
+        MAVEN_OPTS = '-Xmx256m -XX:ActiveProcessorCount=2'
+        SOURCE_URL = 'https://github.com/jenkins-docs/simple-java-maven-app.git'
+        SOURCE_REVISION = 'bffd953ff1ea7e0ae32fb7ee2f4b5221d1d96918'
+        EMAIL_TO = 'happyrana567@gmail.com'
+    }
+    stages {
+        stage('Code Checkout') {
+            steps {
+                dir("run-${env.BUILD_NUMBER}/source") {
+                    checkout scmGit(branches: [[name: env.SOURCE_REVISION]],
+                        userRemoteConfigs: [[url: env.SOURCE_URL]])
+                    sh 'java -version; mvn -version; git rev-parse HEAD'
+                    stash name: 'java-source', includes: 'pom.xml,src/**'
+                }
+            }
+        }
+        stage('Parallel CI Checks') {
+            parallel {
+                stage('Code Stability') {
+                    when { expression { params.RUN_STABILITY } }
+                    steps {
+                        dir("run-${env.BUILD_NUMBER}/stability") {
+                            unstash 'java-source'
+                            sh 'mvn -B -ntp test'
+                        }
+                    }
+                }
+                stage('Code Quality') {
+                    when { expression { params.RUN_QUALITY } }
+                    steps {
+                        dir("run-${env.BUILD_NUMBER}/quality") {
+                            unstash 'java-source'
+                            sh 'mvn -B -ntp org.apache.maven.plugins:maven-checkstyle-plugin:3.6.0:checkstyle'
+                            echo 'Checkstyle findings are reported, not used as a zero-violation quality gate.'
+                        }
+                    }
+                }
+                stage('Code Coverage') {
+                    when { expression { params.RUN_COVERAGE } }
+                    steps {
+                        dir("run-${env.BUILD_NUMBER}/coverage") {
+                            unstash 'java-source'
+                            sh 'mvn -B -ntp org.jacoco:jacoco-maven-plugin:0.8.12:prepare-agent test org.jacoco:jacoco-maven-plugin:0.8.12:report'
+                        }
+                    }
+                }
+            }
+        }
+        stage('Generate Reports') {
+            steps {
+                script {
+                    dir("run-${env.BUILD_NUMBER}") {
+                        writeFile file: 'reports/summary.txt', text: """Assignment 4 CI summary
+Source: ${env.SOURCE_URL}
+Revision: ${env.SOURCE_REVISION}
+Stability: ${params.RUN_STABILITY ? 'Completed' : 'Skipped by user'}
+Quality: ${params.RUN_QUALITY ? 'Completed (Checkstyle report-only)' : 'Skipped by user'}
+Coverage: ${params.RUN_COVERAGE ? 'Completed (JaCoCo)' : 'Skipped by user'}
+Publication: requires manual approval; scan skipping is not a passing scan.
+"""
+                        if (params.RUN_QUALITY) {
+                            publishHTML(target: [reportDir: 'quality/target/reports', reportFiles: 'checkstyle.html',
+                                reportName: 'Code Quality', keepAll: true, alwaysLinkToLastBuild: false, allowMissing: false])
+                        }
+                        if (params.RUN_COVERAGE) {
+                            publishHTML(target: [reportDir: 'coverage/target/site/jacoco', reportFiles: 'index.html',
+                                reportName: 'Code Coverage', keepAll: true, alwaysLinkToLastBuild: false, allowMissing: false])
+                        }
+                    }
+                }
+            }
+        }
+        stage('Failure Demonstration') {
+            when { expression { params.DEMO_FAILURE } }
+            steps { error('Intentional CI failure demonstration. Approval and artifact publication must not run.') }
+        }
+        stage('Package Artifact') {
+            steps {
+                dir("run-${env.BUILD_NUMBER}/package") {
+                    unstash 'java-source'
+                    sh 'mvn -B -ntp -DskipTests package'
+                    sh 'java -jar target/my-app-1.0-SNAPSHOT.jar'
+                }
+            }
+        }
+        stage('Approve Publication') {
+            steps {
+                script {
+                    def decision
+                    timeout(time: 15, unit: 'MINUTES') {
+                        decision = input message: 'Publish the JAR artifact? Review the scan reports and skipped scans first.',
+                            ok: 'Submit decision', submitter: 'jenkins',
+                            parameters: [choice(name: 'DECISION', choices: ['DENY', 'APPROVE'], description: 'DENY prevents publication')]
+                    }
+                    publicationDecision = decision
+                    if (decision != 'APPROVE') {
+                        currentBuild.result = 'ABORTED'
+                        error('Publication denied. The JAR was not archived.')
+                    }
+                }
+            }
+        }
+        stage('Publish Artifact') {
+            when { expression { publicationDecision == 'APPROVE' } }
+            steps {
+                dir("run-${env.BUILD_NUMBER}/package") {
+                    archiveArtifacts artifacts: 'target/*.jar', fingerprint: true, allowEmptyArchive: false
+                }
+                script { artifactPublished = true }
+            }
+        }
+    }
+    post {
+        always {
+            script {
+                dir("run-${env.BUILD_NUMBER}") {
+                    if (fileExists('stability/target/surefire-reports')) {
+                        junit testResults: 'stability/target/surefire-reports/TEST-*.xml', allowEmptyResults: false
+                    } else if (fileExists('coverage/target/surefire-reports')) {
+                        junit testResults: 'coverage/target/surefire-reports/TEST-*.xml', allowEmptyResults: false
+                    }
+                    archiveArtifacts artifacts: 'reports/**,stability/target/surefire-reports/**,quality/target/reports/**,quality/target/checkstyle-result.xml,coverage/target/site/jacoco/**,coverage/target/surefire-reports/**',
+                        allowEmptyArchive: true
+                }
+            }
+        }
+        cleanup {
+            script {
+                def result = currentBuild.currentResult
+                def message = "Assignment 4: ${env.JOB_NAME} #${env.BUILD_NUMBER} ${result}. Approval: ${publicationDecision}. JAR published: ${artifactPublished}. ${env.BUILD_URL}"
+                def failures = []
+                try {
+                    slackSend color: result == 'SUCCESS' ? 'good' : (result == 'ABORTED' ? 'warning' : 'danger'),
+                        message: message, failOnError: true
+                    echo 'Slack notification accepted.'
+                } catch (Exception ignored) {
+                    failures.add('Slack')
+                    echo 'Slack notification failed; inspect Jenkins notification configuration.'
+                }
+                try {
+                    emailext to: env.EMAIL_TO, subject: "${result}: Assignment 4 - ${env.JOB_NAME} #${env.BUILD_NUMBER}",
+                        body: message, mimeType: 'text/plain'
+                    echo 'Email notification step completed; verify delivery in the recipient inbox.'
+                } catch (Exception ignored) {
+                    failures.add('Email')
+                    echo 'Email notification failed; inspect Jenkins notification configuration.'
+                }
+                if (failures) {
+                    unstable("Notification failure: ${failures.join(', ')}")
+                }
+            }
+        }
+    }
+}

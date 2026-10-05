@@ -1,0 +1,7 @@
+---
+- name: Assignment 4 - Software Management
+  hosts: managed
+  become: true
+
+  roles:
+    - system_manager

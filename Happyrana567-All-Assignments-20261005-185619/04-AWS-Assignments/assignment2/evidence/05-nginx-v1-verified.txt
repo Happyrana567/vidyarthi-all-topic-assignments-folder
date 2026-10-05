@@ -1,0 +1,22 @@
+CommandId 1575a75c-bb3d-4488-a322-24871a8ea278
+active
+active
+total 20
+-rw-r--r-- 1 root root    8 Sep 25 12:33 health.txt
+-rw-r--r-- 1 root root 2045 Sep 25 12:33 index.html
+drwxr-xr-x 2 root root 4096 Sep 25 12:33 ninja1
+drwxr-xr-x 2 root root 4096 Sep 25 12:33 ninja2
+-rw-r--r-- 1 root root    3 Sep 25 12:33 version.txt
+V1
+healthy
+Completed 151 Bytes/151 Bytes (1.8 KiB/s) with 1 file(s) remainingupload: ../../../../etc/nginx/sites-available/default to s3://happy-aws35-178371640161-assets-20260925/artifacts/v1/nginx.conf
+Completed 1.1 KiB/1.1 KiB (11.8 KiB/s) with 1 file(s) remainingupload: ../../../../opt/aws35/render.py to s3://happy-aws35-178371640161-assets-20260925/artifacts/v1/render.py
+6c7a360ddb4a0d75be06044bf8a914f260ff10c7
+4a3fe88f59d2a20ea3a1a12b4bbf8cf1f1d34670
+{
+    "UserId": "AROASTB6HHNQWKILDUX6O:i-03e333e30dffcc0ae",
+    "Account": "178371640161",
+    "Arn": "arn:aws:sts::178371640161:assumed-role/happy-aws35-ec2/i-03e333e30dffcc0ae"
+}
+
+

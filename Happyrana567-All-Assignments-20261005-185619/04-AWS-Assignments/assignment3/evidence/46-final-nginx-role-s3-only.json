@@ -1,0 +1,55 @@
+{
+  "captured_at": "2026-09-25T13:59:14.052156+00:00",
+  "region": "us-east-1",
+  "data": {
+    "role": {
+      "Role": {
+        "Path": "/",
+        "RoleName": "happy-aws35-nginx-s3",
+        "RoleId": "AROASTB6HHNQ4FAY6LG2O",
+        "Arn": "arn:aws:iam::178371640161:role/happy-aws35-nginx-s3",
+        "CreateDate": "2026-09-25T12:41:25+00:00",
+        "AssumeRolePolicyDocument": {
+          "Version": "2012-10-17",
+          "Statement": [
+            {
+              "Effect": "Allow",
+              "Principal": {
+                "Service": "ec2.amazonaws.com"
+              },
+              "Action": "sts:AssumeRole"
+            }
+          ]
+        },
+        "MaxSessionDuration": 3600,
+        "Tags": [
+          {
+            "Key": "Name",
+            "Value": "happy-aws35-nginx-s3"
+          },
+          {
+            "Key": "Project",
+            "Value": "AWS35-Happyrana567-20260925"
+          },
+          {
+            "Key": "Assignment",
+            "Value": "3"
+          }
+        ],
+        "RoleLastUsed": {
+          "LastUsedDate": "2026-09-25T13:18:29+00:00",
+          "Region": "us-east-1"
+        }
+      }
+    },
+    "managed_policies": {
+      "AttachedPolicies": []
+    },
+    "inline_policies": {
+      "PolicyNames": [
+        "EarlierDaysAssetsRead",
+        "TaskBucketFullAccess"
+      ]
+    }
+  }
+}

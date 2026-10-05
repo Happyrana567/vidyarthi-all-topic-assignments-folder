@@ -1,0 +1,10 @@
+output "vpc_id" { value = aws_vpc.main.id }
+output "public_subnet_id" { value = aws_subnet.public_a.id }
+output "private_subnet_ids" { value = [aws_subnet.private_a.id, aws_subnet.private_b.id] }
+output "bastion_public_ip" { value = aws_instance.bastion.public_ip }
+output "redis_alb_dns" { value = aws_lb.redis.dns_name }
+output "redis_target_group_arn" { value = aws_lb_target_group.redis_http.arn }
+output "redis_asg_name" { value = aws_autoscaling_group.redis.name }
+output "backup_bucket" { value = aws_s3_bucket.backups.id }
+output "state_bucket" { value = "happy-assignment4-tfstate-178371640161" }
+output "redis_password_parameter" { value = aws_ssm_parameter.redis_password.name }

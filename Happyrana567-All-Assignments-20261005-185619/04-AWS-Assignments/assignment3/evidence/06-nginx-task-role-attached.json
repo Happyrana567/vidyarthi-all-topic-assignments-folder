@@ -1,0 +1,15 @@
+{
+  "captured_at": "2026-09-25T12:45:59.022710+00:00",
+  "region": "us-east-1",
+  "data": {
+    "IamInstanceProfileAssociation": {
+      "AssociationId": "iip-assoc-0618a5f7c8e0294f2",
+      "InstanceId": "i-03e333e30dffcc0ae",
+      "IamInstanceProfile": {
+        "Arn": "arn:aws:iam::178371640161:instance-profile/happy-aws35-nginx-s3",
+        "Id": "AIPASTB6HHNQ6LSEQD42Q"
+      },
+      "State": "associating"
+    }
+  }
+}

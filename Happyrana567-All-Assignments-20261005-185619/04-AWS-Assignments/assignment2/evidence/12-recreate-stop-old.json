@@ -1,0 +1,30 @@
+{
+  "captured_at": "2026-09-25T13:20:27.623800+00:00",
+  "region": "us-east-1",
+  "data": {
+    "StoppingInstances": [
+      {
+        "InstanceId": "i-03e333e30dffcc0ae",
+        "CurrentState": {
+          "Code": 64,
+          "Name": "stopping"
+        },
+        "PreviousState": {
+          "Code": 16,
+          "Name": "running"
+        }
+      },
+      {
+        "InstanceId": "i-0e24b56da5363f641",
+        "CurrentState": {
+          "Code": 64,
+          "Name": "stopping"
+        },
+        "PreviousState": {
+          "Code": 16,
+          "Name": "running"
+        }
+      }
+    ]
+  }
+}

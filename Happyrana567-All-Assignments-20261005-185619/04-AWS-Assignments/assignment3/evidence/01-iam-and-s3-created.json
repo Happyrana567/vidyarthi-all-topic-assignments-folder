@@ -1,0 +1,11 @@
+{
+  "captured_at": "2026-09-25T12:41:40.719534+00:00",
+  "region": "us-east-1",
+  "data": {
+    "bucket": "happy-aws35-178371640161-env-20260925",
+    "iam_user": "arn:aws:iam::178371640161:user/happy-aws35-nonprod",
+    "role": "arn:aws:iam::178371640161:role/happy-aws35-nginx-s3",
+    "cdn_user": "arn:aws:iam::178371640161:user/happy-aws35-cdn-operator",
+    "keys_created": false
+  }
+}

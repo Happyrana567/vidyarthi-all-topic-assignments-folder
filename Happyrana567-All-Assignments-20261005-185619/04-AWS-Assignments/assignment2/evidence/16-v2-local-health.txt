@@ -1,0 +1,12 @@
+CommandId 4aa4a30a-d8a5-4ea9-9a6f-567fd491a022
+active
+active
+V2
+healthy
+{
+    "UserId": "AROASTB6HHNQWKILDUX6O:i-0b4e6fd5f42591889",
+    "Account": "178371640161",
+    "Arn": "arn:aws:sts::178371640161:assumed-role/happy-aws35-ec2/i-0b4e6fd5f42591889"
+}
+
+

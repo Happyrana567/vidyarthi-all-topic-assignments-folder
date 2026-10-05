@@ -1,0 +1,9 @@
+CommandId f115d37b-2098-4b4d-98c3-b6a3335b6b66
+ALB HTTP=000
+ALB curl exit=28 (expected timeout from non-operator IP)
+Private HTTP=000
+Private curl exit=28 (expected timeout: bastion SG is not allowed on app port 80)
+
+curl: (28) Failed to connect to happy-a23-nginx-457724639.us-east-1.elb.amazonaws.com port 80 after 3751 ms: Connection timed out
+curl: (28) Connection timed out after 5001 milliseconds
+

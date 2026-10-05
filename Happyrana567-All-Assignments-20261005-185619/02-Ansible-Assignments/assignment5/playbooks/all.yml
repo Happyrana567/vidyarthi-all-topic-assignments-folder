@@ -1,0 +1,6 @@
+---
+- name: Install Redis on all Linux systems
+  hosts: all_linux
+  become: true
+  roles:
+    - redis

@@ -1,0 +1,22 @@
+---
+- name: Jenkins Shared Library Ansible Deployment
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  tasks:
+    - name: Display deployment information
+      ansible.builtin.debug:
+        msg:
+          - "Environment: {{ target_environment }}"
+          - "Triggered from Jenkins Shared Library"
+          - "Ansible playbook execution successful"
+
+    - name: Create deployment proof file
+      ansible.builtin.copy:
+        content: |
+          Environment: {{ target_environment }}
+          Status: SUCCESS
+          Managed By: Jenkins Shared Library
+        dest: "/tmp/jenkins-ansible-{{ target_environment }}.txt"
+        mode: '0644'

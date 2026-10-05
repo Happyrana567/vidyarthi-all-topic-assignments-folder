@@ -1,0 +1,70 @@
+#!/bin/bash
+set -euo pipefail
+# Deliberately no shell tracing: credentials must not enter cloud-init logs.
+export DEBIAN_FRONTEND=noninteractive
+apt-get -o Acquire::Retries=5 update
+apt-get -o Acquire::Retries=5 install -y redis-server redis-tools curl unzip
+curl --retry 5 -fsSL https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip -o /var/tmp/awscliv2.zip
+unzip -q /var/tmp/awscliv2.zip -d /var/tmp/awscli-install
+/var/tmp/awscli-install/aws/install
+REDIS_PASSWORD=$(aws ssm get-parameter --name '${password_parameter}' --with-decryption --region us-east-1 --query 'Parameter.Value' --output text)
+install -d -m 0750 -o redis -g redis /etc/redis
+cat > /etc/redis/redis.conf <<CONF
+bind 0.0.0.0
+protected-mode yes
+port 6379
+daemonize no
+supervised systemd
+dir /var/lib/redis
+logfile /var/log/redis/redis-server.log
+requirepass $REDIS_PASSWORD
+appendonly yes
+appendfsync everysec
+save 900 1
+save 300 10
+save 60 10000
+maxmemory 256mb
+maxmemory-policy allkeys-lru
+CONF
+chown redis:redis /etc/redis/redis.conf
+chmod 0640 /etc/redis/redis.conf
+unset REDIS_PASSWORD
+systemctl enable redis-server
+systemctl restart redis-server
+cat > /usr/local/sbin/redis-s3-backup <<'BACKUP'
+#!/bin/bash
+set -euo pipefail
+export REDISCLI_AUTH=$(aws ssm get-parameter --name '${password_parameter}' --with-decryption --region us-east-1 --query 'Parameter.Value' --output text)
+redis-cli -h 127.0.0.1 SAVE >/dev/null
+unset REDISCLI_AUTH
+aws s3 cp /var/lib/redis/dump.rdb "s3://${backup_bucket}/$(hostname)/$(date -u +%Y%m%dT%H%M%SZ)-dump.rdb" --region us-east-1 --only-show-errors
+BACKUP
+chmod 0750 /usr/local/sbin/redis-s3-backup
+cat > /etc/systemd/system/redis-s3-backup.service <<'SERVICE'
+[Unit]
+Description=Back up Redis snapshot to S3
+After=network-online.target redis-server.service
+Wants=network-online.target
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/redis-s3-backup
+SERVICE
+cat > /etc/systemd/system/redis-s3-backup.timer <<'TIMER'
+[Unit]
+Description=Daily Redis S3 snapshot
+[Timer]
+OnCalendar=*-*-* 02:00:00 UTC
+Persistent=true
+[Install]
+WantedBy=timers.target
+TIMER
+systemctl daemon-reload
+systemctl enable --now redis-s3-backup.timer
+/usr/local/sbin/redis-s3-backup
+
+install -d -m 0755 /opt/redis-status
+printf '%s' '${status_app_base64}' | base64 -d > /opt/redis-status/redis_status.py
+printf '%s' '${status_service_base64}' | base64 -d > /etc/systemd/system/redis-status.service
+chmod 0644 /opt/redis-status/redis_status.py /etc/systemd/system/redis-status.service
+systemctl daemon-reload
+systemctl enable --now redis-status

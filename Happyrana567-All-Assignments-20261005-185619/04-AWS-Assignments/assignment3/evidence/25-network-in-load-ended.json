@@ -1,0 +1,11 @@
+{
+  "captured_at": "2026-09-25T13:48:57.960920+00:00",
+  "region": "us-east-1",
+  "data": {
+    "command": "python3 work/http-load.py in 480",
+    "stopped_after": "Automatic scale-out and all 3 target health checks succeeded",
+    "method": "SIGTERM to PID 20029; request totals not retained; CloudWatch metrics and alarm evidence retained",
+    "request_body_bytes": 262144,
+    "workers": 2
+  }
+}

@@ -1,0 +1,6 @@
+---
+- name: Install Redis on RedHat/CentOS
+  hosts: redhat
+  become: true
+  roles:
+    - redis

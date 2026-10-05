@@ -1,0 +1,6 @@
+usage: deploy.py [-h] [--region REGION] --account ACCOUNT [--project PROJECT]
+                 [--asg ASG] [--instance INSTANCE] [--name NAME]
+                 [--version VERSION] [--apply] [--timeout TIMEOUT]
+                 [--record RECORD]
+                 {image,deploy,rollback,status}
+deploy.py: error: deploy/rollback requires a positive numeric --version; $Latest/$Default are refused

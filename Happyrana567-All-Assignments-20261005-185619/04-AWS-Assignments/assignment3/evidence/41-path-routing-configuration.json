@@ -1,0 +1,617 @@
+{
+  "captured_at": "2026-09-25T13:56:59.320992+00:00",
+  "region": "us-east-1",
+  "data": {
+    "instances": [
+      {
+        "Architecture": "x86_64",
+        "BlockDeviceMappings": [
+          {
+            "DeviceName": "/dev/sda1",
+            "Ebs": {
+              "AttachTime": "2026-09-25T13:34:07+00:00",
+              "DeleteOnTermination": true,
+              "Status": "attached",
+              "VolumeId": "vol-09e051edfb42476d9",
+              "EbsCardIndex": 0
+            }
+          }
+        ],
+        "ClientToken": "ce968363-17ac-3c18-be7b-7a0976d199b4",
+        "EbsOptimized": false,
+        "EnaSupport": true,
+        "Hypervisor": "xen",
+        "IamInstanceProfile": {
+          "Arn": "arn:aws:iam::178371640161:instance-profile/happy-aws35-ec2",
+          "Id": "AIPASTB6HHNQWWSBGH5SI"
+        },
+        "NetworkInterfaces": [
+          {
+            "Attachment": {
+              "AttachTime": "2026-09-25T13:34:06+00:00",
+              "AttachmentId": "eni-attach-02d94b35699de669d",
+              "DeleteOnTermination": true,
+              "DeviceIndex": 0,
+              "Status": "attached",
+              "NetworkCardIndex": 0
+            },
+            "Description": "",
+            "Groups": [
+              {
+                "GroupId": "sg-00727a9f9e2a357ec",
+                "GroupName": "happy-aws35-web-app"
+              }
+            ],
+            "Ipv6Addresses": [],
+            "MacAddress": "02:ff:f6:c3:e5:cf",
+            "NetworkInterfaceId": "eni-0f639736b4ecb03d2",
+            "OwnerId": "178371640161",
+            "PrivateDnsName": "ip-10-0-3-186.ec2.internal",
+            "PrivateIpAddress": "10.0.3.186",
+            "PrivateIpAddresses": [
+              {
+                "Primary": true,
+                "PrivateDnsName": "ip-10-0-3-186.ec2.internal",
+                "PrivateIpAddress": "10.0.3.186"
+              }
+            ],
+            "SourceDestCheck": true,
+            "Status": "in-use",
+            "SubnetId": "subnet-008daf4b0c6d0a541",
+            "VpcId": "vpc-0ce2807adb0605578",
+            "InterfaceType": "interface",
+            "Operator": {
+              "Managed": false
+            }
+          }
+        ],
+        "RootDeviceName": "/dev/sda1",
+        "RootDeviceType": "ebs",
+        "SecurityGroups": [
+          {
+            "GroupId": "sg-00727a9f9e2a357ec",
+            "GroupName": "happy-aws35-web-app"
+          }
+        ],
+        "SourceDestCheck": true,
+        "Tags": [
+          {
+            "Key": "aws:autoscaling:groupName",
+            "Value": "happy-a23-nginx"
+          },
+          {
+            "Key": "Name",
+            "Value": "happy-a23-asg"
+          },
+          {
+            "Key": "Project",
+            "Value": "AWS35-Happyrana567-20260925"
+          },
+          {
+            "Key": "aws:ec2launchtemplate:version",
+            "Value": "1"
+          },
+          {
+            "Key": "aws:ec2launchtemplate:id",
+            "Value": "lt-0041678653345ff19"
+          },
+          {
+            "Key": "Assignment",
+            "Value": "2-3"
+          }
+        ],
+        "VirtualizationType": "hvm",
+        "CpuOptions": {
+          "CoreCount": 1,
+          "ThreadsPerCore": 2
+        },
+        "CapacityReservationSpecification": {
+          "CapacityReservationPreference": "open"
+        },
+        "HibernationOptions": {
+          "Configured": false
+        },
+        "MetadataOptions": {
+          "State": "applied",
+          "HttpTokens": "required",
+          "HttpPutResponseHopLimit": 1,
+          "HttpEndpoint": "enabled",
+          "HttpProtocolIpv6": "disabled",
+          "InstanceMetadataTags": "disabled"
+        },
+        "EnclaveOptions": {
+          "Enabled": false
+        },
+        "BootMode": "uefi-preferred",
+        "PlatformDetails": "Linux/UNIX",
+        "UsageOperation": "RunInstances",
+        "UsageOperationUpdateTime": "2026-09-25T13:34:06+00:00",
+        "PrivateDnsNameOptions": {
+          "HostnameType": "ip-name",
+          "EnableResourceNameDnsARecord": false,
+          "EnableResourceNameDnsAAAARecord": false
+        },
+        "MaintenanceOptions": {
+          "AutoRecovery": "default",
+          "RebootMigration": "default"
+        },
+        "CurrentInstanceBootMode": "uefi",
+        "NetworkPerformanceOptions": {
+          "BandwidthWeighting": "default"
+        },
+        "Operator": {
+          "Managed": false,
+          "HiddenByDefault": false
+        },
+        "SecondaryInterfaces": [],
+        "InstanceId": "i-0b3dc974b1b215dbb",
+        "ImageId": "ami-0656c1cb0726d3f57",
+        "State": {
+          "Code": 16,
+          "Name": "running"
+        },
+        "PrivateDnsName": "ip-10-0-3-186.ec2.internal",
+        "PublicDnsName": "",
+        "StateTransitionReason": "",
+        "KeyName": "happy-aws35-20260925",
+        "AmiLaunchIndex": 0,
+        "ProductCodes": [],
+        "InstanceType": "t3.micro",
+        "LaunchTime": "2026-09-25T13:34:06+00:00",
+        "Placement": {
+          "AvailabilityZoneId": "use1-az1",
+          "GroupName": "",
+          "Tenancy": "default",
+          "AvailabilityZone": "us-east-1a"
+        },
+        "Monitoring": {
+          "State": "enabled"
+        },
+        "SubnetId": "subnet-008daf4b0c6d0a541",
+        "VpcId": "vpc-0ce2807adb0605578",
+        "PrivateIpAddress": "10.0.3.186"
+      },
+      {
+        "Architecture": "x86_64",
+        "BlockDeviceMappings": [
+          {
+            "DeviceName": "/dev/sda1",
+            "Ebs": {
+              "AttachTime": "2026-09-25T13:32:53+00:00",
+              "DeleteOnTermination": true,
+              "Status": "attached",
+              "VolumeId": "vol-043ef14332f5b60b0",
+              "EbsCardIndex": 0
+            }
+          }
+        ],
+        "ClientToken": "42868363-132c-da66-f4e2-0f21bd0799b8",
+        "EbsOptimized": false,
+        "EnaSupport": true,
+        "Hypervisor": "xen",
+        "IamInstanceProfile": {
+          "Arn": "arn:aws:iam::178371640161:instance-profile/happy-aws35-ec2",
+          "Id": "AIPASTB6HHNQWWSBGH5SI"
+        },
+        "NetworkInterfaces": [
+          {
+            "Attachment": {
+              "AttachTime": "2026-09-25T13:32:52+00:00",
+              "AttachmentId": "eni-attach-0391631d4a686feeb",
+              "DeleteOnTermination": true,
+              "DeviceIndex": 0,
+              "Status": "attached",
+              "NetworkCardIndex": 0
+            },
+            "Description": "",
+            "Groups": [
+              {
+                "GroupId": "sg-00727a9f9e2a357ec",
+                "GroupName": "happy-aws35-web-app"
+              }
+            ],
+            "Ipv6Addresses": [],
+            "MacAddress": "12:ff:f7:cb:8a:f5",
+            "NetworkInterfaceId": "eni-02767c4b5a3ff2046",
+            "OwnerId": "178371640161",
+            "PrivateDnsName": "ip-10-0-4-160.ec2.internal",
+            "PrivateIpAddress": "10.0.4.160",
+            "PrivateIpAddresses": [
+              {
+                "Primary": true,
+                "PrivateDnsName": "ip-10-0-4-160.ec2.internal",
+                "PrivateIpAddress": "10.0.4.160"
+              }
+            ],
+            "SourceDestCheck": true,
+            "Status": "in-use",
+            "SubnetId": "subnet-0c87b2e58e9dd64ab",
+            "VpcId": "vpc-0ce2807adb0605578",
+            "InterfaceType": "interface",
+            "Operator": {
+              "Managed": false
+            }
+          }
+        ],
+        "RootDeviceName": "/dev/sda1",
+        "RootDeviceType": "ebs",
+        "SecurityGroups": [
+          {
+            "GroupId": "sg-00727a9f9e2a357ec",
+            "GroupName": "happy-aws35-web-app"
+          }
+        ],
+        "SourceDestCheck": true,
+        "Tags": [
+          {
+            "Key": "Assignment",
+            "Value": "2-3"
+          },
+          {
+            "Key": "aws:ec2launchtemplate:version",
+            "Value": "1"
+          },
+          {
+            "Key": "aws:autoscaling:groupName",
+            "Value": "happy-a23-nginx"
+          },
+          {
+            "Key": "Project",
+            "Value": "AWS35-Happyrana567-20260925"
+          },
+          {
+            "Key": "Name",
+            "Value": "happy-a23-asg"
+          },
+          {
+            "Key": "aws:ec2launchtemplate:id",
+            "Value": "lt-0041678653345ff19"
+          }
+        ],
+        "VirtualizationType": "hvm",
+        "CpuOptions": {
+          "CoreCount": 1,
+          "ThreadsPerCore": 2
+        },
+        "CapacityReservationSpecification": {
+          "CapacityReservationPreference": "open"
+        },
+        "HibernationOptions": {
+          "Configured": false
+        },
+        "MetadataOptions": {
+          "State": "applied",
+          "HttpTokens": "required",
+          "HttpPutResponseHopLimit": 1,
+          "HttpEndpoint": "enabled",
+          "HttpProtocolIpv6": "disabled",
+          "InstanceMetadataTags": "disabled"
+        },
+        "EnclaveOptions": {
+          "Enabled": false
+        },
+        "BootMode": "uefi-preferred",
+        "PlatformDetails": "Linux/UNIX",
+        "UsageOperation": "RunInstances",
+        "UsageOperationUpdateTime": "2026-09-25T13:32:52+00:00",
+        "PrivateDnsNameOptions": {
+          "HostnameType": "ip-name",
+          "EnableResourceNameDnsARecord": false,
+          "EnableResourceNameDnsAAAARecord": false
+        },
+        "MaintenanceOptions": {
+          "AutoRecovery": "default",
+          "RebootMigration": "default"
+        },
+        "CurrentInstanceBootMode": "uefi",
+        "NetworkPerformanceOptions": {
+          "BandwidthWeighting": "default"
+        },
+        "Operator": {
+          "Managed": false,
+          "HiddenByDefault": false
+        },
+        "SecondaryInterfaces": [],
+        "InstanceId": "i-071f971a31f4d6c81",
+        "ImageId": "ami-0656c1cb0726d3f57",
+        "State": {
+          "Code": 16,
+          "Name": "running"
+        },
+        "PrivateDnsName": "ip-10-0-4-160.ec2.internal",
+        "PublicDnsName": "",
+        "StateTransitionReason": "",
+        "KeyName": "happy-aws35-20260925",
+        "AmiLaunchIndex": 0,
+        "ProductCodes": [],
+        "InstanceType": "t3.micro",
+        "LaunchTime": "2026-09-25T13:32:52+00:00",
+        "Placement": {
+          "AvailabilityZoneId": "use1-az2",
+          "GroupName": "",
+          "Tenancy": "default",
+          "AvailabilityZone": "us-east-1b"
+        },
+        "Monitoring": {
+          "State": "enabled"
+        },
+        "SubnetId": "subnet-0c87b2e58e9dd64ab",
+        "VpcId": "vpc-0ce2807adb0605578",
+        "PrivateIpAddress": "10.0.4.160"
+      }
+    ],
+    "rules": {
+      "Rules": [
+        {
+          "RuleArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:listener-rule/app/happy-a23-nginx/bf45328003339ac4/d865024e8a70aaab/764972a467886297",
+          "Priority": "10",
+          "Conditions": [
+            {
+              "Field": "path-pattern",
+              "Values": [
+                "/ninja1",
+                "/ninja1/*"
+              ],
+              "PathPatternConfig": {
+                "Values": [
+                  "/ninja1",
+                  "/ninja1/*"
+                ]
+              }
+            }
+          ],
+          "Actions": [
+            {
+              "Type": "forward",
+              "TargetGroupArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:targetgroup/happy-a3-ninja1/f8c87057ac9d3323",
+              "ForwardConfig": {
+                "TargetGroups": [
+                  {
+                    "TargetGroupArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:targetgroup/happy-a3-ninja1/f8c87057ac9d3323",
+                    "Weight": 1
+                  }
+                ],
+                "TargetGroupStickinessConfig": {
+                  "Enabled": false
+                }
+              }
+            }
+          ],
+          "IsDefault": false,
+          "Transforms": []
+        },
+        {
+          "RuleArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:listener-rule/app/happy-a23-nginx/bf45328003339ac4/d865024e8a70aaab/29c808ab611ada7e",
+          "Priority": "20",
+          "Conditions": [
+            {
+              "Field": "path-pattern",
+              "Values": [
+                "/ninja2",
+                "/ninja2/*"
+              ],
+              "PathPatternConfig": {
+                "Values": [
+                  "/ninja2",
+                  "/ninja2/*"
+                ]
+              }
+            }
+          ],
+          "Actions": [
+            {
+              "Type": "forward",
+              "TargetGroupArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:targetgroup/happy-a3-ninja2/59883d393acd2f1e",
+              "ForwardConfig": {
+                "TargetGroups": [
+                  {
+                    "TargetGroupArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:targetgroup/happy-a3-ninja2/59883d393acd2f1e",
+                    "Weight": 1
+                  }
+                ],
+                "TargetGroupStickinessConfig": {
+                  "Enabled": false
+                }
+              }
+            }
+          ],
+          "IsDefault": false,
+          "Transforms": []
+        },
+        {
+          "RuleArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:listener-rule/app/happy-a23-nginx/bf45328003339ac4/d865024e8a70aaab/75cc386b37fda25a",
+          "Priority": "default",
+          "Conditions": [],
+          "Actions": [
+            {
+              "Type": "forward",
+              "TargetGroupArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:targetgroup/happy-a23-nginx/89f287b21f74ba12",
+              "ForwardConfig": {
+                "TargetGroups": [
+                  {
+                    "TargetGroupArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:targetgroup/happy-a23-nginx/89f287b21f74ba12",
+                    "Weight": 1
+                  }
+                ],
+                "TargetGroupStickinessConfig": {
+                  "Enabled": false
+                }
+              }
+            }
+          ],
+          "IsDefault": true,
+          "Transforms": []
+        }
+      ]
+    },
+    "security_groups": {
+      "SecurityGroups": [
+        {
+          "GroupId": "sg-0a23479886605200f",
+          "IpPermissionsEgress": [
+            {
+              "IpProtocol": "-1",
+              "UserIdGroupPairs": [],
+              "IpRanges": [
+                {
+                  "CidrIp": "0.0.0.0/0"
+                }
+              ],
+              "Ipv6Ranges": [],
+              "PrefixListIds": []
+            }
+          ],
+          "Tags": [
+            {
+              "Key": "Assignment",
+              "Value": "2-3"
+            },
+            {
+              "Key": "Name",
+              "Value": "happy-aws35-web-alb"
+            },
+            {
+              "Key": "Project",
+              "Value": "AWS35-Happyrana567-20260925"
+            }
+          ],
+          "VpcId": "vpc-0ce2807adb0605578",
+          "SecurityGroupArn": "arn:aws:ec2:us-east-1:178371640161:security-group/sg-0a23479886605200f",
+          "OwnerId": "178371640161",
+          "GroupName": "happy-aws35-web-alb",
+          "Description": "Assignment 2 and 3 Nginx web-alb",
+          "IpPermissions": [
+            {
+              "IpProtocol": "tcp",
+              "FromPort": 80,
+              "ToPort": 80,
+              "UserIdGroupPairs": [],
+              "IpRanges": [
+                {
+                  "CidrIp": "47.15.169.157/32"
+                }
+              ],
+              "Ipv6Ranges": [],
+              "PrefixListIds": []
+            }
+          ]
+        },
+        {
+          "GroupId": "sg-06cc76df937829299",
+          "IpPermissionsEgress": [
+            {
+              "IpProtocol": "-1",
+              "UserIdGroupPairs": [],
+              "IpRanges": [
+                {
+                  "CidrIp": "0.0.0.0/0"
+                }
+              ],
+              "Ipv6Ranges": [],
+              "PrefixListIds": []
+            }
+          ],
+          "Tags": [
+            {
+              "Key": "Project",
+              "Value": "AWS35-Happyrana567-20260925"
+            },
+            {
+              "Key": "Name",
+              "Value": "happy-aws35-bastion"
+            },
+            {
+              "Key": "Assignment",
+              "Value": "1"
+            }
+          ],
+          "VpcId": "vpc-0ce2807adb0605578",
+          "SecurityGroupArn": "arn:aws:ec2:us-east-1:178371640161:security-group/sg-06cc76df937829299",
+          "OwnerId": "178371640161",
+          "GroupName": "happy-aws35-bastion",
+          "Description": "AWS35 assignment bastion",
+          "IpPermissions": [
+            {
+              "IpProtocol": "tcp",
+              "FromPort": 22,
+              "ToPort": 22,
+              "UserIdGroupPairs": [],
+              "IpRanges": [
+                {
+                  "CidrIp": "47.15.169.157/32"
+                }
+              ],
+              "Ipv6Ranges": [],
+              "PrefixListIds": []
+            }
+          ]
+        },
+        {
+          "GroupId": "sg-00727a9f9e2a357ec",
+          "IpPermissionsEgress": [
+            {
+              "IpProtocol": "-1",
+              "UserIdGroupPairs": [],
+              "IpRanges": [
+                {
+                  "CidrIp": "0.0.0.0/0"
+                }
+              ],
+              "Ipv6Ranges": [],
+              "PrefixListIds": []
+            }
+          ],
+          "Tags": [
+            {
+              "Key": "Assignment",
+              "Value": "2-3"
+            },
+            {
+              "Key": "Project",
+              "Value": "AWS35-Happyrana567-20260925"
+            },
+            {
+              "Key": "Name",
+              "Value": "happy-aws35-web-app"
+            }
+          ],
+          "VpcId": "vpc-0ce2807adb0605578",
+          "SecurityGroupArn": "arn:aws:ec2:us-east-1:178371640161:security-group/sg-00727a9f9e2a357ec",
+          "OwnerId": "178371640161",
+          "GroupName": "happy-aws35-web-app",
+          "Description": "Assignment 2 and 3 Nginx web-app",
+          "IpPermissions": [
+            {
+              "IpProtocol": "tcp",
+              "FromPort": 80,
+              "ToPort": 80,
+              "UserIdGroupPairs": [
+                {
+                  "UserId": "178371640161",
+                  "GroupId": "sg-0a23479886605200f"
+                }
+              ],
+              "IpRanges": [],
+              "Ipv6Ranges": [],
+              "PrefixListIds": []
+            },
+            {
+              "IpProtocol": "tcp",
+              "FromPort": 22,
+              "ToPort": 22,
+              "UserIdGroupPairs": [
+                {
+                  "UserId": "178371640161",
+                  "GroupId": "sg-06cc76df937829299"
+                }
+              ],
+              "IpRanges": [],
+              "Ipv6Ranges": [],
+              "PrefixListIds": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

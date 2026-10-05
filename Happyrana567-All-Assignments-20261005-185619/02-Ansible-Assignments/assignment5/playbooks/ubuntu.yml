@@ -1,0 +1,6 @@
+---
+- name: Install Redis on Ubuntu
+  hosts: ubuntu
+  become: true
+  roles:
+    - redis

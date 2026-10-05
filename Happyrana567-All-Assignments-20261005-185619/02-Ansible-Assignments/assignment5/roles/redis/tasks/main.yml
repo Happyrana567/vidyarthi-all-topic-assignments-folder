@@ -1,0 +1,23 @@
+---
+- name: Install Redis on Debian family
+  ansible.builtin.apt:
+    name: "redis-server={{ redis_version_debian }}"
+    state: present
+    update_cache: true
+  when: ansible_os_family == "Debian"
+
+- name: Install Redis on RedHat family
+  ansible.builtin.dnf:
+    name: "redis-{{ redis_version_redhat }}"
+    state: present
+  when: ansible_os_family == "RedHat"
+
+- name: Deploy Redis configuration
+  ansible.builtin.template:
+    src: redis.conf.j2
+    dest: /etc/redis.conf
+    owner: root
+    group: root
+    mode: '0644'
+  notify: Restart Redis
+  become: true

@@ -1,0 +1,37 @@
+{
+  "captured_at": "2026-09-25T12:32:37.106183+00:00",
+  "region": "us-east-1",
+  "data": {
+    "alb": {
+      "LoadBalancerArn": "arn:aws:elasticloadbalancing:us-east-1:178371640161:loadbalancer/app/happy-a23-nginx/bf45328003339ac4",
+      "DNSName": "happy-a23-nginx-457724639.us-east-1.elb.amazonaws.com",
+      "CanonicalHostedZoneId": "Z35SXDOTRQ7X7K",
+      "CreatedTime": "2026-09-25T12:32:29.699000+00:00",
+      "LoadBalancerName": "happy-a23-nginx",
+      "Scheme": "internet-facing",
+      "VpcId": "vpc-0ce2807adb0605578",
+      "State": {
+        "Code": "provisioning"
+      },
+      "Type": "application",
+      "AvailabilityZones": [
+        {
+          "ZoneName": "us-east-1b",
+          "SubnetId": "subnet-084523cc10707102b",
+          "LoadBalancerAddresses": []
+        },
+        {
+          "ZoneName": "us-east-1a",
+          "SubnetId": "subnet-0271b33b2c5d6e573",
+          "LoadBalancerAddresses": []
+        }
+      ],
+      "SecurityGroups": [
+        "sg-0a23479886605200f"
+      ],
+      "IpAddressType": "ipv4"
+    },
+    "target_group": "arn:aws:elasticloadbalancing:us-east-1:178371640161:targetgroup/happy-a23-nginx/89f287b21f74ba12",
+    "listener": "arn:aws:elasticloadbalancing:us-east-1:178371640161:listener/app/happy-a23-nginx/bf45328003339ac4/d865024e8a70aaab"
+  }
+}

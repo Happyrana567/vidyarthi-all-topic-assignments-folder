@@ -1,0 +1,54 @@
+{
+  "captured_at": "2026-09-25T13:36:26.860728+00:00",
+  "region": "us-east-1",
+  "data": {
+    "Command": {
+      "CommandId": "9ece96f3-5b2d-4007-84b5-dba731ab444d",
+      "DocumentName": "AWS-RunShellScript",
+      "DocumentVersion": "$DEFAULT",
+      "Comment": "",
+      "ExpiresAfter": "2026-09-25T20:16:26.567000+05:30",
+      "Parameters": {
+        "commands": [
+          "stress-ng --cpu 2 --cpu-load 85 --timeout 480s --metrics-brief"
+        ],
+        "executionTimeout": [
+          "600"
+        ]
+      },
+      "InstanceIds": [
+        "i-071f971a31f4d6c81",
+        "i-0b3dc974b1b215dbb"
+      ],
+      "Targets": [],
+      "RequestedDateTime": "2026-09-25T19:06:26.567000+05:30",
+      "Status": "Pending",
+      "StatusDetails": "Pending",
+      "OutputS3Region": "us-east-1",
+      "OutputS3BucketName": "",
+      "OutputS3KeyPrefix": "",
+      "MaxConcurrency": "50",
+      "MaxErrors": "0",
+      "TargetCount": 2,
+      "CompletedCount": 0,
+      "ErrorCount": 0,
+      "DeliveryTimedOutCount": 0,
+      "ServiceRole": "",
+      "NotificationConfig": {
+        "NotificationArn": "",
+        "NotificationEvents": [],
+        "NotificationType": ""
+      },
+      "CloudWatchOutputConfig": {
+        "CloudWatchLogGroupName": "",
+        "CloudWatchOutputEnabled": false
+      },
+      "TimeoutSeconds": 3600,
+      "AlarmConfiguration": {
+        "IgnorePollAlarmFailure": false,
+        "Alarms": []
+      },
+      "TriggeredAlarms": []
+    }
+  }
+}

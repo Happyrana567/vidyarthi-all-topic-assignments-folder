@@ -1,0 +1,40 @@
+{
+  "captured_at": "2026-09-25T13:41:53.548860+00:00",
+  "region": "us-east-1",
+  "data": {
+    "MetricAlarms": [
+      {
+        "AlarmName": "TargetTracking-happy-a23-nginx-AlarmHigh-d4b40095-93d0-42c8-8ee0-e2f502d86962",
+        "AlarmArn": "arn:aws:cloudwatch:us-east-1:178371640161:alarm:TargetTracking-happy-a23-nginx-AlarmHigh-d4b40095-93d0-42c8-8ee0-e2f502d86962",
+        "AlarmDescription": "DO NOT EDIT OR DELETE. For TargetTrackingScaling policy arn:aws:autoscaling:us-east-1:178371640161:scalingPolicy:82884127-87d2-4f4e-b674-d13bfa8c28f4:autoScalingGroupName/happy-a23-nginx:policyName/happy-test-cpu.",
+        "AlarmConfigurationUpdatedTimestamp": "2026-09-25T19:06:24.339000+05:30",
+        "ActionsEnabled": true,
+        "OKActions": [],
+        "AlarmActions": [
+          "arn:aws:autoscaling:us-east-1:178371640161:scalingPolicy:82884127-87d2-4f4e-b674-d13bfa8c28f4:autoScalingGroupName/happy-a23-nginx:policyName/happy-test-cpu"
+        ],
+        "InsufficientDataActions": [],
+        "StateValue": "ALARM",
+        "StateReason": "Threshold Crossed: 3 datapoints [82.77349487290284 (25/09/26 13:39:00), 82.78076476336679 (25/09/26 13:38:00), 54.84379872789862 (25/09/26 13:37:00)] were greater than the threshold (30.0).",
+        "StateReasonData": "{\"version\":\"1.0\",\"queryDate\":\"2026-09-25T13:40:35.983+0000\",\"startDate\":\"2026-09-25T13:37:00.000+0000\",\"statistic\":\"Average\",\"period\":60,\"recentDatapoints\":[54.84379872789862,82.78076476336679,82.77349487290284],\"threshold\":30.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-09-25T13:39:00.000+0000\",\"sampleCount\":2.0,\"value\":82.77349487290284},{\"timestamp\":\"2026-09-25T13:38:00.000+0000\",\"sampleCount\":2.0,\"value\":82.78076476336679},{\"timestamp\":\"2026-09-25T13:37:00.000+0000\",\"sampleCount\":2.0,\"value\":54.84379872789862}]}",
+        "StateUpdatedTimestamp": "2026-09-25T19:10:35.985000+05:30",
+        "MetricName": "CPUUtilization",
+        "Namespace": "AWS/EC2",
+        "Statistic": "Average",
+        "Dimensions": [
+          {
+            "Name": "AutoScalingGroupName",
+            "Value": "happy-a23-nginx"
+          }
+        ],
+        "Period": 60,
+        "EvaluationPeriods": 3,
+        "Threshold": 30.0,
+        "ComparisonOperator": "GreaterThanThreshold",
+        "StateTransitionedTimestamp": "2026-09-25T19:10:35.985000+05:30"
+      }
+    ],
+    "CompositeAlarms": [],
+    "LogAlarms": []
+  }
+}

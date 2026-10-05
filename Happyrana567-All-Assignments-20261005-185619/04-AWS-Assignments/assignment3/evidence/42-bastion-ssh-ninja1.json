@@ -1,0 +1,9 @@
+{
+  "captured_at": "2026-09-25T13:57:37.599957+00:00",
+  "region": "us-east-1",
+  "data": {
+    "exit_code": 0,
+    "stdout": "ip-10-0-3-186\nV1\nhealthy\n{\n    \"UserId\": \"AROASTB6HHNQ4FAY6LG2O:i-0b3dc974b1b215dbb\",\n    \"Account\": \"178371640161\",\n    \"Arn\": \"arn:aws:sts::178371640161:assumed-role/happy-aws35-nginx-s3/i-0b3dc974b1b215dbb\"\n}\n",
+    "stderr": "Warning: Permanently added '10.0.3.186' (ED25519) to the list of known hosts.\n"
+  }
+}
