@@ -1,0 +1,40 @@
+kubectl get pods
+NAME            READY   STATUS    RESTARTS   AGE
+attendance      1/1     Running   0          3m38s
+elasticsearch   1/1     Running   0          3m38s
+employee        1/1     Running   0          3m38s
+frontend        1/1     Running   0          3m38s
+mysql           1/1     Running   0          3m38s
+salary          1/1     Running   0          3m38s
+webserver       1/1     Running   0          3m37s
+
+
+kubectl get services
+NAME            TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)        AGE
+attendance      ClusterIP   10.97.244.24     <none>        8081/TCP       3m39s
+elasticsearch   ClusterIP   10.101.60.209    <none>        9200/TCP       3m39s
+employee        ClusterIP   10.100.126.113   <none>        8083/TCP       3m39s
+frontend        ClusterIP   10.107.171.174   <none>        3000/TCP       3m39s
+mysql           ClusterIP   10.102.192.236   <none>        3306/TCP       3m39s
+salary          ClusterIP   10.101.71.83     <none>        8080/TCP       3m39s
+webserver       NodePort    10.96.236.233    <none>        80:30300/TCP   3m38s
+
+
+python3 scripts/validate.py http://192.168.49.2:30300
+POST /employee/create: HTTP 200
+POST /attendance/create: HTTP 200
+GET /employee/search/all: HTTP 200
+GET /salary/search/all: HTTP 200
+GET /employee/search/all: HTTP 200
+GET /salary/search/all: HTTP 200
+GET /attendance/search: HTTP 200
+GET /attendance/healthz: HTTP 200
+GET /employee/healthz: HTTP 200
+GET /: HTTP 200 (frontend HTML)
+GET /employee-list: HTTP 200 (frontend HTML)
+GET /attendance-list: HTTP 200 (frontend HTML)
+GET /salary-list: HTTP 200 (frontend HTML)
+PASS: Employee 970720 stored/read; Salary reads same ES record; Attendance stored/read from MySQL.
+Employee: {"id": "970720", "name": "Happy Demo", "job_role": "DevOps Engineer", "joining_date": "2026-10-14", "address": "Demo address", "location": "India", "status": "Active", "email": "happy@example.com", "annual_package": 600000, "phone_number": "0000000000"}
+Salary: {"id": "970720", "name": "Happy Demo", "annual_package": "600000"}
+Attendance: {"date": "2026-10-14", "id": 970720, "status": "Present"}

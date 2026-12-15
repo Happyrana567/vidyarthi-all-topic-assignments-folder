@@ -1,0 +1,7 @@
+elasticsearch:
+  enabled: true
+  host: http://elasticsearch:9200
+  username: ""
+  password: ""
+employee:
+  api_port: "8083"

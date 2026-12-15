@@ -1,0 +1,14 @@
+kubectl get pods: Attendance and MySQL
+NAME         READY   STATUS    RESTARTS   AGE     IP           NODE       NOMINATED NODE   READINESS GATES
+attendance   1/1     Running   0          3m37s   10.244.0.6   minikube   <none>           <none>
+mysql        1/1     Running   0          3m37s   10.244.0.8   minikube   <none>           <none>
+
+
+Attendance /attendance/healthz
+{"description":"MySQL is healthy","mysql":"up"}
+
+
+
+MySQL: saved attendance rows
+id	status	date
+970720	Present	2026-10-14

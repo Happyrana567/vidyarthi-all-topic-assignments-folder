@@ -1,0 +1,80 @@
+PASS: cloned source directory is absent
+ Container ot-assignment4-attendance-1 Recreate 
+ Container ot-assignment4-attendance-2 Recreate 
+ Container ot-assignment4-employee-1 Recreate 
+ Container ot-assignment4-employee-2 Recreate 
+ Container ot-assignment4-salary-2 Recreate 
+ Container ot-assignment4-frontend-1 Recreate 
+ Container ot-assignment4-salary-1 Recreate 
+ Container ot-assignment4-frontend-1 Recreated 
+ Container ot-assignment4-salary-1 Recreated 
+ Container ot-assignment4-salary-2 Recreated 
+ Container ot-assignment4-employee-1 Recreated 
+ Container ot-assignment4-employee-2 Recreated 
+ Container ot-assignment4-attendance-2 Recreated 
+ Container ot-assignment4-webserver-1 Recreate 
+ Container ot-assignment4-attendance-1 Recreated 
+ Container ot-assignment4-webserver-1 Recreated 
+ Container ot-assignment4-employee-1 Starting 
+ Container ot-assignment4-attendance-2 Starting 
+ Container ot-assignment4-frontend-1 Starting 
+ Container ot-assignment4-salary-1 Starting 
+ Container ot-assignment4-employee-1 Started 
+ Container ot-assignment4-employee-2 Starting 
+ Container ot-assignment4-attendance-2 Started 
+ Container ot-assignment4-attendance-1 Starting 
+ Container ot-assignment4-frontend-1 Started 
+ Container ot-assignment4-salary-1 Started 
+ Container ot-assignment4-salary-2 Starting 
+ Container ot-assignment4-employee-2 Started 
+ Container ot-assignment4-attendance-1 Started 
+ Container ot-assignment4-salary-2 Started 
+ Container ot-assignment4-employee-1 Waiting 
+ Container ot-assignment4-employee-2 Waiting 
+ Container ot-assignment4-salary-1 Waiting 
+ Container ot-assignment4-salary-2 Waiting 
+ Container ot-assignment4-frontend-1 Waiting 
+ Container ot-assignment4-attendance-2 Waiting 
+ Container ot-assignment4-attendance-1 Waiting 
+ Container ot-assignment4-frontend-1 Healthy 
+ Container ot-assignment4-employee-1 Healthy 
+ Container ot-assignment4-employee-2 Healthy 
+ Container ot-assignment4-attendance-2 Healthy 
+ Container ot-assignment4-attendance-1 Healthy 
+ Container ot-assignment4-salary-1 Healthy 
+ Container ot-assignment4-salary-2 Healthy 
+ Container ot-assignment4-webserver-1 Starting 
+ Container ot-assignment4-webserver-1 Started 
+ Container ot-assignment4-salary-1 Waiting 
+ Container ot-assignment4-salary-2 Waiting 
+ Container ot-assignment4-frontend-1 Waiting 
+ Container ot-assignment4-webserver-1 Waiting 
+ Container ot-assignment4-attendance-2 Waiting 
+ Container ot-assignment4-attendance-1 Waiting 
+ Container ot-assignment4-employee-1 Waiting 
+ Container ot-assignment4-employee-2 Waiting 
+ Container ot-assignment4-webserver-1 Healthy 
+ Container ot-assignment4-frontend-1 Healthy 
+ Container ot-assignment4-salary-1 Healthy 
+ Container ot-assignment4-salary-2 Healthy 
+ Container ot-assignment4-attendance-2 Healthy 
+ Container ot-assignment4-attendance-1 Healthy 
+ Container ot-assignment4-employee-1 Healthy 
+ Container ot-assignment4-employee-2 Healthy 
+POST /employee/create: HTTP 200
+POST /attendance/create: HTTP 200
+GET /employee/search/all: HTTP 200
+GET /salary/search/all: HTTP 200
+GET /employee/search/all: HTTP 200
+GET /salary/search/all: HTTP 200
+GET /attendance/search: HTTP 200
+GET /attendance/healthz: HTTP 200
+GET /employee/healthz: HTTP 200
+GET /: HTTP 200 (frontend HTML)
+GET /employee-list: HTTP 200 (frontend HTML)
+GET /attendance-list: HTTP 200 (frontend HTML)
+GET /salary-list: HTTP 200 (frontend HTML)
+PASS: Employee 970252 stored/read; Salary reads same ES record; Attendance stored/read from MySQL.
+Employee: {"id": "970252", "name": "Happy Demo", "job_role": "DevOps Engineer", "joining_date": "2026-10-14", "address": "Demo address", "location": "India", "status": "Active", "email": "happy@example.com", "annual_package": 600000, "phone_number": "0000000000"}
+Salary: {"id": "970252", "name": "Happy Demo", "annual_package": "600000"}
+Attendance: {"date": "2026-10-14", "id": 970252, "status": "Present"}

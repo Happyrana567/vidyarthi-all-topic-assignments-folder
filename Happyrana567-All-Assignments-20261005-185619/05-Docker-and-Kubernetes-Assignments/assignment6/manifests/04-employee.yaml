@@ -1,0 +1,43 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: employee
+  namespace: ot-assignment6
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: employee
+  template:
+    metadata:
+      labels:
+        app: employee
+    spec:
+      containers:
+        - name: employee
+          image: happy/ot-employee:assignment4
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8083
+          env:
+            - name: ELASTICSEARCH_URL
+              value: http://elasticsearch:9200
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              memory: 256Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: employee
+  namespace: ot-assignment6
+spec:
+  selector:
+    app: employee
+  ports:
+    - port: 8083
+      targetPort: 8083
+  type: ClusterIP

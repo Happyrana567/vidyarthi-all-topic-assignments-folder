@@ -1,0 +1,17 @@
+scripts/validate-option2.sh
+NAME               READY   STATUS    RESTARTS   AGE
+attendance-mysql   2/2     Running   0          50s
+Attendance configuration:
+attendance:
+  api_port: "8081"
+mysql:
+  db_name: attendance_db
+  host: 127.0.0.1
+  username: attendance
+  password: attendance_lab
+
+Health: {'description': 'MySQL is healthy', 'mysql': 'up'}
+Create: 200 {"message":"Successfully uploaded the attendance data"}
+
+Saved record: {'date': '2026-10-14', 'id': 970606, 'status': 'Present'}
+PASS: Attendance writes and reads through MySQL on localhost in the same pod.

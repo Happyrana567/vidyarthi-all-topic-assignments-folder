@@ -1,0 +1,113 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: ot-assignment5-option2
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: attendance-config
+  namespace: ot-assignment5-option2
+data:
+  config.yaml: "attendance:\n  api_port: \"8081\"\nmysql:\n  db_name: attendance_db\n\
+    \  host: 127.0.0.1\n  username: attendance\n  password: attendance_lab\n"
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: mysql-data
+  namespace: ot-assignment5-option2
+spec:
+  accessModes:
+  - ReadWriteOnce
+  resources:
+    requests:
+      storage: 1Gi
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: attendance-mysql
+  namespace: ot-assignment5-option2
+  labels:
+    app: attendance-mysql
+spec:
+  containers:
+  - name: attendance-mysql
+    image: happy/ot-attendance:assignment4
+    imagePullPolicy: IfNotPresent
+    ports:
+    - containerPort: 8081
+    resources:
+      requests:
+        cpu: 50m
+        memory: 64Mi
+      limits:
+        memory: 256Mi
+    env:
+    - name: CONFIG_FILE
+      value: /app/config/config.yaml
+    - name: ELASTIC_APM_ENABLED
+      value: 'false'
+    volumeMounts:
+    - name: attendance-config
+      mountPath: /app/config/config.yaml
+      subPath: config.yaml
+      readOnly: true
+    readinessProbe:
+      httpGet:
+        path: /attendance/healthz
+        port: 8081
+      periodSeconds: 10
+      timeoutSeconds: 5
+      failureThreshold: 30
+  - name: mysql
+    image: mysql:8.4
+    imagePullPolicy: IfNotPresent
+    ports:
+    - containerPort: 3306
+    resources:
+      requests:
+        cpu: 50m
+        memory: 64Mi
+      limits:
+        memory: 512Mi
+    env:
+    - name: MYSQL_ROOT_PASSWORD
+      value: root_lab_only
+    - name: MYSQL_DATABASE
+      value: attendance_db
+    - name: MYSQL_USER
+      value: attendance
+    - name: MYSQL_PASSWORD
+      value: attendance_lab
+    volumeMounts:
+    - name: data
+      mountPath: /var/lib/mysql
+    readinessProbe:
+      exec:
+        command:
+        - sh
+        - -c
+        - mysqladmin ping -h localhost -uroot -p"$MYSQL_ROOT_PASSWORD" --silent
+      periodSeconds: 10
+      failureThreshold: 30
+  volumes:
+  - name: attendance-config
+    configMap:
+      name: attendance-config
+  - name: data
+    persistentVolumeClaim:
+      claimName: mysql-data
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: attendance-mysql
+  namespace: ot-assignment5-option2
+spec:
+  selector:
+    app: attendance-mysql
+  ports:
+  - port: 8081
+    targetPort: 8081

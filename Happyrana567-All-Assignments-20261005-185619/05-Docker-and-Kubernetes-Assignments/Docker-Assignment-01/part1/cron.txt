@@ -1,0 +1,2 @@
+* * * * * /home/happy123/devops/Docker_35/assignment1/part1/schedule.sh >> /home/happy123/devops/Docker_35/assignment1/logs/schedule.log 2>&1
+@reboot /home/happy123/devops/Docker_35/assignment1/part1/schedule.sh >> /home/happy123/devops/Docker_35/assignment1/logs/schedule.log 2>&1

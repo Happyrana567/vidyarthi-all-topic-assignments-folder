@@ -1,0 +1,105 @@
+name: ot-assignment4
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: root_lab_only
+      MYSQL_DATABASE: attendance_db
+      MYSQL_USER: attendance
+      MYSQL_PASSWORD: attendance_lab
+    volumes: [mysql-data:/var/lib/mysql]
+    healthcheck:
+      test: [CMD-SHELL, "mysqladmin ping -h localhost -uroot -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+    restart: unless-stopped
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.4.3
+    environment:
+      discovery.type: single-node
+      xpack.security.enabled: "false"
+      ES_JAVA_OPTS: -Xms256m -Xmx256m
+    volumes: [es-data:/usr/share/elasticsearch/data]
+    healthcheck:
+      test: [CMD-SHELL, "curl -fsS 'http://localhost:9200/_cluster/health?wait_for_status=yellow' >/dev/null"]
+      interval: 10s
+      timeout: 10s
+      retries: 30
+    restart: unless-stopped
+  attendance:
+    image: happy/ot-attendance:assignment4
+    environment:
+      CONFIG_FILE: /app/config/config.yaml
+      ELASTIC_APM_ENABLED: "false"
+    configs:
+      - source: attendance-config
+        target: /app/config/config.yaml
+    depends_on:
+      mysql: {condition: service_healthy}
+    deploy: {replicas: 2}
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://localhost:8081/attendance/healthz')"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+  employee:
+    image: happy/ot-employee:assignment4
+    environment:
+      CONFIG_FILE: /app/config.yaml
+      ELASTIC_APM_ACTIVE: "false"
+    configs:
+      - source: employee-config
+        target: /app/config.yaml
+    depends_on:
+      elasticsearch: {condition: service_healthy}
+    deploy: {replicas: 2}
+    healthcheck:
+      test: [CMD, wget, -qO-, http://localhost:8083/employee/healthz]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+  salary:
+    image: happy/ot-salary:assignment4
+    environment:
+      SPRING_ELASTICSEARCH_REST_URIS: http://elasticsearch:9200
+      SPRING_ELASTICSEARCH_URIS: http://elasticsearch:9200
+      ELASTIC_APM_ENABLED: "false"
+      JAVA_TOOL_OPTIONS: -Xms64m -Xmx192m -XX:ActiveProcessorCount=2
+    depends_on:
+      elasticsearch: {condition: service_healthy}
+    deploy: {replicas: 2}
+    healthcheck:
+      test: [CMD, wget, -qO-, http://localhost:8080/salary/search/all]
+      interval: 15s
+      timeout: 5s
+      retries: 20
+      start_period: 60s
+    restart: unless-stopped
+  frontend:
+    image: happy/ot-frontend:assignment4
+    healthcheck:
+      test: [CMD, wget, -qO-, http://localhost:3000/]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+  webserver:
+    image: happy/ot-webserver:assignment4
+    ports: ["127.0.0.1:${APP_PORT:-8300}:80"]
+    depends_on:
+      attendance: {condition: service_healthy}
+      employee: {condition: service_healthy}
+      salary: {condition: service_healthy}
+      frontend: {condition: service_healthy}
+    restart: unless-stopped
+configs:
+  attendance-config:
+    file: ./config/attendance.yaml
+  employee-config:
+    file: ./config/employee.yaml
+volumes:
+  mysql-data:
+  es-data:

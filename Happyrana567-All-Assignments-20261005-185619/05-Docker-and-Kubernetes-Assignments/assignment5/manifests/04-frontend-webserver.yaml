@@ -1,0 +1,90 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: frontend
+  namespace: ot-assignment5
+spec:
+  selector:
+    app: frontend
+  ports:
+  - port: 3000
+    targetPort: 3000
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: frontend
+  namespace: ot-assignment5
+  labels:
+    app: frontend
+spec:
+  containers:
+  - name: frontend
+    image: happy/ot-frontend:assignment4
+    imagePullPolicy: IfNotPresent
+    ports:
+    - containerPort: 3000
+    resources:
+      requests:
+        cpu: 50m
+        memory: 64Mi
+      limits:
+        memory: 64Mi
+    readinessProbe:
+      httpGet:
+        path: /
+        port: 3000
+      periodSeconds: 10
+      timeoutSeconds: 5
+      failureThreshold: 30
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: webserver
+  namespace: ot-assignment5
+spec:
+  selector:
+    app: webserver
+  ports:
+  - port: 80
+    targetPort: 80
+    nodePort: 30300
+  type: NodePort
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: webserver
+  namespace: ot-assignment5
+  labels:
+    app: webserver
+spec:
+  containers:
+  - name: webserver
+    image: happy/ot-webserver:assignment4
+    imagePullPolicy: IfNotPresent
+    ports:
+    - containerPort: 80
+    resources:
+      requests:
+        cpu: 50m
+        memory: 64Mi
+      limits:
+        memory: 64Mi
+    volumeMounts:
+    - name: webserver-config
+      mountPath: /etc/nginx/conf.d/default.conf
+      subPath: default.conf
+      readOnly: true
+    readinessProbe:
+      httpGet:
+        path: /
+        port: 80
+      periodSeconds: 10
+      timeoutSeconds: 5
+      failureThreshold: 30
+  volumes:
+  - name: webserver-config
+    configMap:
+      name: webserver-config

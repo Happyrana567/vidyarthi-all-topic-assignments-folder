@@ -1,0 +1,51 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: attendance
+  namespace: ot-assignment6
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: attendance
+  template:
+    metadata:
+      labels:
+        app: attendance
+    spec:
+      containers:
+        - name: attendance
+          image: happy/ot-attendance:assignment4
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8081
+          env:
+            - name: MYSQL_HOST
+              value: mysql
+            - name: MYSQL_PORT
+              value: "3306"
+            - name: MYSQL_DATABASE
+              value: attendance_db
+            - name: MYSQL_USER
+              value: attendance
+            - name: MYSQL_PASSWORD
+              value: attendance_lab
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              memory: 256Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: attendance
+  namespace: ot-assignment6
+spec:
+  selector:
+    app: attendance
+  ports:
+    - port: 8081
+      targetPort: 8081
+  type: ClusterIP

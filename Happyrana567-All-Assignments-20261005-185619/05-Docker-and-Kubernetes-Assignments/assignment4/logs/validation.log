@@ -1,0 +1,17 @@
+POST /employee/create: HTTP 200
+POST /attendance/create: HTTP 200
+GET /employee/search/all: HTTP 200
+GET /salary/search/all: HTTP 200
+GET /employee/search/all: HTTP 200
+GET /salary/search/all: HTTP 200
+GET /attendance/search: HTTP 200
+GET /attendance/healthz: HTTP 200
+GET /employee/healthz: HTTP 200
+GET /: HTTP 200 (frontend HTML)
+GET /employee-list: HTTP 200 (frontend HTML)
+GET /attendance-list: HTTP 200 (frontend HTML)
+GET /salary-list: HTTP 200 (frontend HTML)
+PASS: Employee 970045 stored/read; Salary reads same ES record; Attendance stored/read from MySQL.
+Employee: {"id": "970045", "name": "Happy Demo", "job_role": "DevOps Engineer", "joining_date": "2026-10-14", "address": "Demo address", "location": "India", "status": "Active", "email": "happy@example.com", "annual_package": 600000, "phone_number": "0000000000"}
+Salary: {"id": "970045", "name": "Happy Demo", "annual_package": "600000"}
+Attendance: {"date": "2026-10-14", "id": 970045, "status": "Present"}

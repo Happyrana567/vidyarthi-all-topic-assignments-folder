@@ -1,0 +1,112 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: salary
+  namespace: ot-assignment5
+spec:
+  selector:
+    app: salary
+  ports:
+  - port: 8080
+    targetPort: 8080
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: salary
+  namespace: ot-assignment5
+  labels:
+    app: salary
+spec:
+  containers:
+  - name: salary
+    image: happy/ot-salary:assignment4
+    imagePullPolicy: IfNotPresent
+    ports:
+    - containerPort: 8080
+    resources:
+      requests:
+        cpu: 50m
+        memory: 64Mi
+      limits:
+        memory: 384Mi
+    env:
+    - name: SPRING_ELASTICSEARCH_REST_URIS
+      value: http://elasticsearch:9200
+    - name: SPRING_ELASTICSEARCH_URIS
+      value: http://elasticsearch:9200
+    - name: ELASTIC_APM_ENABLED
+      value: 'false'
+    - name: JAVA_TOOL_OPTIONS
+      value: -Xms64m -Xmx192m -XX:ActiveProcessorCount=2
+    readinessProbe:
+      httpGet:
+        path: /salary/search/all
+        port: 8080
+      periodSeconds: 10
+      timeoutSeconds: 5
+      failureThreshold: 30
+  initContainers:
+  - name: initialize-index
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.4.3
+    command:
+    - sh
+    - -c
+    - 'until curl -fsS http://elasticsearch:9200 >/dev/null; do sleep 5; done; curl
+      -fsS http://elasticsearch:9200/employee-management >/dev/null || curl -fsS -X
+      PUT http://elasticsearch:9200/employee-management -H "Content-Type: application/json"
+      -d ''{"settings":{"number_of_shards":1,"number_of_replicas":0}}'''
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: employee
+  namespace: ot-assignment5
+spec:
+  selector:
+    app: employee
+  ports:
+  - port: 8083
+    targetPort: 8083
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: employee
+  namespace: ot-assignment5
+  labels:
+    app: employee
+spec:
+  containers:
+  - name: employee
+    image: happy/ot-employee:assignment4
+    imagePullPolicy: IfNotPresent
+    ports:
+    - containerPort: 8083
+    resources:
+      requests:
+        cpu: 50m
+        memory: 64Mi
+      limits:
+        memory: 256Mi
+    env:
+    - name: CONFIG_FILE
+      value: /app/config.yaml
+    - name: ELASTIC_APM_ACTIVE
+      value: 'false'
+    volumeMounts:
+    - name: employee-config
+      mountPath: /app/config.yaml
+      subPath: config.yaml
+      readOnly: true
+    readinessProbe:
+      httpGet:
+        path: /employee/healthz
+        port: 8083
+      periodSeconds: 10
+      timeoutSeconds: 5
+      failureThreshold: 30
+  volumes:
+  - name: employee-config
+    configMap:
+      name: employee-config

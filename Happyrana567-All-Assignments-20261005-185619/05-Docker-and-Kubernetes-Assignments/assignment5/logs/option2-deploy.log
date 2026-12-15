@@ -1,0 +1,6 @@
+namespace/ot-assignment5-option2 created
+configmap/attendance-config created
+persistentvolumeclaim/mysql-data created
+pod/attendance-mysql created
+service/attendance-mysql created
+pod/attendance-mysql condition met

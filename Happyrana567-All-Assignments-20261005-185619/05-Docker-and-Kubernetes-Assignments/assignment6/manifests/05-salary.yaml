@@ -1,0 +1,52 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: salary
+  namespace: ot-assignment6
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: salary
+  template:
+    metadata:
+      labels:
+        app: salary
+    spec:
+      initContainers:
+        - name: wait-for-elasticsearch
+          image: curlimages/curl:8.10.1
+          command:
+            - sh
+            - -c
+            - until curl -fsS http://elasticsearch:9200/_cluster/health; do echo "Waiting for Elasticsearch"; sleep 5; done
+      containers:
+        - name: salary
+          image: happy/ot-salary:assignment4
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8080
+          env:
+            - name: SPRING_ELASTICSEARCH_URIS
+              value: http://elasticsearch:9200
+            - name: SPRING_ELASTICSEARCH_REST_URIS
+              value: http://elasticsearch:9200
+          resources:
+            requests:
+              cpu: 50m
+              memory: 128Mi
+            limits:
+              memory: 384Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: salary
+  namespace: ot-assignment6
+spec:
+  selector:
+    app: salary
+  ports:
+    - port: 8080
+      targetPort: 8080
+  type: ClusterIP

@@ -1,0 +1,21 @@
+services:
+  attendance:
+    build:
+      context: ./source/attendance
+      dockerfile: ../../build/attendance.Dockerfile
+  employee:
+    build:
+      context: ./source/employee
+      dockerfile: ../../build/employee.Dockerfile
+  salary:
+    build:
+      context: ./source/salary
+      dockerfile: ../../build/salary.Dockerfile
+  frontend:
+    build:
+      context: ./source/frontend
+      dockerfile: ../../build/frontend.Dockerfile
+  webserver:
+    build:
+      context: .
+      dockerfile: build/webserver.Dockerfile

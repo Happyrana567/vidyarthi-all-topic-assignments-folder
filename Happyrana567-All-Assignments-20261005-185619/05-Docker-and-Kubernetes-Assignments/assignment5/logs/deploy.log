@@ -1,0 +1,27 @@
+namespace/ot-assignment5 created
+configmap/attendance-config created
+configmap/employee-config created
+configmap/webserver-config created
+persistentvolumeclaim/mysql-data created
+service/mysql created
+pod/mysql created
+service/attendance created
+pod/attendance created
+persistentvolumeclaim/es-data created
+service/elasticsearch created
+pod/elasticsearch created
+service/salary created
+pod/salary created
+service/employee created
+pod/employee created
+service/frontend created
+pod/frontend created
+service/webserver created
+pod/webserver created
+pod/attendance condition met
+pod/elasticsearch condition met
+pod/employee condition met
+pod/frontend condition met
+pod/mysql condition met
+pod/salary condition met
+pod/webserver condition met

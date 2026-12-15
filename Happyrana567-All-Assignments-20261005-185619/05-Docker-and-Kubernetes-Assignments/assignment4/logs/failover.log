@@ -1,0 +1,22 @@
+Stopping one replica: /ot-assignment4-attendance-1
+Stopping one replica: /ot-assignment4-employee-1
+Stopping one replica: /ot-assignment4-salary-1
+Round 1: /attendance/healthz HTTP 200 with one replica stopped
+Round 1: /employee/search/all HTTP 200 with one replica stopped
+Round 1: /salary/search/all HTTP 200 with one replica stopped
+Round 2: /attendance/healthz HTTP 200 with one replica stopped
+Round 2: /employee/search/all HTTP 200 with one replica stopped
+Round 2: /salary/search/all HTTP 200 with one replica stopped
+Round 3: /attendance/healthz HTTP 200 with one replica stopped
+Round 3: /employee/search/all HTTP 200 with one replica stopped
+Round 3: /salary/search/all HTTP 200 with one replica stopped
+Round 4: /attendance/healthz HTTP 200 with one replica stopped
+Round 4: /employee/search/all HTTP 200 with one replica stopped
+Round 4: /salary/search/all HTTP 200 with one replica stopped
+Round 5: /attendance/healthz HTTP 200 with one replica stopped
+Round 5: /employee/search/all HTTP 200 with one replica stopped
+Round 5: /salary/search/all HTTP 200 with one replica stopped
+PASS: all three APIs available with one replica each stopped.
+Restarted: /ot-assignment4-attendance-1
+Restarted: /ot-assignment4-employee-1
+Restarted: /ot-assignment4-salary-1

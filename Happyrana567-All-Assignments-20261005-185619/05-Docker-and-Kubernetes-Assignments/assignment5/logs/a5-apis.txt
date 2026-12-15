@@ -1,0 +1,30 @@
+kubectl get pods employee salary
+NAME       READY   STATUS    RESTARTS   AGE
+employee   1/1     Running   0          3m38s
+salary     1/1     Running   0          3m38s
+
+
+Requests from Attendance pod using Kubernetes Service DNS
+http://employee:8083/employee/search/all HTTP 200
+[
+  {
+    "id": "970720",
+    "name": "Happy Demo",
+    "job_role": "DevOps Engineer",
+    "joining_date": "2026-10-14",
+    "address": "Demo address",
+    "location": "India",
+    "status": "Active",
+    "email": "happy@example.com",
+    "annual_package": 600000,
+    "phone_number": "0000000000"
+  }
+]
+http://salary:8080/salary/search/all HTTP 200
+[
+  {
+    "id": "970720",
+    "name": "Happy Demo",
+    "annual_package": "600000"
+  }
+]
