@@ -1,6 +1,5 @@
 # Linux-Maven-Github Assignment 1.2
 
-ASSIGNMENT 1 : Basic Linux Commands
 - Create a utility(FileManager.sh) that will be able to
 - Create a Directory
 - Delete a Directory
@@ -10,6 +9,8 @@ ASSIGNMENT 1 : Basic Linux Commands
 - listAll(files and directory)
 
 For example
+
+```text
 ./FileManager.sh addDir /tmp dir1
 ./FileManager.sh addDir /tmp dir2
 ./FileManager.sh addDir /tmp dir3
@@ -17,8 +18,10 @@ For example
 ./FileManager.sh listDirs /tmp
 ./FileManager.sh listAll /tmp
 ./FileManager.sh deleteDir /tmp dir3
+```
 
 Update FileManager to process Files as well
+
 - Create a file
 - Add content to file
 - Add conent at the begining of the file
@@ -30,6 +33,8 @@ Update FileManager to process Files as well
 - Delete file
 
 For example
+
+```text
 ./FileManager.sh addFile /tmp/dir1 file1.txt
 ./FileManager.sh addFile /tmp/dir1 file1.txt "Initial Content"
 ./FileManager.sh addContentToFile /tmp/dir1 file1.txt "Additional Content"
@@ -44,5 +49,6 @@ For example
 ./FileManager.sh copyFile /tmp/dir1/file2.txt /tmp/dir1/file3.txt
 ./FileManager.sh clearFileContent /tmp/dir1 file3.txt
 ./FileManager.sh deleteFile /tmp/dir1 file2.txt
+```
 
 Note: Do not use sed command.Try to do this assignment only with linux basic commands

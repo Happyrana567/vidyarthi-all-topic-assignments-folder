@@ -1,11 +1,12 @@
 # Linux-Maven-Github Assignment 3.0
 
-
 ## Part A
 
 Please find your assignment for today
+
 Create a shell script to generate a star, it will take 2 arguments size & type
 
+```text
 ./drawStar.sh 5 t1
     *
    **
@@ -58,17 +59,21 @@ Create a shell script to generate a star, it will take 2 arguments size & type
   *****
    ***
     *
-
+```
 
 ## Part B
 
 Create a shell script that will take take a number and print below output depending on the conditions
 
 tom -> If number is divisible by 3
+
 cat -> If number is divisible by 5
+
 tomcat -> If number is divisible by 15
 
 i.e
+
+```text
 ./printTomcat.sh 7
 
 ./printTomcat.sh 6
@@ -79,3 +84,4 @@ cat
 
 ./printTomcat.sh 30
 tomcat
+```

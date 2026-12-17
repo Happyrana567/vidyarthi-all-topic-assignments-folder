@@ -1,19 +1,30 @@
 # Linux-Maven-Github Assignment 6.0
 
-
 ## Part A
 
 Please find your assignment for today
+
 Create a process management utility, to find
+
 Top n process by memory
+
 Top n process by cpu
+
 Kill process having least priority
+
 running duration of a process by name or pid
+
 List orphan process if any
+
 List zoombie process if any
+
 Kill process by name or pid
+
 List process that are waiting for the resources
+
 i.e.
+
+```text
 ./ otProcessManager topProcess 5 memory
 ./ otProcessManager topProcess 10 cpu
 ./ otProcessManager killLeastPriorityProcess
@@ -22,18 +33,29 @@ i.e.
 ./ otProcessManager listZoombieProcess
 ./ otProcessManager killProcess <processName>/<processID>
 ./ otProcessManager ListWaitingProcess
+```
 
 ## Part B
 
 Process Manager utility
+
 Create a ProcessManager utility that will perform below operation:
+
 register a service which it will start as a daemon service( it will register script path and one alias to this service)
+
 start a particular service
+
 show the status of particular service(shows whether a service is running or not)
+
 stop a particular service
+
 change the priority of any service
+
 list the details of particular service started by this utility
- i.e.
+
+i.e.
+
+```text
 ./ProcessManager.sh -o register -s <path> -a <alias> -> Register Process
 ./ProcessManager.sh -o start -a <alias> -> Start Process
 ./ProcessManager.sh -o status  -a <alias> -> status of  processes
@@ -47,10 +69,14 @@ service3
 ./ProcessManager.sh -o top [-a <alias>] -> List process details
 output:
  alias, PID, State, Priority, Script
+```
 
 ## Part C
 
-Let's play around with process:
+## Let's play around with process:
+
 clear a log file of running process
+
 delete a log file of running process and see what happens to process
+
 elevate the priority of a process

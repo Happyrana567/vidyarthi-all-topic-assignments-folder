@@ -13,18 +13,21 @@
 - Merge the ninja branch to the master branch in such a fashion that a merge conflict is generated and resolve it using the ours and theirs concept so that the changes of the ninja branch overrides changes in master branch.
 
 ## Good To Do
+
 - Simulate the above scenarios using rebase
 
 ## PART B
 
 - Write a script to manage branches
-    - Must
-        - List branches
-        - Create branch
-        - Delete branch
-        - Merge 2 branches
-        - Rebase 2 branches
-e.g:
+- Must
+  - List branches
+  - Create branch
+  - Delete branch
+  - Merge 2 branches
+  - Rebase 2 branches
+
+## e.g:
+
 ```
 ./gitBranches.sh  -l
 
@@ -38,12 +41,15 @@ ninja
 ./gitBranch.sh -r -1 <branch_name1> -2 <branch_name2>---- which means branch_name1 branch is going to rebase on branch_name2 branch
 ```
 ## PART C
+
 - Write a script to manage tags
-    - Must
-        - Create tag
-        - List tags
-        - Delete tag
-e.g:
+- Must
+  - Create tag
+  - List tags
+  - Delete tag
+
+## e.g:
+
 ```
 ./gitTags.sh  -t <tag_name>
 ./gitTags.sh  -t ninja_1.0
@@ -54,30 +60,34 @@ ninja_1.0
 ninja_1.1
 ./gitTags.sh  -d <tag_name>
 ./gitTags.sh  -d ninja_1.0
-````
+```
 ## PART D
-- Write a script to generate commit report of a repo
-    - Input
-        - Repo url
-        - days for which report to be generated
-    - Output
-        - Commit Id
-        - Author name
-        - Autoher EMail
-        - Commit Message
-        - Changed Files lists
-    - Must Do
-        - Report in html or csv format
-    - Optional
-        - An additional column showing if commit is valid or not
-            - A commit is valide if it starts with pattern JIRA-XXXX:
 
-e.g :
+- Write a script to generate commit report of a repo
+- Input
+  - Repo url
+  - days for which report to be generated
+- Output
+  - Commit Id
+  - Author name
+  - Autoher EMail
+  - Commit Message
+  - Changed Files lists
+- Must Do
+  - Report in html or csv format
+- Optional
+  - An additional column showing if commit is valid or not
+    - A commit is valide if it starts with pattern JIRA-XXXX:
+
+## e.g :
+
 ```
 ./gitCommitReport.sh -u <url> -d <days>
 ./gitCommitReport.sh -u https://github.com/opstree/spring3hibernate.git -d 40
 ```
-output:
+
+## output:
+
 ```
 Fri Dec 9 15:49:41 2022 +0530 | Sandeep | sandeep@opstree.com | Updated path to correct value
 Sat Dec 3 10:28:04 2022 +0530 | Sandeep Rawat | sandeep@opstree.com | Merge pull request #40 from opstree/msk-tf-files

@@ -3,25 +3,35 @@
 iUserManager utility
 
 Add NinjaTeam (Simulate Group) ex: team1
+
 Add a User (Simulate) under a team ex: Nitish added to team1
 
-Ensure below constraints are met:
+## Ensure below constraints are met:
 
 A user should have read,write, execute access to home directory
+
 All the users of same team should have read and excute access to home directory of fellow team members.
+
 others should have only execute permission to user's home directory
+
 In home directory of every user there should be 2 shared directories
 
 team: Same team members will have full access
+
 ninja: All ninja's will have full access
 
 i.e
+
+```text
 ./UserManager.sh addTeam amigo
 ./UserManager.sh addTeam unixkings
 ./UserManager.sh addUser Rakesh amigo
 ./UserManager.sh addUser Sandeep unixkings
+```
 
 Resultant Structure
+
+```text
 /home
   - Rakesh
     - team
@@ -29,17 +39,23 @@ Resultant Structure
   - Sandeep
     - team
     - ninja
+```
 
-
-## Additional Features
+Additional Features
 
 change user Shell
+
 change user password
+
 Delete user
+
 Delete Group
+
 list user or Team
 
 i.e
+
+```text
 ./UserManager.sh delTeam amigo
 
 ./UserManager.sh delUser Rakesh
@@ -51,3 +67,4 @@ i.e
 ./UserManager.sh ls User
 
 ./UserManager.sh ls Team
+```
