@@ -4,7 +4,7 @@ Assignments collected from the `Happyrana567` branches of the five source reposi
 
 | Topic | Assignment folders | Source repository | Source commit |
 |---|---:|---|---|
-| [Linux](01-Linux-Assignments/) | 9 | [Linux_35](https://github.com/OT-MyGurukulam/Linux_35/tree/Happyrana567) | [67932a2](https://github.com/OT-MyGurukulam/Linux_35/commit/67932a2d3fdbd353ef7d9ac8a95931e4e942dadb) |
+| [Linux-Maven-Github](01-Linux-Maven-Github-Assignments/) | 9 | [Linux_35](https://github.com/OT-MyGurukulam/Linux_35/tree/Happyrana567) | [67932a2](https://github.com/OT-MyGurukulam/Linux_35/commit/67932a2d3fdbd353ef7d9ac8a95931e4e942dadb) |
 | [Ansible](02-Ansible-Assignments/) | 5 | [Ansible_35](https://github.com/OT-MyGurukulam/Ansible_35/tree/Happyrana567) | [b189fa6](https://github.com/OT-MyGurukulam/Ansible_35/commit/b189fa6242bde93375676b4dc95c6e13e6905b80) |
 | [Jenkins](03-Jenkins-Assignments/) | 6 | [Jenkins_35](https://github.com/OT-MyGurukulam/Jenkins_35/tree/Happyrana567) | [c96c71b](https://github.com/OT-MyGurukulam/Jenkins_35/commit/c96c71b9eb9e94457ad5518ce33bd46fe0b634fc) |
 | [AWS](04-AWS-Assignments/) | 5 | [AWS_35](https://github.com/OT-MyGurukulam/AWS_35/tree/Happyrana567) | [58e2fbc](https://github.com/OT-MyGurukulam/AWS_35/commit/58e2fbc09d44cb50855df4f6540b6485c860e9a0) |
@@ -12,17 +12,17 @@ Assignments collected from the `Happyrana567` branches of the five source reposi
 
 ## Assignments
 
-### Linux
+### Linux-Maven-Github
 
-- [assignment1.1](01-Linux-Assignments/assignment1.1/)
-- [assignment1.2](01-Linux-Assignments/assignment1.2/)
-- [assignment2.0](01-Linux-Assignments/assignment2.0/)
-- [assignment3.0](01-Linux-Assignments/assignment3.0/)
-- [assignment4.0](01-Linux-Assignments/assignment4.0/)
-- [assignment5.0](01-Linux-Assignments/assignment5.0/)
-- [assignment6.0](01-Linux-Assignments/assignment6.0/)
-- [assignment7.0](01-Linux-Assignments/assignment7.0/)
-- [assignment8.0](01-Linux-Assignments/assignment8.0/)
+- [assignment1.1](01-Linux-Maven-Github-Assignments/assignment1.1/)
+- [assignment1.2](01-Linux-Maven-Github-Assignments/assignment1.2/)
+- [assignment2.0](01-Linux-Maven-Github-Assignments/assignment2.0/)
+- [assignment3.0](01-Linux-Maven-Github-Assignments/assignment3.0/)
+- [assignment4.0](01-Linux-Maven-Github-Assignments/assignment4.0/)
+- [assignment5.0](01-Linux-Maven-Github-Assignments/assignment5.0/)
+- [assignment6.0](01-Linux-Maven-Github-Assignments/assignment6.0/)
+- [assignment7.0](01-Linux-Maven-Github-Assignments/assignment7.0/)
+- [assignment8.0](01-Linux-Maven-Github-Assignments/assignment8.0/)
 
 ### Ansible
 
